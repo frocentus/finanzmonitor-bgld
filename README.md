@@ -1,5 +1,8 @@
 # Finanzmonitor Land Burgenland 2016–2026
 
+[![Website](https://img.shields.io/badge/Website-frocentus.github.io%2Ffinanzmonitor--bgld-b3272d)](https://frocentus.github.io/finanzmonitor-bgld/)
+[![Website bauen und veröffentlichen](https://github.com/frocentus/finanzmonitor-bgld/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/frocentus/finanzmonitor-bgld/actions/workflows/deploy-pages.yml)
+
 Auswertung aller Landesvoranschläge und Rechnungsabschlüsse des Landes Burgenland ab 2016 –
 von den Originaldokumenten über eine konsistente Datenbasis bis zum interaktiven Dashboard.
 

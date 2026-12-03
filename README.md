@@ -32,8 +32,9 @@ Die Website wird bei jedem Push auf `main` automatisch gebaut und veröffentlich
 
 **https://frocentus.github.io/finanzmonitor-bgld/**
 
-Der Workflow [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) durchläuft
-dabei vier Schritte:
+Der Workflow [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) läuft bei
+jedem Push auf `main`, bei Pull Requests (dort nur Build-Prüfung, kein Deployment) und manuell
+über `workflow_dispatch`. Er durchläuft vier Schritte:
 
 1. **Website erzeugen** – `python scripts/build_site.py --out _site` wandelt die Markdown-Berichte
    in HTML um und rendert das Dashboard aus `template.html` + `data.json`.

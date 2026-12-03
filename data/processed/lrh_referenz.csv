@@ -1,0 +1,59 @@
+jahr,kennzahl,einheit,wert,quelle
+2020,Nettoergebnis (Ergebnisrechnung),EUR,-8080000.0,"Tabelle 36 (S. 111), Kurzfassung S. 14"
+2021,Nettoergebnis (Ergebnisrechnung),EUR,-91050000.0,"Tabelle 36 (S. 111), Kurzfassung S. 14"
+2022,Nettoergebnis (Ergebnisrechnung),EUR,-5340000.0,"Tabelle 36 (S. 111), Kurzfassung S. 14"
+2023,Nettoergebnis (Ergebnisrechnung),EUR,-89670000.0,"Tabelle 36 (S. 111), Kurzfassung S. 14"
+2024,Nettoergebnis (Ergebnisrechnung),EUR,-227490000.0,"Tabelle 36 (S. 111), Kurzfassung S. 14"
+2020,Erträge (Ergebnisrechnung),EUR,1123920000.0,Tabelle 36 (S. 111)
+2021,Erträge (Ergebnisrechnung),EUR,1195790000.0,Tabelle 36 (S. 111)
+2022,Erträge (Ergebnisrechnung),EUR,1466570000.0,Tabelle 36 (S. 111)
+2023,Erträge (Ergebnisrechnung),EUR,1457010000.0,Tabelle 36 (S. 111)
+2020,Aufwendungen (Ergebnisrechnung),EUR,1132000000.0,Tabelle 36 (S. 111)
+2021,Aufwendungen (Ergebnisrechnung),EUR,1286840000.0,Tabelle 36 (S. 111)
+2022,Aufwendungen (Ergebnisrechnung),EUR,1471910000.0,Tabelle 36 (S. 111)
+2023,Aufwendungen (Ergebnisrechnung),EUR,1546680000.0,Tabelle 36 (S. 111)
+2020,Nettovermögen (Eröffnungsbilanz 2020),EUR,1496040000.0,Tabelle 22 (S. 92)
+2020,Nettovermögen (Jahresende),EUR,1350690000.0,Tabelle 22 (S. 92)
+2021,Nettovermögen (Jahresende),EUR,1319680000.0,Tabelle 22 (S. 92)
+2022,Nettovermögen (Jahresende),EUR,1351770000.0,Tabelle 22 (S. 92)
+2023,Nettovermögen (Jahresende),EUR,1221060000.0,Tabelle 22 (S. 92)
+2020,Beteiligungen (A.IV),EUR,57730000.0,Tabelle 8 (S. 69)
+2021,Beteiligungen (A.IV),EUR,30870000.0,Tabelle 8 (S. 69)
+2022,Beteiligungen (A.IV),EUR,37000000.0,Tabelle 8 (S. 69)
+2023,Beteiligungen (A.IV),EUR,58110000.0,Tabelle 8 (S. 69)
+2020,Bilanzsumme,EUR,3051920000.0,Tabelle 21 (S. 92)
+2021,Bilanzsumme,EUR,2985110000.0,Tabelle 21 (S. 92)
+2022,Bilanzsumme,EUR,2816850000.0,Tabelle 21 (S. 92)
+2023,Bilanzsumme,EUR,2698940000.0,Tabelle 21 (S. 92)
+2020,Zahlungsflüsse an Landesunternehmen gesamt,EUR,248010000.0,"Tabelle 51 (S. 146), Kurzfassung S. 12"
+2021,Zahlungsflüsse an Landesunternehmen gesamt,EUR,353940000.0,"Tabelle 51 (S. 146), Kurzfassung S. 12"
+2022,Zahlungsflüsse an Landesunternehmen gesamt,EUR,471300000.0,"Tabelle 51 (S. 146), Kurzfassung S. 12"
+2023,Zahlungsflüsse an Landesunternehmen gesamt,EUR,496190000.0,"Tabelle 51 (S. 146), Kurzfassung S. 12"
+2024,Zahlungsflüsse an Landesunternehmen gesamt,EUR,603270000.0,"Tabelle 51 (S. 146), Kurzfassung S. 12"
+2020,Zahlungsflüsse an BURGEF,EUR,121320000.0,Tabelle 53 (S. 148)
+2021,Zahlungsflüsse an BURGEF,EUR,137020000.0,Tabelle 53 (S. 148)
+2022,Zahlungsflüsse an BURGEF,EUR,164410000.0,Tabelle 53 (S. 148)
+2023,Zahlungsflüsse an BURGEF,EUR,161500000.0,Tabelle 53 (S. 148)
+2024,Zahlungsflüsse an BURGEF,EUR,179920000.0,Tabelle 53 (S. 148)
+2020,Zahlungsflüsse an Gesundheit Burgenland,EUR,4510000.0,Tabelle 51/52 (S. 146 f)
+2021,Zahlungsflüsse an Gesundheit Burgenland,EUR,59790000.0,Tabelle 51/52 (S. 146 f)
+2022,Zahlungsflüsse an Gesundheit Burgenland,EUR,61480000.0,Tabelle 51/52 (S. 146 f)
+2023,Zahlungsflüsse an Gesundheit Burgenland,EUR,84980000.0,Tabelle 51/52 (S. 146 f)
+2024,Zahlungsflüsse an Gesundheit Burgenland,EUR,8940000.0,Tabelle 51/52 (S. 146 f)
+2020,Gesamthaftungen,EUR,1184520000.0,"Tabelle 76 (S. 190), Kurzfassung S. 13"
+2021,Gesamthaftungen,EUR,1299020000.0,"Tabelle 76 (S. 190), Kurzfassung S. 13"
+2022,Gesamthaftungen,EUR,1348470000.0,"Tabelle 76 (S. 190), Kurzfassung S. 13"
+2023,Gesamthaftungen,EUR,1381360000.0,"Tabelle 76 (S. 190), Kurzfassung S. 13"
+2024,Gesamthaftungen,EUR,1557340000.0,"Tabelle 76 (S. 190), Kurzfassung S. 13"
+2020,OeBFA-Darlehen,EUR,236300000.0,"Kurzfassung S. 13 f, TZ 87"
+2023,OeBFA-Darlehen,EUR,401750000.0,"Kurzfassung S. 13 f, TZ 87"
+2025,OeBFA-Darlehen,EUR,610150000.0,"Kurzfassung S. 13 f, TZ 87"
+2020,Genussrechtskapital,EUR,225000000.0,Kurzfassung S. 14
+2020,"Personalstand (Personen, Anhang)",Personen,6721,"TZ 53.1, Tabelle 58 (S. 199)"
+2023,"Personalstand (Personen, Anhang)",Personen,7566,"TZ 53.1, Tabelle 58 (S. 199)"
+2024,"Personalstand (Personen, Anhang)",Personen,7980,"TZ 53.1, Tabelle 58 (S. 199)"
+2020,Haushaltsrücklagen (EB 2020),EUR,112690000.0,Tabelle 22 (S. 92)
+2020,Kumuliertes Nettoergebnis (Jahresende),EUR,-8080000.0,Tabelle 22 (S. 92)
+2021,Kumuliertes Nettoergebnis (Jahresende),EUR,-108360000.0,Tabelle 22 (S. 92)
+2022,Kumuliertes Nettoergebnis (Jahresende),EUR,-136070000.0,Tabelle 22 (S. 92)
+2023,Kumuliertes Nettoergebnis (Jahresende),EUR,-261360000.0,Tabelle 22 (S. 92)

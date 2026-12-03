@@ -1,0 +1,1923 @@
+jahr,haushalt,art,mvag_klasse,gruppe,gruppenname,ug,ug_name,betrag
+2020,E,AUS,inv,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",100.0
+2020,E,AUS,inv,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,100.0
+2020,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,11553700.0
+2020,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,4241300.0
+2020,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,129952500.0
+2020,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,24262400.0
+2020,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,1932000.0
+2020,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,6698700.0
+2020,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2020,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",42493900.0
+2020,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,2500.0
+2020,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,1875300.0
+2020,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,100.0
+2020,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,2803500.0
+2020,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,1401700.0
+2020,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,13500.0
+2020,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,84890000.0
+2020,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,147366600.0
+2020,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",17819400.0
+2020,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,726100.0
+2020,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,33425000.0
+2020,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,702200.0
+2020,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,2432400.0
+2020,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,319900.0
+2020,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,2797800.0
+2020,E,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,17100.0
+2020,E,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,11459800.0
+2020,E,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,104000.0
+2020,E,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,1225800.0
+2020,E,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,727800.0
+2020,E,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,5458000.0
+2020,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,201257900.0
+2020,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,13034200.0
+2020,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,26694200.0
+2020,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,44,Behebung von Notständen,6000.0
+2020,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,4863000.0
+2020,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,1773400.0
+2020,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,14578400.0
+2020,E,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,169200.0
+2020,E,AUS,op,5,Gesundheit,51,Gesundheitsdienst,6502600.0
+2020,E,AUS,op,5,Gesundheit,52,Umweltschutz,5306500.0
+2020,E,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,5066000.0
+2020,E,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,55881700.0
+2020,E,AUS,op,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,2400000.0
+2020,E,AUS,op,5,Gesundheit,58,Veterinärmedizin,1123200.0
+2020,E,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",96039500.0
+2020,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,56695100.0
+2020,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,874000.0
+2020,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,3968500.0
+2020,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,163700.0
+2020,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423400.0
+2020,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2020,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,Verkehr-Sonstiges,154500.0
+2020,E,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,10941800.0
+2020,E,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,10353200.0
+2020,E,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,3400000.0
+2020,E,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,2783400.0
+2020,E,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",19118700.0
+2020,E,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670100.0
+2020,E,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,120000.0
+2020,E,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,27827000.0
+2020,E,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,314100.0
+2020,E,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,44610800.0
+2020,E,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,17221800.0
+2020,E,AUS,op,9,Finanzwirtschaft,96,Haftungen,2000100.0
+2020,E,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,827300.0
+2020,E,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",200.0
+2020,E,EIN,inv,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",100.0
+2020,E,EIN,inv,9,Finanzwirtschaft,98,Haushaltsausgleich,100.0
+2020,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,420100.0
+2020,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,705500.0
+2020,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,4156800.0
+2020,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,5765100.0
+2020,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,148000.0
+2020,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1369400.0
+2020,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",4825800.0
+2020,E,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2020,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,84500100.0
+2020,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,143635500.0
+2020,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",11309700.0
+2020,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,250000.0
+2020,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,30000.0
+2020,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,16200.0
+2020,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,628900.0
+2020,E,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,2371800.0
+2020,E,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,46300.0
+2020,E,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,36100.0
+2020,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,133524500.0
+2020,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,7669300.0
+2020,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,14647700.0
+2020,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,226200.0
+2020,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,30200.0
+2020,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,54946400.0
+2020,E,EIN,op,5,Gesundheit,51,Gesundheitsdienst,1932500.0
+2020,E,EIN,op,5,Gesundheit,52,Umweltschutz,23600.0
+2020,E,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,2681400.0
+2020,E,EIN,op,5,Gesundheit,58,Veterinärmedizin,349000.0
+2020,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,4401600.0
+2020,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,6000.0
+2020,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,100.0
+2020,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,370100.0
+2020,E,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,9600.0
+2020,E,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,166100.0
+2020,E,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",200.0
+2020,E,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,580000.0
+2020,E,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",46400.0
+2020,E,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,120000.0
+2020,E,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,11221100.0
+2020,E,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,603800800.0
+2020,E,EIN,op,9,Finanzwirtschaft,93,Umlagen,21625000.0
+2020,E,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,71257300.0
+2020,E,EIN,op,9,Finanzwirtschaft,96,Haftungen,3000100.0
+2020,E,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",100.0
+2020,F,AUS,fin,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,36105200.0
+2020,F,AUS,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,82680000.0
+2020,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,39000.0
+2020,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,1162200.0
+2020,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,1500.0
+2020,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,7000.0
+2020,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",100.0
+2020,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,21200.0
+2020,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,7600.0
+2020,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,8695100.0
+2020,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",461300.0
+2020,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,2000.0
+2020,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,1700000.0
+2020,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,685000.0
+2020,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,63100.0
+2020,F,AUS,inv,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,22000.0
+2020,F,AUS,inv,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,65200.0
+2020,F,AUS,inv,3,"Kunst, Kultur und Kultus",36,Heimatpflege,285000.0
+2020,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,9000.0
+2020,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,77770100.0
+2020,F,AUS,inv,5,Gesundheit,50,Gesonderte Verwaltung,10400.0
+2020,F,AUS,inv,5,Gesundheit,51,Gesundheitsdienst,9000.0
+2020,F,AUS,inv,5,Gesundheit,52,Umweltschutz,29400.0
+2020,F,AUS,inv,5,Gesundheit,55,Eigene Krankenanstalten,53000200.0
+2020,F,AUS,inv,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,2400000.0
+2020,F,AUS,inv,5,Gesundheit,58,Veterinärmedizin,33000.0
+2020,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,15383100.0
+2020,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,780000.0
+2020,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,3519800.0
+2020,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423300.0
+2020,F,AUS,inv,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,6876000.0
+2020,F,AUS,inv,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,10000.0
+2020,F,AUS,inv,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,2071700.0
+2020,F,AUS,inv,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",11051800.0
+2020,F,AUS,inv,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,2434600.0
+2020,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,11502100.0
+2020,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,4241300.0
+2020,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,129446400.0
+2020,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,24262400.0
+2020,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,1912000.0
+2020,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,6697500.0
+2020,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2020,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",42493900.0
+2020,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,2500.0
+2020,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,1875300.0
+2020,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,100.0
+2020,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,2803500.0
+2020,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,1401700.0
+2020,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,13500.0
+2020,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,84889900.0
+2020,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,138676500.0
+2020,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",17297800.0
+2020,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,725700.0
+2020,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,31725000.0
+2020,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,702200.0
+2020,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,1747400.0
+2020,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,319900.0
+2020,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,2733200.0
+2020,F,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,17100.0
+2020,F,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,11425800.0
+2020,F,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,104000.0
+2020,F,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,1225000.0
+2020,F,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,447700.0
+2020,F,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,5458000.0
+2020,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,201257900.0
+2020,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,13034200.0
+2020,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,26694200.0
+2020,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,44,Behebung von Notständen,6000.0
+2020,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,4854000.0
+2020,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,1773400.0
+2020,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,11778400.0
+2020,F,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,167800.0
+2020,F,AUS,op,5,Gesundheit,51,Gesundheitsdienst,6502300.0
+2020,F,AUS,op,5,Gesundheit,52,Umweltschutz,5289900.0
+2020,F,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,5066000.0
+2020,F,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,2881500.0
+2020,F,AUS,op,5,Gesundheit,58,Veterinärmedizin,1122500.0
+2020,F,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",96039500.0
+2020,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,30789300.0
+2020,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,94000.0
+2020,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,448700.0
+2020,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,163700.0
+2020,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,100.0
+2020,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2020,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,Verkehr-Sonstiges,154500.0
+2020,F,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,4066700.0
+2020,F,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,10343200.0
+2020,F,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,3400000.0
+2020,F,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,711700.0
+2020,F,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",8076600.0
+2020,F,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670100.0
+2020,F,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,120000.0
+2020,F,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,25392400.0
+2020,F,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,314100.0
+2020,F,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,44610800.0
+2020,F,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,17221800.0
+2020,F,AUS,op,9,Finanzwirtschaft,96,Haftungen,2000100.0
+2020,F,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,827300.0
+2020,F,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",200.0
+2020,F,EIN,fin,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,55000000.0
+2020,F,EIN,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,80700000.0
+2020,F,EIN,fin,9,Finanzwirtschaft,98,Haushaltsausgleich,100.0
+2020,F,EIN,inv,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,400.0
+2020,F,EIN,inv,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,10000.0
+2020,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,11000.0
+2020,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",2000.0
+2020,F,EIN,inv,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,100.0
+2020,F,EIN,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,29392000.0
+2020,F,EIN,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,83100.0
+2020,F,EIN,inv,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",100.0
+2020,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,420100.0
+2020,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,705500.0
+2020,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,4156400.0
+2020,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,5765100.0
+2020,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,148000.0
+2020,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1369400.0
+2020,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",4825800.0
+2020,F,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2020,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,84500100.0
+2020,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,143635500.0
+2020,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",11309700.0
+2020,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,250000.0
+2020,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,30000.0
+2020,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,16200.0
+2020,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,628900.0
+2020,F,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,2371700.0
+2020,F,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,46300.0
+2020,F,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,36100.0
+2020,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,133524500.0
+2020,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,7669300.0
+2020,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,14647700.0
+2020,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,226200.0
+2020,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,30200.0
+2020,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,54946400.0
+2020,F,EIN,op,5,Gesundheit,51,Gesundheitsdienst,1932500.0
+2020,F,EIN,op,5,Gesundheit,52,Umweltschutz,23600.0
+2020,F,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,2681400.0
+2020,F,EIN,op,5,Gesundheit,58,Veterinärmedizin,349000.0
+2020,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,4326500.0
+2020,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,6000.0
+2020,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,100.0
+2020,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,370100.0
+2020,F,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,9600.0
+2020,F,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,166100.0
+2020,F,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",200.0
+2020,F,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,580000.0
+2020,F,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",46300.0
+2020,F,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,120000.0
+2020,F,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,11221100.0
+2020,F,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,603800800.0
+2020,F,EIN,op,9,Finanzwirtschaft,93,Umlagen,21625000.0
+2020,F,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,71257300.0
+2020,F,EIN,op,9,Finanzwirtschaft,96,Haftungen,3000100.0
+2020,F,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",100.0
+2021,E,AUS,inv,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",100.0
+2021,E,AUS,inv,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,100.0
+2021,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,12252500.0
+2021,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,3691200.0
+2021,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,139101400.0
+2021,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,25631800.0
+2021,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,1996300.0
+2021,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,6290700.0
+2021,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2021,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",44669300.0
+2021,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,5000.0
+2021,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,3198400.0
+2021,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,100.0
+2021,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,2809100.0
+2021,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,1206100.0
+2021,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,13600.0
+2021,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,86432900.0
+2021,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,151510200.0
+2021,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",18497300.0
+2021,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,1204200.0
+2021,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,38060300.0
+2021,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,640500.0
+2021,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,2327400.0
+2021,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,322900.0
+2021,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,2689500.0
+2021,E,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,41000.0
+2021,E,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,11525200.0
+2021,E,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,104000.0
+2021,E,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,1399700.0
+2021,E,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,569700.0
+2021,E,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,5606000.0
+2021,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,210961100.0
+2021,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,10654700.0
+2021,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,26643000.0
+2021,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,44,Behebung von Notständen,100.0
+2021,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,4585500.0
+2021,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,1790800.0
+2021,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,12210400.0
+2021,E,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,131000.0
+2021,E,AUS,op,5,Gesundheit,51,Gesundheitsdienst,13748300.0
+2021,E,AUS,op,5,Gesundheit,52,Umweltschutz,5320400.0
+2021,E,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,4929200.0
+2021,E,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,60641800.0
+2021,E,AUS,op,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,2200000.0
+2021,E,AUS,op,5,Gesundheit,58,Veterinärmedizin,1020100.0
+2021,E,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",111037600.0
+2021,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,58237600.0
+2021,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,2784300.0
+2021,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,3670700.0
+2021,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,153900.0
+2021,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423400.0
+2021,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2021,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,Verkehr-Sonstiges,154500.0
+2021,E,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,3286100.0
+2021,E,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,10812600.0
+2021,E,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,3400000.0
+2021,E,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,2440600.0
+2021,E,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",31972600.0
+2021,E,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670100.0
+2021,E,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,400000.0
+2021,E,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,35163600.0
+2021,E,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,4892100.0
+2021,E,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,43794400.0
+2021,E,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,17736700.0
+2021,E,AUS,op,9,Finanzwirtschaft,96,Haftungen,2000100.0
+2021,E,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,827300.0
+2021,E,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",200.0
+2021,E,EIN,inv,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",100.0
+2021,E,EIN,inv,9,Finanzwirtschaft,98,Haushaltsausgleich,100.0
+2021,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,431300.0
+2021,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,719500.0
+2021,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,3743600.0
+2021,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,3875700.0
+2021,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,144000.0
+2021,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1100500.0
+2021,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",4475200.0
+2021,E,EIN,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,482700.0
+2021,E,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2021,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,94083400.0
+2021,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,148528900.0
+2021,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",11667700.0
+2021,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,514900.0
+2021,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,30000.0
+2021,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,16200.0
+2021,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,524600.0
+2021,E,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,2335200.0
+2021,E,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,46500.0
+2021,E,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,47100.0
+2021,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,137340000.0
+2021,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,5606600.0
+2021,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,14545400.0
+2021,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,200.0
+2021,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,50400.0
+2021,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,56808000.0
+2021,E,EIN,op,5,Gesundheit,51,Gesundheitsdienst,4180000.0
+2021,E,EIN,op,5,Gesundheit,52,Umweltschutz,22300.0
+2021,E,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,2771700.0
+2021,E,EIN,op,5,Gesundheit,58,Veterinärmedizin,346000.0
+2021,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,4258000.0
+2021,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,6100.0
+2021,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,500.0
+2021,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,370100.0
+2021,E,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,10400.0
+2021,E,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,166400.0
+2021,E,EIN,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,1200.0
+2021,E,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",300.0
+2021,E,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,580000.0
+2021,E,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",46400.0
+2021,E,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,400000.0
+2021,E,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,10334700.0
+2021,E,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,538752900.0
+2021,E,EIN,op,9,Finanzwirtschaft,93,Umlagen,19086700.0
+2021,E,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,73410000.0
+2021,E,EIN,op,9,Finanzwirtschaft,96,Haftungen,3000100.0
+2021,E,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",100.0
+2021,F,AUS,fin,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,38299400.0
+2021,F,AUS,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,60600100.0
+2021,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,37000.0
+2021,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,793500.0
+2021,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,9500.0
+2021,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,7000.0
+2021,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",100.0
+2021,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,21200.0
+2021,F,AUS,inv,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,17100.0
+2021,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,12100.0
+2021,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,8705300.0
+2021,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",532900.0
+2021,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,2000000.0
+2021,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,685000.0
+2021,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,63700.0
+2021,F,AUS,inv,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,40000.0
+2021,F,AUS,inv,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,65200.0
+2021,F,AUS,inv,3,"Kunst, Kultur und Kultus",36,Heimatpflege,284000.0
+2021,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,9000.0
+2021,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,58688700.0
+2021,F,AUS,inv,5,Gesundheit,50,Gesonderte Verwaltung,12400.0
+2021,F,AUS,inv,5,Gesundheit,51,Gesundheitsdienst,5100.0
+2021,F,AUS,inv,5,Gesundheit,52,Umweltschutz,29500.0
+2021,F,AUS,inv,5,Gesundheit,55,Eigene Krankenanstalten,57696500.0
+2021,F,AUS,inv,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,2200000.0
+2021,F,AUS,inv,5,Gesundheit,58,Veterinärmedizin,23000.0
+2021,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,16688700.0
+2021,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,2700000.0
+2021,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,3400100.0
+2021,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423300.0
+2021,F,AUS,inv,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,3200900.0
+2021,F,AUS,inv,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,40000.0
+2021,F,AUS,inv,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,1900100.0
+2021,F,AUS,inv,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",6216900.0
+2021,F,AUS,inv,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,2434600.0
+2021,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,12223200.0
+2021,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,3691200.0
+2021,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,138515800.0
+2021,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,25631800.0
+2021,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,1975500.0
+2021,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,6289200.0
+2021,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2021,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",44669300.0
+2021,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,5000.0
+2021,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,3198400.0
+2021,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,100.0
+2021,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,2809100.0
+2021,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,1206100.0
+2021,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,13600.0
+2021,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,86432700.0
+2021,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,142810100.0
+2021,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",17989400.0
+2021,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,1203800.0
+2021,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,36060300.0
+2021,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,640500.0
+2021,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,1642400.0
+2021,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,322900.0
+2021,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,2626500.0
+2021,F,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,41000.0
+2021,F,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,11503600.0
+2021,F,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,104000.0
+2021,F,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,1399000.0
+2021,F,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,290700.0
+2021,F,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,5606000.0
+2021,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,210961100.0
+2021,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,10654700.0
+2021,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,26643000.0
+2021,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,44,Behebung von Notständen,100.0
+2021,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,4576500.0
+2021,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,1790800.0
+2021,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,11410400.0
+2021,F,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,129500.0
+2021,F,AUS,op,5,Gesundheit,51,Gesundheitsdienst,13748000.0
+2021,F,AUS,op,5,Gesundheit,52,Umweltschutz,5307300.0
+2021,F,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,4929200.0
+2021,F,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,2945300.0
+2021,F,AUS,op,5,Gesundheit,58,Veterinärmedizin,1019200.0
+2021,F,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",111037600.0
+2021,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,31852800.0
+2021,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,84300.0
+2021,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,270600.0
+2021,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,153900.0
+2021,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,100.0
+2021,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2021,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,Verkehr-Sonstiges,154500.0
+2021,F,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,86100.0
+2021,F,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,10772600.0
+2021,F,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,3400000.0
+2021,F,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,540500.0
+2021,F,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",25765300.0
+2021,F,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670100.0
+2021,F,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,400000.0
+2021,F,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,32729000.0
+2021,F,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,4892100.0
+2021,F,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,43794400.0
+2021,F,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,17736700.0
+2021,F,AUS,op,9,Finanzwirtschaft,96,Haftungen,2000100.0
+2021,F,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,827300.0
+2021,F,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",200.0
+2021,F,EIN,fin,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,55000000.0
+2021,F,EIN,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,180580200.0
+2021,F,EIN,fin,9,Finanzwirtschaft,98,Haushaltsausgleich,100.0
+2021,F,EIN,inv,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,400.0
+2021,F,EIN,inv,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,10000.0
+2021,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,11000.0
+2021,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",2000.0
+2021,F,EIN,inv,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,100.0
+2021,F,EIN,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,23274600.0
+2021,F,EIN,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,83100.0
+2021,F,EIN,inv,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",100.0
+2021,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,431300.0
+2021,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,719500.0
+2021,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,3743200.0
+2021,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,3875700.0
+2021,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,144000.0
+2021,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1100500.0
+2021,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",4475200.0
+2021,F,EIN,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,482700.0
+2021,F,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2021,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,94083400.0
+2021,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,148528900.0
+2021,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",11667700.0
+2021,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,514900.0
+2021,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,30000.0
+2021,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,16200.0
+2021,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,524600.0
+2021,F,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,2335100.0
+2021,F,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,46500.0
+2021,F,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,47100.0
+2021,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,137340000.0
+2021,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,5606600.0
+2021,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,14545400.0
+2021,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,200.0
+2021,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,50400.0
+2021,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,56808000.0
+2021,F,EIN,op,5,Gesundheit,51,Gesundheitsdienst,4180000.0
+2021,F,EIN,op,5,Gesundheit,52,Umweltschutz,22300.0
+2021,F,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,2771700.0
+2021,F,EIN,op,5,Gesundheit,58,Veterinärmedizin,346000.0
+2021,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,4182900.0
+2021,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,6100.0
+2021,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,500.0
+2021,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,370100.0
+2021,F,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,10400.0
+2021,F,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,166400.0
+2021,F,EIN,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,1200.0
+2021,F,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",300.0
+2021,F,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,580000.0
+2021,F,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",46300.0
+2021,F,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,400000.0
+2021,F,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,4753200.0
+2021,F,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,538752900.0
+2021,F,EIN,op,9,Finanzwirtschaft,93,Umlagen,19086700.0
+2021,F,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,73410000.0
+2021,F,EIN,op,9,Finanzwirtschaft,96,Haftungen,3000100.0
+2021,F,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",100.0
+2022,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,12703000.0
+2022,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,3711600.0
+2022,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,164489700.0
+2022,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,26834800.0
+2022,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,2259500.0
+2022,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,6097900.0
+2022,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2022,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",45601700.0
+2022,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,5000.0
+2022,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,35100.0
+2022,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,100.0
+2022,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,2853000.0
+2022,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,1257500.0
+2022,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,13600.0
+2022,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,88179000.0
+2022,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,155267500.0
+2022,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",19414300.0
+2022,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,1297800.0
+2022,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,39356900.0
+2022,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,568800.0
+2022,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,2482000.0
+2022,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,325400.0
+2022,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,2524100.0
+2022,E,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,64800.0
+2022,E,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,8342800.0
+2022,E,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,104000.0
+2022,E,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,1387000.0
+2022,E,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,637400.0
+2022,E,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,5380700.0
+2022,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,235256800.0
+2022,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,11752400.0
+2022,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,28118400.0
+2022,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,44,Behebung von Notständen,100.0
+2022,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,4335600.0
+2022,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,1667000.0
+2022,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,10864000.0
+2022,E,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,80700.0
+2022,E,AUS,op,5,Gesundheit,51,Gesundheitsdienst,6900400.0
+2022,E,AUS,op,5,Gesundheit,52,Umweltschutz,5278500.0
+2022,E,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,5274800.0
+2022,E,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,44249900.0
+2022,E,AUS,op,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,2200000.0
+2022,E,AUS,op,5,Gesundheit,58,Veterinärmedizin,964600.0
+2022,E,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",110670400.0
+2022,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,62649500.0
+2022,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,2769800.0
+2022,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,5039800.0
+2022,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,209500.0
+2022,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423300.0
+2022,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2022,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,Verkehr-Sonstiges,154500.0
+2022,E,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,14662600.0
+2022,E,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,11495400.0
+2022,E,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,3730000.0
+2022,E,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,2940000.0
+2022,E,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",14488900.0
+2022,E,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670100.0
+2022,E,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,2377800.0
+2022,E,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,61068700.0
+2022,E,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,1059000.0
+2022,E,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,47307600.0
+2022,E,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,18013800.0
+2022,E,AUS,op,9,Finanzwirtschaft,96,Haftungen,2000100.0
+2022,E,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,827300.0
+2022,E,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",200.0
+2022,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,442600.0
+2022,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,751400.0
+2022,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,4586400.0
+2022,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,4280500.0
+2022,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,136900.0
+2022,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1045000.0
+2022,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",4455800.0
+2022,E,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2022,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,95963500.0
+2022,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,152741400.0
+2022,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",12594300.0
+2022,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,514900.0
+2022,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,60000.0
+2022,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,16200.0
+2022,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,374800.0
+2022,E,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,2215400.0
+2022,E,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,11500.0
+2022,E,EIN,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,100.0
+2022,E,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,277000.0
+2022,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,152590400.0
+2022,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,6287500.0
+2022,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,15315700.0
+2022,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,50400.0
+2022,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,19579000.0
+2022,E,EIN,op,5,Gesundheit,51,Gesundheitsdienst,4315000.0
+2022,E,EIN,op,5,Gesundheit,52,Umweltschutz,21000.0
+2022,E,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,2771800.0
+2022,E,EIN,op,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,100.0
+2022,E,EIN,op,5,Gesundheit,58,Veterinärmedizin,346000.0
+2022,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,4448600.0
+2022,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,3100.0
+2022,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,180000.0
+2022,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,468500.0
+2022,E,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,121500.0
+2022,E,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,276400.0
+2022,E,EIN,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,1300.0
+2022,E,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",460400.0
+2022,E,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670000.0
+2022,E,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",46400.0
+2022,E,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,885800.0
+2022,E,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,2956300.0
+2022,E,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,632574100.0
+2022,E,EIN,op,9,Finanzwirtschaft,93,Umlagen,23147200.0
+2022,E,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,90043300.0
+2022,E,EIN,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,7000.0
+2022,E,EIN,op,9,Finanzwirtschaft,96,Haftungen,3000100.0
+2022,E,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",100.0
+2022,F,AUS,fin,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,40691600.0
+2022,F,AUS,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,25000200.0
+2022,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,49500.0
+2022,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,1521600.0
+2022,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,6000.0
+2022,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,11000.0
+2022,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",100.0
+2022,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,21200.0
+2022,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,12100.0
+2022,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,8205300.0
+2022,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",501200.0
+2022,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,1800000.0
+2022,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,985000.0
+2022,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,116200.0
+2022,F,AUS,inv,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,100.0
+2022,F,AUS,inv,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,65200.0
+2022,F,AUS,inv,3,"Kunst, Kultur und Kultus",36,Heimatpflege,282000.0
+2022,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,9000.0
+2022,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,41935600.0
+2022,F,AUS,inv,5,Gesundheit,50,Gesonderte Verwaltung,12400.0
+2022,F,AUS,inv,5,Gesundheit,51,Gesundheitsdienst,5100.0
+2022,F,AUS,inv,5,Gesundheit,52,Umweltschutz,29500.0
+2022,F,AUS,inv,5,Gesundheit,55,Eigene Krankenanstalten,41340100.0
+2022,F,AUS,inv,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,2200000.0
+2022,F,AUS,inv,5,Gesundheit,58,Veterinärmedizin,11900.0
+2022,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,18479400.0
+2022,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,2660600.0
+2022,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,4478200.0
+2022,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,100.0
+2022,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423300.0
+2022,F,AUS,inv,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,6100000.0
+2022,F,AUS,inv,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,40000.0
+2022,F,AUS,inv,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,2400000.0
+2022,F,AUS,inv,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",6010200.0
+2022,F,AUS,inv,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,1850300.0
+2022,F,AUS,inv,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,2434600.0
+2022,F,AUS,inv,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,508700.0
+2022,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,12648700.0
+2022,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,3711600.0
+2022,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,164074300.0
+2022,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,26834800.0
+2022,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,2243700.0
+2022,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,6097400.0
+2022,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2022,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",45601700.0
+2022,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,5000.0
+2022,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,35100.0
+2022,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,100.0
+2022,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,2853000.0
+2022,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,1257500.0
+2022,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,13600.0
+2022,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,88178700.0
+2022,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,147067400.0
+2022,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",18832500.0
+2022,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,1297600.0
+2022,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,37556900.0
+2022,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,568800.0
+2022,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,1497000.0
+2022,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,325400.0
+2022,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,2459000.0
+2022,F,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,64800.0
+2022,F,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,8302400.0
+2022,F,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,104000.0
+2022,F,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,1384600.0
+2022,F,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,358400.0
+2022,F,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,5380700.0
+2022,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,235256800.0
+2022,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,11752400.0
+2022,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,28118400.0
+2022,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,44,Behebung von Notständen,100.0
+2022,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,4326600.0
+2022,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,1667000.0
+2022,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,10863700.0
+2022,F,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,79500.0
+2022,F,AUS,op,5,Gesundheit,51,Gesundheitsdienst,6900200.0
+2022,F,AUS,op,5,Gesundheit,52,Umweltschutz,5262600.0
+2022,F,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,5274800.0
+2022,F,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,2909800.0
+2022,F,AUS,op,5,Gesundheit,58,Veterinärmedizin,963700.0
+2022,F,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",110670400.0
+2022,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,36190400.0
+2022,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,109200.0
+2022,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,561600.0
+2022,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,208700.0
+2022,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2022,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,Verkehr-Sonstiges,154500.0
+2022,F,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,8563500.0
+2022,F,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,11455400.0
+2022,F,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,3730000.0
+2022,F,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,540000.0
+2022,F,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",8488700.0
+2022,F,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670100.0
+2022,F,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,1857600.0
+2022,F,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,58634100.0
+2022,F,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,1059000.0
+2022,F,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,46798900.0
+2022,F,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,18013800.0
+2022,F,AUS,op,9,Finanzwirtschaft,96,Haftungen,2000100.0
+2022,F,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,827300.0
+2022,F,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",200.0
+2022,F,EIN,fin,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,5000000.0
+2022,F,EIN,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,25000300.0
+2022,F,EIN,fin,9,Finanzwirtschaft,98,Haushaltsausgleich,100.0
+2022,F,EIN,inv,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,400.0
+2022,F,EIN,inv,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,10000.0
+2022,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,11100.0
+2022,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",2100.0
+2022,F,EIN,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,89882100.0
+2022,F,EIN,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,225200.0
+2022,F,EIN,inv,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",100.0
+2022,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,442600.0
+2022,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,751400.0
+2022,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,4586000.0
+2022,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,4280500.0
+2022,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,136900.0
+2022,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1045000.0
+2022,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",4455800.0
+2022,F,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2022,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,95963500.0
+2022,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,152741400.0
+2022,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",12595300.0
+2022,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,514900.0
+2022,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,60000.0
+2022,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,16200.0
+2022,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,374800.0
+2022,F,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,2215400.0
+2022,F,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,11500.0
+2022,F,EIN,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,100.0
+2022,F,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,277000.0
+2022,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,152590400.0
+2022,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,6287500.0
+2022,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,15315700.0
+2022,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,50400.0
+2022,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,19579000.0
+2022,F,EIN,op,5,Gesundheit,51,Gesundheitsdienst,4315000.0
+2022,F,EIN,op,5,Gesundheit,52,Umweltschutz,21000.0
+2022,F,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,2771800.0
+2022,F,EIN,op,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,100.0
+2022,F,EIN,op,5,Gesundheit,58,Veterinärmedizin,346000.0
+2022,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,4223500.0
+2022,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,3100.0
+2022,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,180000.0
+2022,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,468500.0
+2022,F,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,121500.0
+2022,F,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,276400.0
+2022,F,EIN,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,1300.0
+2022,F,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",460400.0
+2022,F,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670000.0
+2022,F,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",46300.0
+2022,F,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,885800.0
+2022,F,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,2956300.0
+2022,F,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,632574100.0
+2022,F,EIN,op,9,Finanzwirtschaft,93,Umlagen,23147200.0
+2022,F,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,90043300.0
+2022,F,EIN,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,7000.0
+2022,F,EIN,op,9,Finanzwirtschaft,96,Haftungen,3000100.0
+2022,F,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",100.0
+2023,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,13017600.0
+2023,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,3936000.0
+2023,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,186838200.0
+2023,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,31868000.0
+2023,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,2422300.0
+2023,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,6856600.0
+2023,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2023,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",47684800.0
+2023,E,AUS,op,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,5000.0
+2023,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,135100.0
+2023,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,100.0
+2023,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,3053000.0
+2023,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,1907800.0
+2023,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,18100.0
+2023,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,89970800.0
+2023,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,154952200.0
+2023,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",19691600.0
+2023,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,1091300.0
+2023,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,40185400.0
+2023,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,660900.0
+2023,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,2835500.0
+2023,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,325400.0
+2023,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,3527400.0
+2023,E,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,104000.0
+2023,E,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,12351900.0
+2023,E,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,104000.0
+2023,E,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,1374700.0
+2023,E,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,623400.0
+2023,E,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,6045200.0
+2023,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,249303800.0
+2023,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,23049600.0
+2023,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,28941500.0
+2023,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,44,Behebung von Notständen,100.0
+2023,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,11444700.0
+2023,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,1551300.0
+2023,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,17215900.0
+2023,E,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,32600.0
+2023,E,AUS,op,5,Gesundheit,51,Gesundheitsdienst,24698800.0
+2023,E,AUS,op,5,Gesundheit,52,Umweltschutz,5802900.0
+2023,E,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,6890000.0
+2023,E,AUS,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,540000.0
+2023,E,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,49430100.0
+2023,E,AUS,op,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,1200000.0
+2023,E,AUS,op,5,Gesundheit,58,Veterinärmedizin,964700.0
+2023,E,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",132492400.0
+2023,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,63109800.0
+2023,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,2784900.0
+2023,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,5478800.0
+2023,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,284500.0
+2023,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423300.0
+2023,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2023,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,"Verkehr, Sonstiges",154500.0
+2023,E,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,19266700.0
+2023,E,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,15401000.0
+2023,E,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,11825000.0
+2023,E,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,3640000.0
+2023,E,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",19646100.0
+2023,E,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670100.0
+2023,E,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,2550100.0
+2023,E,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,65839000.0
+2023,E,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,2166100.0
+2023,E,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,48473700.0
+2023,E,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,14085800.0
+2023,E,AUS,op,9,Finanzwirtschaft,96,Haftungen,2000100.0
+2023,E,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,827300.0
+2023,E,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",200.0
+2023,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,453400.0
+2023,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,747700.0
+2023,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,7582000.0
+2023,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,5761400.0
+2023,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,145500.0
+2023,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1101900.0
+2023,E,EIN,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",4440300.0
+2023,E,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2023,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,97884400.0
+2023,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,152021400.0
+2023,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",12874800.0
+2023,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,250100.0
+2023,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,85000.0
+2023,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,16100.0
+2023,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,100.0
+2023,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,586500.0
+2023,E,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,2415200.0
+2023,E,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,11400.0
+2023,E,EIN,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,100.0
+2023,E,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,790100.0
+2023,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,163896300.0
+2023,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,13216900.0
+2023,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,15720500.0
+2023,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,5526800.0
+2023,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,500.0
+2023,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,19956200.0
+2023,E,EIN,op,5,Gesundheit,51,Gesundheitsdienst,16258000.0
+2023,E,EIN,op,5,Gesundheit,52,Umweltschutz,37900.0
+2023,E,EIN,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,100.0
+2023,E,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,2835300.0
+2023,E,EIN,op,5,Gesundheit,58,Veterinärmedizin,346000.0
+2023,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,3478200.0
+2023,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,5100.0
+2023,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,500.0
+2023,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,468500.0
+2023,E,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,1931500.0
+2023,E,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,318100.0
+2023,E,EIN,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,100.0
+2023,E,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",700.0
+2023,E,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670000.0
+2023,E,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",66400.0
+2023,E,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,928900.0
+2023,E,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,8456400.0
+2023,E,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,706965000.0
+2023,E,EIN,op,9,Finanzwirtschaft,93,Umlagen,25770100.0
+2023,E,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,76767200.0
+2023,E,EIN,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,7000.0
+2023,E,EIN,op,9,Finanzwirtschaft,96,Haftungen,3000100.0
+2023,E,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",100.0
+2023,F,AUS,fin,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,43052800.0
+2023,F,AUS,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,31500200.0
+2023,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,42000.0
+2023,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,592600.0
+2023,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,6000.0
+2023,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,114800.0
+2023,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",100.0
+2023,F,AUS,inv,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,21200.0
+2023,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,12100.0
+2023,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,3505200.0
+2023,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",574000.0
+2023,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,1800000.0
+2023,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,100.0
+2023,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,935000.0
+2023,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,147500.0
+2023,F,AUS,inv,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,5000.0
+2023,F,AUS,inv,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,81700.0
+2023,F,AUS,inv,3,"Kunst, Kultur und Kultus",36,Heimatpflege,282000.0
+2023,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,9000.0
+2023,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,35385400.0
+2023,F,AUS,inv,5,Gesundheit,50,Gesonderte Verwaltung,12400.0
+2023,F,AUS,inv,5,Gesundheit,51,Gesundheitsdienst,9100.0
+2023,F,AUS,inv,5,Gesundheit,52,Umweltschutz,56700.0
+2023,F,AUS,inv,5,Gesundheit,55,Eigene Krankenanstalten,46580000.0
+2023,F,AUS,inv,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,1200000.0
+2023,F,AUS,inv,5,Gesundheit,58,Veterinärmedizin,11900.0
+2023,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,21352200.0
+2023,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,2660600.0
+2023,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,4750200.0
+2023,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,100.0
+2023,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423300.0
+2023,F,AUS,inv,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,5972400.0
+2023,F,AUS,inv,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,40000.0
+2023,F,AUS,inv,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,3100000.0
+2023,F,AUS,inv,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",8005200.0
+2023,F,AUS,inv,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,1725400.0
+2023,F,AUS,inv,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,2434600.0
+2023,F,AUS,inv,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,2508700.0
+2023,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,12963500.0
+2023,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,3936000.0
+2023,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,186308000.0
+2023,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,31868000.0
+2023,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,2415700.0
+2023,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,6856100.0
+2023,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2023,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",47684800.0
+2023,F,AUS,op,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,5000.0
+2023,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,135100.0
+2023,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,100.0
+2023,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,3053000.0
+2023,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,1907800.0
+2023,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,18100.0
+2023,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,89970500.0
+2023,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,151452200.0
+2023,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",19098500.0
+2023,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,1091300.0
+2023,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,38385400.0
+2023,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,660900.0
+2023,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,1900500.0
+2023,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,325400.0
+2023,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,3460500.0
+2023,F,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,103300.0
+2023,F,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,12328900.0
+2023,F,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,104000.0
+2023,F,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,1372000.0
+2023,F,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,344400.0
+2023,F,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,6045200.0
+2023,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,249303800.0
+2023,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,23049600.0
+2023,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,28941500.0
+2023,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,44,Behebung von Notständen,100.0
+2023,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,11435700.0
+2023,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,1551300.0
+2023,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,13715800.0
+2023,F,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,31500.0
+2023,F,AUS,op,5,Gesundheit,51,Gesundheitsdienst,24698600.0
+2023,F,AUS,op,5,Gesundheit,52,Umweltschutz,5783300.0
+2023,F,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,6890000.0
+2023,F,AUS,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,540000.0
+2023,F,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,2850100.0
+2023,F,AUS,op,5,Gesundheit,58,Veterinärmedizin,963700.0
+2023,F,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",132492400.0
+2023,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,36485100.0
+2023,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,124300.0
+2023,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,728600.0
+2023,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,283700.0
+2023,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2023,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,"Verkehr, Sonstiges",154500.0
+2023,F,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,13295200.0
+2023,F,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,15361000.0
+2023,F,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,11825000.0
+2023,F,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,540000.0
+2023,F,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",11643900.0
+2023,F,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670100.0
+2023,F,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,1741800.0
+2023,F,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,63404400.0
+2023,F,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,2166100.0
+2023,F,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,45965000.0
+2023,F,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,14085800.0
+2023,F,AUS,op,9,Finanzwirtschaft,96,Haftungen,2000100.0
+2023,F,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,827300.0
+2023,F,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",200.0
+2023,F,EIN,fin,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,5000000.0
+2023,F,EIN,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,81500400.0
+2023,F,EIN,fin,9,Finanzwirtschaft,98,Haushaltsausgleich,100.0
+2023,F,EIN,inv,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,400.0
+2023,F,EIN,inv,0,Vertretungskörper und allgem.Verwaltung,9,Personalbetreuung,10000.0
+2023,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,11100.0
+2023,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",2100.0
+2023,F,EIN,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,83859200.0
+2023,F,EIN,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,226200.0
+2023,F,EIN,inv,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",100.0
+2023,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,0,Landtag,453400.0
+2023,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,1,Landesregierung,747700.0
+2023,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,2,Amt der Landesregierung,7581600.0
+2023,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,3,Bezirkshauptmannschaften,5761400.0
+2023,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,4,Sonderämter und Gerichte,145500.0
+2023,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1101900.0
+2023,F,EIN,op,0,Vertretungskörper und allgem.Verwaltung,8,"Pensionen (ohne Landeslehrer), sow. nicht aufget.",4440300.0
+2023,F,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2023,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,97884400.0
+2023,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,152021400.0
+2023,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",12874800.0
+2023,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,250100.0
+2023,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,85000.0
+2023,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,16100.0
+2023,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,100.0
+2023,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,586500.0
+2023,F,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik u.darstellende Kunst,2415200.0
+2023,F,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonst. Sammlungen,11400.0
+2023,F,EIN,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,100.0
+2023,F,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,790100.0
+2023,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,163896300.0
+2023,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,13216900.0
+2023,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,15720500.0
+2023,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,5526800.0
+2023,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,500.0
+2023,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,19956200.0
+2023,F,EIN,op,5,Gesundheit,51,Gesundheitsdienst,16258000.0
+2023,F,EIN,op,5,Gesundheit,52,Umweltschutz,37900.0
+2023,F,EIN,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,100.0
+2023,F,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,2835300.0
+2023,F,EIN,op,5,Gesundheit,58,Veterinärmedizin,346000.0
+2023,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,3252100.0
+2023,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,5100.0
+2023,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,500.0
+2023,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,468500.0
+2023,F,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung i.d.Land-u.Forstwirtschaft,1931500.0
+2023,F,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,318100.0
+2023,F,EIN,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,100.0
+2023,F,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",700.0
+2023,F,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670000.0
+2023,F,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",66300.0
+2023,F,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen,928900.0
+2023,F,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,8456400.0
+2023,F,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,706965000.0
+2023,F,EIN,op,9,Finanzwirtschaft,93,Umlagen,25770100.0
+2023,F,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,76767200.0
+2023,F,EIN,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,7000.0
+2023,F,EIN,op,9,Finanzwirtschaft,96,Haftungen,3000100.0
+2023,F,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",100.0
+2024,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,13929500.0
+2024,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,3959800.0
+2024,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,204607300.0
+2024,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,3,Bezirkshauptmannschaften,33975600.0
+2024,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,2479000.0
+2024,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,8755400.0
+2024,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2024,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),52853400.0
+2024,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,9,Personalbetreuung,5000.0
+2024,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,120000.0
+2024,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,100.0
+2024,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,3053000.0
+2024,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,9331900.0
+2024,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,153000.0
+2024,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,96171500.0
+2024,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,178033200.0
+2024,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",20841100.0
+2024,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,641100.0
+2024,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,44201700.0
+2024,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,813900.0
+2024,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,2935500.0
+2024,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,342900.0
+2024,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,4431100.0
+2024,E,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,114800.0
+2024,E,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik und darstellende Kunst,13167100.0
+2024,E,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,134500.0
+2024,E,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,1633700.0
+2024,E,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,605600.0
+2024,E,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,5213300.0
+2024,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,272190500.0
+2024,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,29169600.0
+2024,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,33239000.0
+2024,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,44,Behebung von Notständen,100.0
+2024,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,11242300.0
+2024,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,1851300.0
+2024,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,26740300.0
+2024,E,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,33100.0
+2024,E,AUS,op,5,Gesundheit,51,Gesundheitsdienst,12024500.0
+2024,E,AUS,op,5,Gesundheit,52,Umweltschutz,6798100.0
+2024,E,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,12290000.0
+2024,E,AUS,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,540000.0
+2024,E,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,49864300.0
+2024,E,AUS,op,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,1200000.0
+2024,E,AUS,op,5,Gesundheit,58,Veterinärmedizin,1046600.0
+2024,E,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",135895500.0
+2024,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,61457900.0
+2024,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,2690700.0
+2024,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,5177200.0
+2024,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,284500.0
+2024,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423300.0
+2024,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2024,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,"Verkehr, Sonstiges",154500.0
+2024,E,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,16595200.0
+2024,E,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,15407500.0
+2024,E,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,13979000.0
+2024,E,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,2474200.0
+2024,E,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",22305600.0
+2024,E,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,680100.0
+2024,E,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),2587300.0
+2024,E,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,74090600.0
+2024,E,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,2278200.0
+2024,E,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,57273800.0
+2024,E,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,24008800.0
+2024,E,AUS,op,9,Finanzwirtschaft,96,Haftungen,1000100.0
+2024,E,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,700100.0
+2024,E,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",200.0
+2024,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,508300.0
+2024,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,793400.0
+2024,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,8979900.0
+2024,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,3,Bezirkshauptmannschaften,6373400.0
+2024,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,152200.0
+2024,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1146900.0
+2024,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),4797000.0
+2024,E,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2024,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,104406700.0
+2024,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,175268700.0
+2024,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",13685800.0
+2024,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,250100.0
+2024,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,85000.0
+2024,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,2600.0
+2024,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,100.0
+2024,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,751100.0
+2024,E,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik und darstellende Kunst,2554400.0
+2024,E,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,9700.0
+2024,E,EIN,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,100.0
+2024,E,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,430200.0
+2024,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,182613000.0
+2024,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,16971000.0
+2024,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,19363100.0
+2024,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,2664000.0
+2024,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,500.0
+2024,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,19718700.0
+2024,E,EIN,op,5,Gesundheit,51,Gesundheitsdienst,11894700.0
+2024,E,EIN,op,5,Gesundheit,52,Umweltschutz,127900.0
+2024,E,EIN,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,2505000.0
+2024,E,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,34495100.0
+2024,E,EIN,op,5,Gesundheit,58,Veterinärmedizin,346100.0
+2024,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,3522400.0
+2024,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,5100.0
+2024,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,100.0
+2024,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,468500.0
+2024,E,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,151500.0
+2024,E,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,248100.0
+2024,E,EIN,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,100.0
+2024,E,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",831600.0
+2024,E,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670000.0
+2024,E,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",66500.0
+2024,E,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),1292200.0
+2024,E,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,10550300.0
+2024,E,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,745305000.0
+2024,E,EIN,op,9,Finanzwirtschaft,93,Umlagen,26321800.0
+2024,E,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,134899500.0
+2024,E,EIN,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,7000.0
+2024,E,EIN,op,9,Finanzwirtschaft,96,Haftungen,3510000.0
+2024,E,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",250000.0
+2024,F,AUS,fin,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,45470200.0
+2024,F,AUS,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,35000200.0
+2024,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,120000.0
+2024,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,3700.0
+2024,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,454600.0
+2024,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,28000.0
+2024,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,215600.0
+2024,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),100.0
+2024,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,9,Personalbetreuung,21200.0
+2024,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,5600.0
+2024,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,3505200.0
+2024,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",399000.0
+2024,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,1800000.0
+2024,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,100.0
+2024,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,900000.0
+2024,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,101800.0
+2024,F,AUS,inv,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,5000.0
+2024,F,AUS,inv,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,70000.0
+2024,F,AUS,inv,3,"Kunst, Kultur und Kultus",36,Heimatpflege,221500.0
+2024,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,1200000.0
+2024,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,9000.0
+2024,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,3000.0
+2024,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,24685400.0
+2024,F,AUS,inv,5,Gesundheit,50,Gesonderte Verwaltung,12400.0
+2024,F,AUS,inv,5,Gesundheit,51,Gesundheitsdienst,34100.0
+2024,F,AUS,inv,5,Gesundheit,52,Umweltschutz,137000.0
+2024,F,AUS,inv,5,Gesundheit,55,Eigene Krankenanstalten,47000200.0
+2024,F,AUS,inv,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,1200000.0
+2024,F,AUS,inv,5,Gesundheit,58,Veterinärmedizin,11900.0
+2024,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,16783100.0
+2024,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,2539100.0
+2024,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,4360100.0
+2024,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,100.0
+2024,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423300.0
+2024,F,AUS,inv,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,6510100.0
+2024,F,AUS,inv,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,120000.0
+2024,F,AUS,inv,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,2074200.0
+2024,F,AUS,inv,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",7001200.0
+2024,F,AUS,inv,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),3538000.0
+2024,F,AUS,inv,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,2434600.0
+2024,F,AUS,inv,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,2508700.0
+2024,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,13860100.0
+2024,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,3959800.0
+2024,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,203981300.0
+2024,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,3,Bezirkshauptmannschaften,33975600.0
+2024,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,2472000.0
+2024,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,8651100.0
+2024,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2024,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),52853400.0
+2024,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,9,Personalbetreuung,5000.0
+2024,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,120000.0
+2024,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,100.0
+2024,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,3053000.0
+2024,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,9331900.0
+2024,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,153000.0
+2024,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,96171200.0
+2024,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,174533200.0
+2024,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",20214300.0
+2024,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,641100.0
+2024,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,42401700.0
+2024,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,813900.0
+2024,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,2035500.0
+2024,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,342900.0
+2024,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,4355800.0
+2024,F,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,107800.0
+2024,F,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik und darstellende Kunst,13167100.0
+2024,F,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,134500.0
+2024,F,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,1630900.0
+2024,F,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,386500.0
+2024,F,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,5213300.0
+2024,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,272190500.0
+2024,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,29169600.0
+2024,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,33239000.0
+2024,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,44,Behebung von Notständen,100.0
+2024,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,11233300.0
+2024,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,1851300.0
+2024,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,31159400.0
+2024,F,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,31500.0
+2024,F,AUS,op,5,Gesundheit,51,Gesundheitsdienst,12024100.0
+2024,F,AUS,op,5,Gesundheit,52,Umweltschutz,6776700.0
+2024,F,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,12290000.0
+2024,F,AUS,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,540000.0
+2024,F,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,2864100.0
+2024,F,AUS,op,5,Gesundheit,58,Veterinärmedizin,1044300.0
+2024,F,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",135895500.0
+2024,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,34449300.0
+2024,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,151600.0
+2024,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,817100.0
+2024,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,283700.0
+2024,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2024,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,"Verkehr, Sonstiges",154500.0
+2024,F,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,10085000.0
+2024,F,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,15245600.0
+2024,F,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,13979000.0
+2024,F,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,400000.0
+2024,F,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",15303400.0
+2024,F,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,680100.0
+2024,F,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),1695400.0
+2024,F,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,71656000.0
+2024,F,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,2278200.0
+2024,F,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,54765100.0
+2024,F,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,24008800.0
+2024,F,AUS,op,9,Finanzwirtschaft,96,Haftungen,1000100.0
+2024,F,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,700100.0
+2024,F,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",200.0
+2024,F,EIN,fin,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,5000000.0
+2024,F,EIN,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,35000400.0
+2024,F,EIN,fin,9,Finanzwirtschaft,98,Haushaltsausgleich,100.0
+2024,F,EIN,inv,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,300.0
+2024,F,EIN,inv,0,Vertretungskörper und Allgemeine Verwaltung,9,Personalbetreuung,10000.0
+2024,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,11100.0
+2024,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",2200.0
+2024,F,EIN,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,85751600.0
+2024,F,EIN,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,280300.0
+2024,F,EIN,inv,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",100.0
+2024,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,508300.0
+2024,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,793400.0
+2024,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,8979600.0
+2024,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,3,Bezirkshauptmannschaften,6373400.0
+2024,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,152200.0
+2024,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1146900.0
+2024,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),4797000.0
+2024,F,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2024,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,104406700.0
+2024,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,175268700.0
+2024,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",13685700.0
+2024,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,250100.0
+2024,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,85000.0
+2024,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,2600.0
+2024,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,100.0
+2024,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,751100.0
+2024,F,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik und darstellende Kunst,2554400.0
+2024,F,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,9700.0
+2024,F,EIN,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,100.0
+2024,F,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,430200.0
+2024,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,182703000.0
+2024,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,16971000.0
+2024,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,19363100.0
+2024,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,2664000.0
+2024,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,500.0
+2024,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,19718700.0
+2024,F,EIN,op,5,Gesundheit,51,Gesundheitsdienst,11894700.0
+2024,F,EIN,op,5,Gesundheit,52,Umweltschutz,127900.0
+2024,F,EIN,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,2505000.0
+2024,F,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,34495100.0
+2024,F,EIN,op,5,Gesundheit,58,Veterinärmedizin,346100.0
+2024,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,3242100.0
+2024,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,5100.0
+2024,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,100.0
+2024,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,468500.0
+2024,F,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,151500.0
+2024,F,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,248100.0
+2024,F,EIN,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,100.0
+2024,F,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",831600.0
+2024,F,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670000.0
+2024,F,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",66400.0
+2024,F,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),1292200.0
+2024,F,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,9550400.0
+2024,F,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,745305000.0
+2024,F,EIN,op,9,Finanzwirtschaft,93,Umlagen,26321800.0
+2024,F,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,134899500.0
+2024,F,EIN,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,7000.0
+2024,F,EIN,op,9,Finanzwirtschaft,96,Haftungen,3510000.0
+2024,F,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",250000.0
+2025,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,14738600.0
+2025,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,4177400.0
+2025,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,209197200.0
+2025,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,3,Bezirkshauptmannschaften,39869100.0
+2025,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,2567300.0
+2025,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,9306500.0
+2025,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2025,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),56732900.0
+2025,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,9,Personalbetreuung,5000.0
+2025,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,35000.0
+2025,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,5000.0
+2025,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,5219000.0
+2025,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,7111400.0
+2025,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,18000.0
+2025,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,113966800.0
+2025,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,216381900.0
+2025,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",21181800.0
+2025,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,728200.0
+2025,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,48735300.0
+2025,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,857800.0
+2025,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,3331700.0
+2025,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,432000.0
+2025,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,4763900.0
+2025,E,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,113900.0
+2025,E,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik und darstellende Kunst,14251100.0
+2025,E,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,134500.0
+2025,E,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,1597700.0
+2025,E,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,513200.0
+2025,E,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,4566900.0
+2025,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,310419500.0
+2025,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,27810200.0
+2025,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,40884000.0
+2025,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,7975700.0
+2025,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,2117600.0
+2025,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,30750500.0
+2025,E,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,27800.0
+2025,E,AUS,op,5,Gesundheit,51,Gesundheitsdienst,8451000.0
+2025,E,AUS,op,5,Gesundheit,52,Umweltschutz,8351900.0
+2025,E,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,24687500.0
+2025,E,AUS,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,14368000.0
+2025,E,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,5713500.0
+2025,E,AUS,op,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,1272000.0
+2025,E,AUS,op,5,Gesundheit,58,Veterinärmedizin,1053200.0
+2025,E,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",233451800.0
+2025,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,47899500.0
+2025,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,2549700.0
+2025,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,6007900.0
+2025,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,285500.0
+2025,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423300.0
+2025,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2025,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,"Verkehr, Sonstiges",240000.0
+2025,E,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,22347100.0
+2025,E,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,14997000.0
+2025,E,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,12685100.0
+2025,E,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,3184100.0
+2025,E,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",24805100.0
+2025,E,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,750000.0
+2025,E,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),3857100.0
+2025,E,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,86262500.0
+2025,E,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,2468700.0
+2025,E,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,71824300.0
+2025,E,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,29331300.0
+2025,E,AUS,op,9,Finanzwirtschaft,96,Haftungen,1500100.0
+2025,E,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,1700100.0
+2025,E,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",200.0
+2025,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,470400.0
+2025,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,839100.0
+2025,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,10389100.0
+2025,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,3,Bezirkshauptmannschaften,7358900.0
+2025,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,155700.0
+2025,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1143500.0
+2025,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),3929600.0
+2025,E,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2025,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,122637300.0
+2025,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,214867500.0
+2025,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",15151800.0
+2025,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,250100.0
+2025,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,8643400.0
+2025,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,2600.0
+2025,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,100.0
+2025,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,748700.0
+2025,E,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik und darstellende Kunst,2689900.0
+2025,E,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,9100.0
+2025,E,EIN,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,100.0
+2025,E,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,369900.0
+2025,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,203698800.0
+2025,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,15774800.0
+2025,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,23353700.0
+2025,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,3000300.0
+2025,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,101900.0
+2025,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,28868600.0
+2025,E,EIN,op,5,Gesundheit,51,Gesundheitsdienst,3136600.0
+2025,E,EIN,op,5,Gesundheit,52,Umweltschutz,1376800.0
+2025,E,EIN,op,5,Gesundheit,53,Rettungs- und Warndienste,8385000.0
+2025,E,EIN,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,7184100.0
+2025,E,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,10417300.0
+2025,E,EIN,op,5,Gesundheit,58,Veterinärmedizin,346100.0
+2025,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,3117300.0
+2025,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,5100.0
+2025,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,100.0
+2025,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,468500.0
+2025,E,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,151700.0
+2025,E,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,487900.0
+2025,E,EIN,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,100.0
+2025,E,EIN,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,100.0
+2025,E,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",5800.0
+2025,E,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670000.0
+2025,E,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",51500.0
+2025,E,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),1955700.0
+2025,E,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,33000400.0
+2025,E,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,789037100.0
+2025,E,EIN,op,9,Finanzwirtschaft,93,Umlagen,26854600.0
+2025,E,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,150041300.0
+2025,E,EIN,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,100.0
+2025,E,EIN,op,9,Finanzwirtschaft,96,Haftungen,3510000.0
+2025,E,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",250000.0
+2025,F,AUS,fin,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,46854000.0
+2025,F,AUS,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,300.0
+2025,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,48100.0
+2025,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,3700.0
+2025,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,317700.0
+2025,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,54000.0
+2025,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,55200.0
+2025,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),100.0
+2025,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,9,Personalbetreuung,21200.0
+2025,F,AUS,inv,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,55000.0
+2025,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,5100.0
+2025,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,2706000.0
+2025,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",479300.0
+2025,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,1800000.0
+2025,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,100.0
+2025,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,1050100.0
+2025,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,109100.0
+2025,F,AUS,inv,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,3000.0
+2025,F,AUS,inv,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,65100.0
+2025,F,AUS,inv,3,"Kunst, Kultur und Kultus",36,Heimatpflege,221500.0
+2025,F,AUS,inv,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,100.0
+2025,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,100.0
+2025,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,12000.0
+2025,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,200.0
+2025,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,32860900.0
+2025,F,AUS,inv,5,Gesundheit,50,Gesonderte Verwaltung,20900.0
+2025,F,AUS,inv,5,Gesundheit,51,Gesundheitsdienst,34300.0
+2025,F,AUS,inv,5,Gesundheit,52,Umweltschutz,1697000.0
+2025,F,AUS,inv,5,Gesundheit,55,Eigene Krankenanstalten,2741300.0
+2025,F,AUS,inv,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,1272000.0
+2025,F,AUS,inv,5,Gesundheit,58,Veterinärmedizin,11900.0
+2025,F,AUS,inv,5,Gesundheit,59,"Gesundheit, Sonstiges",139651000.0
+2025,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,15298100.0
+2025,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,2385000.0
+2025,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,4800200.0
+2025,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,100.0
+2025,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423300.0
+2025,F,AUS,inv,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,6240000.0
+2025,F,AUS,inv,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,195000.0
+2025,F,AUS,inv,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,2034100.0
+2025,F,AUS,inv,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",7001000.0
+2025,F,AUS,inv,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),2505000.0
+2025,F,AUS,inv,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,54335600.0
+2025,F,AUS,inv,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,2508700.0
+2025,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,14684600.0
+2025,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,4177400.0
+2025,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,208521100.0
+2025,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,3,Bezirkshauptmannschaften,39869100.0
+2025,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,2559900.0
+2025,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,9184500.0
+2025,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2025,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),56732900.0
+2025,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,9,Personalbetreuung,5000.0
+2025,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,35000.0
+2025,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,5000.0
+2025,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,5219000.0
+2025,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,7106200.0
+2025,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,18000.0
+2025,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,113966600.0
+2025,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,213681900.0
+2025,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",20568500.0
+2025,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,728200.0
+2025,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,46935300.0
+2025,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,857800.0
+2025,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,2281500.0
+2025,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,432000.0
+2025,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,4669800.0
+2025,F,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,112000.0
+2025,F,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik und darstellende Kunst,14251100.0
+2025,F,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,134500.0
+2025,F,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,1593100.0
+2025,F,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,294200.0
+2025,F,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,4566900.0
+2025,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,310419500.0
+2025,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,27810200.0
+2025,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,40762900.0
+2025,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,7963700.0
+2025,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,2117200.0
+2025,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,19690400.0
+2025,F,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,26600.0
+2025,F,AUS,op,5,Gesundheit,51,Gesundheitsdienst,8451900.0
+2025,F,AUS,op,5,Gesundheit,52,Umweltschutz,6791700.0
+2025,F,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,24687500.0
+2025,F,AUS,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,14368000.0
+2025,F,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,2972200.0
+2025,F,AUS,op,5,Gesundheit,58,Veterinärmedizin,1050300.0
+2025,F,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",93801000.0
+2025,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,19043800.0
+2025,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,184700.0
+2025,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,1206900.0
+2025,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,283700.0
+2025,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2025,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,"Verkehr, Sonstiges",240000.0
+2025,F,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,16107100.0
+2025,F,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,14792300.0
+2025,F,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,12685100.0
+2025,F,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,650000.0
+2025,F,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",16805100.0
+2025,F,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,750000.0
+2025,F,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),3027600.0
+2025,F,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,82926900.0
+2025,F,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,2468700.0
+2025,F,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,69315600.0
+2025,F,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,29331300.0
+2025,F,AUS,op,9,Finanzwirtschaft,96,Haftungen,1500100.0
+2025,F,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,1700100.0
+2025,F,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",100.0
+2025,F,EIN,fin,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,25000100.0
+2025,F,EIN,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,50000400.0
+2025,F,EIN,fin,9,Finanzwirtschaft,98,Haushaltsausgleich,100.0
+2025,F,EIN,inv,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,300.0
+2025,F,EIN,inv,0,Vertretungskörper und Allgemeine Verwaltung,9,Personalbetreuung,10000.0
+2025,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,11100.0
+2025,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",2300.0
+2025,F,EIN,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,86454500.0
+2025,F,EIN,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,400300.0
+2025,F,EIN,inv,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",100.0
+2025,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,470400.0
+2025,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,839100.0
+2025,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,10388800.0
+2025,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,3,Bezirkshauptmannschaften,7358900.0
+2025,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,155700.0
+2025,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1143500.0
+2025,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),3929600.0
+2025,F,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2025,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,122637300.0
+2025,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,214867500.0
+2025,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",15151700.0
+2025,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,250100.0
+2025,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,8643400.0
+2025,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,2600.0
+2025,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,100.0
+2025,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,748700.0
+2025,F,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik und darstellende Kunst,2689900.0
+2025,F,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,9100.0
+2025,F,EIN,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,100.0
+2025,F,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,369900.0
+2025,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,214703600.0
+2025,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,19020300.0
+2025,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,25382900.0
+2025,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,3000300.0
+2025,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,101900.0
+2025,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,28868600.0
+2025,F,EIN,op,5,Gesundheit,51,Gesundheitsdienst,3136600.0
+2025,F,EIN,op,5,Gesundheit,52,Umweltschutz,1376800.0
+2025,F,EIN,op,5,Gesundheit,53,Rettungs- und Warndienste,8385000.0
+2025,F,EIN,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,7184100.0
+2025,F,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,10417300.0
+2025,F,EIN,op,5,Gesundheit,58,Veterinärmedizin,346100.0
+2025,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,2717100.0
+2025,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,5100.0
+2025,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,100.0
+2025,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,468500.0
+2025,F,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,151700.0
+2025,F,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,487900.0
+2025,F,EIN,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,100.0
+2025,F,EIN,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,100.0
+2025,F,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",5800.0
+2025,F,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,670000.0
+2025,F,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",51400.0
+2025,F,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),1955700.0
+2025,F,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,33000400.0
+2025,F,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,789037100.0
+2025,F,EIN,op,9,Finanzwirtschaft,93,Umlagen,26854600.0
+2025,F,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,150041300.0
+2025,F,EIN,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,100.0
+2025,F,EIN,op,9,Finanzwirtschaft,96,Haftungen,3510000.0
+2025,F,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",250000.0
+2026,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,15529400.0
+2026,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,4130400.0
+2026,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,234959900.0
+2026,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,3,Bezirkshauptmannschaften,40138300.0
+2026,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,2473900.0
+2026,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,9456600.0
+2026,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2026,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),54926100.0
+2026,E,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,9,Personalbetreuung,5000.0
+2026,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,36000.0
+2026,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,5000.0
+2026,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,4554000.0
+2026,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,4395400.0
+2026,E,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,18000.0
+2026,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,122278200.0
+2026,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,219641600.0
+2026,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",22778900.0
+2026,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,990700.0
+2026,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,50072000.0
+2026,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,753900.0
+2026,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,3091800.0
+2026,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,370900.0
+2026,E,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,4108900.0
+2026,E,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,47800.0
+2026,E,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik und darstellende Kunst,14742700.0
+2026,E,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,150000.0
+2026,E,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,1205400.0
+2026,E,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,476300.0
+2026,E,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,3627900.0
+2026,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,347621400.0
+2026,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,24901300.0
+2026,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,46140800.0
+2026,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,9938500.0
+2026,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,1739200.0
+2026,E,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,21451300.0
+2026,E,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,21300.0
+2026,E,AUS,op,5,Gesundheit,51,Gesundheitsdienst,6744200.0
+2026,E,AUS,op,5,Gesundheit,52,Umweltschutz,7599600.0
+2026,E,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,27376500.0
+2026,E,AUS,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,14506500.0
+2026,E,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,11603900.0
+2026,E,AUS,op,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,1300000.0
+2026,E,AUS,op,5,Gesundheit,58,Veterinärmedizin,1182900.0
+2026,E,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",323441600.0
+2026,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,3219500.0
+2026,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,1984000.0
+2026,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,4144600.0
+2026,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,256500.0
+2026,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423300.0
+2026,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2026,E,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,"Verkehr, Sonstiges",67740000.0
+2026,E,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,15371000.0
+2026,E,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,19013100.0
+2026,E,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,13620400.0
+2026,E,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,1322300.0
+2026,E,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",19869100.0
+2026,E,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,720000.0
+2026,E,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),3091800.0
+2026,E,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,93322000.0
+2026,E,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,2326600.0
+2026,E,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,54718000.0
+2026,E,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,18454200.0
+2026,E,AUS,op,9,Finanzwirtschaft,96,Haftungen,6000100.0
+2026,E,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,1000000.0
+2026,E,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",453000.0
+2026,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,547600.0
+2026,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,850800.0
+2026,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,7477000.0
+2026,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,3,Bezirkshauptmannschaften,8654600.0
+2026,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,158100.0
+2026,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1088400.0
+2026,E,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),4733000.0
+2026,E,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2026,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,120355000.0
+2026,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,218064700.0
+2026,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",16233500.0
+2026,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,250100.0
+2026,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,8803000.0
+2026,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,2600.0
+2026,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,100.0
+2026,E,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,563300.0
+2026,E,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik und darstellende Kunst,2896200.0
+2026,E,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,44900.0
+2026,E,EIN,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,100.0
+2026,E,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,142600.0
+2026,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,213561600.0
+2026,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,13822100.0
+2026,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,27612200.0
+2026,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,4500300.0
+2026,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,102000.0
+2026,E,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,23074500.0
+2026,E,EIN,op,5,Gesundheit,51,Gesundheitsdienst,2893100.0
+2026,E,EIN,op,5,Gesundheit,52,Umweltschutz,1290300.0
+2026,E,EIN,op,5,Gesundheit,53,Rettungs- und Warndienste,9960000.0
+2026,E,EIN,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,7253400.0
+2026,E,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,10117700.0
+2026,E,EIN,op,5,Gesundheit,58,Veterinärmedizin,336100.0
+2026,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,5100.0
+2026,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,100.0
+2026,E,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,542500.0
+2026,E,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,120000.0
+2026,E,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,1366500.0
+2026,E,EIN,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,100.0
+2026,E,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",30800.0
+2026,E,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,600000.0
+2026,E,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",51500.0
+2026,E,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),1551900.0
+2026,E,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,60200300.0
+2026,E,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,795146600.0
+2026,E,EIN,op,9,Finanzwirtschaft,93,Umlagen,27738000.0
+2026,E,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,153727400.0
+2026,E,EIN,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,100.0
+2026,E,EIN,op,9,Finanzwirtschaft,96,Haftungen,3520000.0
+2026,E,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",2200000.0
+2026,F,AUS,fin,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,46671000.0
+2026,F,AUS,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,413600100.0
+2026,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,30500.0
+2026,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,3700.0
+2026,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,1424600.0
+2026,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,25000.0
+2026,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,61200.0
+2026,F,AUS,inv,0,Vertretungskörper und Allgemeine Verwaltung,9,Personalbetreuung,21200.0
+2026,F,AUS,inv,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,100.0
+2026,F,AUS,inv,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,55000.0
+2026,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,42000.0
+2026,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,2976900.0
+2026,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",560700.0
+2026,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,2452300.0
+2026,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,100.0
+2026,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,890100.0
+2026,F,AUS,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,115400.0
+2026,F,AUS,inv,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,54000.0
+2026,F,AUS,inv,3,"Kunst, Kultur und Kultus",36,Heimatpflege,202600.0
+2026,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,1246100.0
+2026,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,100.0
+2026,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,14000.0
+2026,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,200.0
+2026,F,AUS,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,32353700.0
+2026,F,AUS,inv,5,Gesundheit,50,Gesonderte Verwaltung,1100.0
+2026,F,AUS,inv,5,Gesundheit,51,Gesundheitsdienst,13700.0
+2026,F,AUS,inv,5,Gesundheit,52,Umweltschutz,50132100.0
+2026,F,AUS,inv,5,Gesundheit,55,Eigene Krankenanstalten,8712000.0
+2026,F,AUS,inv,5,Gesundheit,56,Krankenanstalten anderer Rechtsträger,1300000.0
+2026,F,AUS,inv,5,Gesundheit,58,Veterinärmedizin,300.0
+2026,F,AUS,inv,5,Gesundheit,59,"Gesundheit, Sonstiges",400000000.0
+2026,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,5000.0
+2026,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,1850000.0
+2026,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,3254600.0
+2026,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,100.0
+2026,F,AUS,inv,6,"Straßen- und Wasserbau, Verkehr",65,Schienenverkehr,423300.0
+2026,F,AUS,inv,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,265000.0
+2026,F,AUS,inv,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,1860000.0
+2026,F,AUS,inv,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,1030200.0
+2026,F,AUS,inv,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",6000700.0
+2026,F,AUS,inv,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),619200.0
+2026,F,AUS,inv,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,201816200.0
+2026,F,AUS,inv,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,608700.0
+2026,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,15505400.0
+2026,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,4127900.0
+2026,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,233720000.0
+2026,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,3,Bezirkshauptmannschaften,40138300.0
+2026,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,2457600.0
+2026,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,9336500.0
+2026,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,7,Personalvertretung (ohne Landeslehrer),139000.0
+2026,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),54926100.0
+2026,F,AUS,op,0,Vertretungskörper und Allgemeine Verwaltung,9,Personalbetreuung,5000.0
+2026,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,11,Öffentliche Ordnung,36000.0
+2026,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,12,Sicherheitspolizei,5000.0
+2026,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,16,Feuerwehrwesen,4553900.0
+2026,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,4319800.0
+2026,F,AUS,op,1,Öffentliche Ordnung und Sicherheit,18,Landesverteidigung,18000.0
+2026,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,122278200.0
+2026,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,216674800.0
+2026,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",22233000.0
+2026,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,990700.0
+2026,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,47619700.0
+2026,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,753900.0
+2026,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,2201500.0
+2026,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",27,Erwachsenenbildung,370900.0
+2026,F,AUS,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,4048400.0
+2026,F,AUS,op,3,"Kunst, Kultur und Kultus",30,Gesonderte Verwaltung,46000.0
+2026,F,AUS,op,3,"Kunst, Kultur und Kultus",32,Musik und darstellende Kunst,14742700.0
+2026,F,AUS,op,3,"Kunst, Kultur und Kultus",33,Schrifttum und Sprache,150000.0
+2026,F,AUS,op,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,1200800.0
+2026,F,AUS,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,276200.0
+2026,F,AUS,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,3627900.0
+2026,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,347621400.0
+2026,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,24901300.0
+2026,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,46007700.0
+2026,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,9924500.0
+2026,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,1737800.0
+2026,F,AUS,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,14620200.0
+2026,F,AUS,op,5,Gesundheit,50,Gesonderte Verwaltung,20000.0
+2026,F,AUS,op,5,Gesundheit,51,Gesundheitsdienst,6741500.0
+2026,F,AUS,op,5,Gesundheit,52,Umweltschutz,7555500.0
+2026,F,AUS,op,5,Gesundheit,53,Rettungs- und Warndienste,27376000.0
+2026,F,AUS,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,14506500.0
+2026,F,AUS,op,5,Gesundheit,55,Eigene Krankenanstalten,2891900.0
+2026,F,AUS,op,5,Gesundheit,58,Veterinärmedizin,1181300.0
+2026,F,AUS,op,5,Gesundheit,59,"Gesundheit, Sonstiges",99060600.0
+2026,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",61,Straßenbau,130500.0
+2026,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,134000.0
+2026,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,888400.0
+2026,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,254700.0
+2026,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",66,Schiffsverkehr,600.0
+2026,F,AUS,op,6,"Straßen- und Wasserbau, Verkehr",69,"Verkehr, Sonstiges",67740000.0
+2026,F,AUS,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,15106000.0
+2026,F,AUS,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,17111200.0
+2026,F,AUS,op,7,Wirtschaftsförderung,75,Förderung der Energiewirtschaft,13620400.0
+2026,F,AUS,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,292100.0
+2026,F,AUS,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",13869400.0
+2026,F,AUS,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,720000.0
+2026,F,AUS,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),2744900.0
+2026,F,AUS,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,22095400.0
+2026,F,AUS,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,2326600.0
+2026,F,AUS,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,54109300.0
+2026,F,AUS,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,18454200.0
+2026,F,AUS,op,9,Finanzwirtschaft,96,Haftungen,6000100.0
+2026,F,AUS,op,9,Finanzwirtschaft,97,Verstärkungsmittel,1000000.0
+2026,F,AUS,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",453000.0
+2026,F,EIN,fin,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,213600300.0
+2026,F,EIN,fin,9,Finanzwirtschaft,98,Haushaltsausgleich,100.0
+2026,F,EIN,inv,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,300.0
+2026,F,EIN,inv,0,Vertretungskörper und Allgemeine Verwaltung,9,Personalbetreuung,10000.0
+2026,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,300.0
+2026,F,EIN,inv,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",600.0
+2026,F,EIN,inv,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,765016200.0
+2026,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,0,Landtag,547600.0
+2026,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,1,Landesregierung,850800.0
+2026,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,2,Amt der Landesregierung,7476700.0
+2026,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,3,Bezirkshauptmannschaften,8654600.0
+2026,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,4,Sonderämter/Gerichte,158100.0
+2026,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,5,Sonstige Aufgaben der allgemeinen Verwaltung,1088400.0
+2026,F,EIN,op,0,Vertretungskörper und Allgemeine Verwaltung,8,Pensionen (ohne Landeslehrer) (soweit nicht aufgeteilt),4733000.0
+2026,F,EIN,op,1,Öffentliche Ordnung und Sicherheit,17,Katastrophendienst,100.0
+2026,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",20,Gesonderte Verwaltung,120355000.0
+2026,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",21,Allgemeinbildender Unterricht,218064700.0
+2026,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",22,"Berufsbild. Unterricht,Anst.d.Lehrer-u.Erz.Bildung",16233300.0
+2026,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",23,Förderung des Unterrichts,250100.0
+2026,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",24,Vorschulische Erziehung,8803000.0
+2026,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",25,Außerschulische Jugenderziehung,2600.0
+2026,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",26,Sport und außerschulische Leibeserziehung,100.0
+2026,F,EIN,op,2,"Unterricht, Erziehung, Sport und Wissenschaft",28,Forschung und Wissenschaft,563300.0
+2026,F,EIN,op,3,"Kunst, Kultur und Kultus",32,Musik und darstellende Kunst,2896200.0
+2026,F,EIN,op,3,"Kunst, Kultur und Kultus",34,Museen und sonstige Sammlungen,44900.0
+2026,F,EIN,op,3,"Kunst, Kultur und Kultus",36,Heimatpflege,100.0
+2026,F,EIN,op,3,"Kunst, Kultur und Kultus",38,Sonstige Kulturpflege,142600.0
+2026,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,41,Allgemeine öffentliche Wohlfahrt,211990900.0
+2026,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,42,Freie Wohlfahrt,13822100.0
+2026,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,43,Jugendwohlfahrt,27612200.0
+2026,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,45,Sozialpolitische Maßnahmen,4500300.0
+2026,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,46,Familienpolitische Maßnahmen,102000.0
+2026,F,EIN,op,4,Soziale Wohlfahrt und Wohnbauförderung,48,Wohnbauförderung,23074500.0
+2026,F,EIN,op,5,Gesundheit,51,Gesundheitsdienst,2893100.0
+2026,F,EIN,op,5,Gesundheit,52,Umweltschutz,1290300.0
+2026,F,EIN,op,5,Gesundheit,53,Rettungs- und Warndienste,9960000.0
+2026,F,EIN,op,5,Gesundheit,54,Ausbildung im Gesundheitsdienst,7253400.0
+2026,F,EIN,op,5,Gesundheit,55,Eigene Krankenanstalten,10117700.0
+2026,F,EIN,op,5,Gesundheit,58,Veterinärmedizin,336100.0
+2026,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",62,Allgemeiner Wasserbau,5100.0
+2026,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",63,Schutzwasserbau,100.0
+2026,F,EIN,op,6,"Straßen- und Wasserbau, Verkehr",64,Straßenverkehr,542500.0
+2026,F,EIN,op,7,Wirtschaftsförderung,71,Grundlagenverbesserung in der Land- und Forstwirtschaft,120000.0
+2026,F,EIN,op,7,Wirtschaftsförderung,74,Sonstige Förderung der Land- und Forstwirtschaft,1366500.0
+2026,F,EIN,op,7,Wirtschaftsförderung,77,Förderung des Fremdenverkehrs,100.0
+2026,F,EIN,op,7,Wirtschaftsförderung,78,"Förderung von Handel, Gewerbe und Industrie",30800.0
+2026,F,EIN,op,8,Dienstleistungen,82,Betriebsähnliche Einrichtungen und Betriebe,600000.0
+2026,F,EIN,op,8,Dienstleistungen,84,"Liegenschaften, Wohn- und Geschäftsgebäude",51500.0
+2026,F,EIN,op,8,Dienstleistungen,89,Wirtschaftliche Unternehmungen (Fortsetzung),1551900.0
+2026,F,EIN,op,9,Finanzwirtschaft,91,Kap.Verm.u.Stiftungen ohne eigene Rechtspers.,60200300.0
+2026,F,EIN,op,9,Finanzwirtschaft,92,Öffentliche Abgaben,795146600.0
+2026,F,EIN,op,9,Finanzwirtschaft,93,Umlagen,27738000.0
+2026,F,EIN,op,9,Finanzwirtschaft,94,Finanzzuweisungen und Zuschüsse,153727400.0
+2026,F,EIN,op,9,Finanzwirtschaft,95,Nicht aufteilbare Schulden,100.0
+2026,F,EIN,op,9,Finanzwirtschaft,96,Haftungen,3520000.0
+2026,F,EIN,op,9,Finanzwirtschaft,99,"Jahresergeb.,Überg.u.Übern.d.Jahreserg.Abw.d.Vorj.",2200000.0

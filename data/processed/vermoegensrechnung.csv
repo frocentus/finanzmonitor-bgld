@@ -1,0 +1,506 @@
+jahr,ebene,position,bezeichnung,seite,code,anfang,ende
+2020,0,A,Langfristiges Vermögen,aktiva,10,2737042667.8199997,2601623691.97
+2020,1,A.I,Immaterielle Vermögenswerte,aktiva,101,86401.89,65944.64
+2020,2,A.I.1,Immaterielle Vermögenswerte,aktiva,1010,86401.89,65944.64
+2020,1,A.II,Sachanlagen,aktiva,102,951680685.8799999,939221008.83
+2020,2,A.II.1,"Grundstücke, Grundstückseinrichtungen und Infrastruktur",aktiva,1021,815344479.63,791219304.41
+2020,2,A.II.2,Gebäude und Bauten,aktiva,1022,1274066.4,1241459.24
+2020,2,A.II.4,Sonderanlagen,aktiva,1024,1812639.66,1957535.46
+2020,2,A.II.5,"Technische Anlagen, Fahrzeuge und Maschinen",aktiva,1025,16499949.52,17418998.99
+2020,2,A.II.6,"Amts-, Betriebs- und Geschäftsausstattung",aktiva,1026,2363420.67,2002689.92
+2020,2,A.II.7,Kulturgüter,aktiva,1027,3811203.55,3894209.39
+2020,2,A.II.8,Geleistete Anzahlungen für Anlagen und Anlagen in Bau,aktiva,1028,110574926.45,121486811.42
+2020,1,A.III,Aktive Finanzinstrumente/Langfristiges Finanzvermögen,aktiva,103,225000000.0,170000000.0
+2020,2,A.III.2,Zur Veräußerung verfügbare Finanzinstrumente,aktiva,1032,225000000.0,170000000.0
+2020,1,A.IV,Beteiligungen,aktiva,104,54878957.460000016,57731256.38
+2020,2,A.IV.1,Beteiligungen an verbundenen Unternehmen,aktiva,1041,8240772.74000001,10957313.62
+2020,2,A.IV.2,Beteiligungen an assoziierten Unternehmen,aktiva,1042,553752.71,574714.86
+2020,2,A.IV.3,Sonstige Beteiligungen,aktiva,1043,2345054.93,2117861.85
+2020,2,A.IV.4,"Verwaltete Einrichtungen, die der Kontrolle unterliegen",aktiva,1044,43739377.080000006,44081366.05
+2020,1,A.V,Langfristige Forderungen,aktiva,106,1505396622.59,1434605482.12
+2020,2,A.V.1,Langfristige Forderungen aus Lieferungen und Leistungen,aktiva,1061,894486.77,888486.77
+2020,2,A.V.2,Langfristige Forderungen aus gewährten Darlehen,aktiva,1062,1496703715.49,1422474514.89
+2020,2,A.V.3,Sonstige langfristige Forderungen,aktiva,1063,7798420.33,11242480.46
+2020,0,B,Kurzfristiges Vermögen,aktiva,11,265076781.89000002,450297792.21
+2020,1,B.I,Kurzfristige Forderungen,aktiva,113,56043709.46,124967286.68
+2020,2,B.I.1,Kurzfristige Forderungen aus Lieferungen und Leistungen,aktiva,1131,48187149.05,382056.94
+2020,2,B.I.2,Kurzfristige Forderungen aus Abgaben,aktiva,1132,213669.93000000008,3276421.23
+2020,2,B.I.3,Sonstige kurzfristige Forderungen,aktiva,1133,6632008.880000001,117896589.12
+2020,2,B.I.4,Sonstige kurzfristige Forderungen (nicht voranschlagswirksam,aktiva,1134,1010881.6,3412219.39
+2020,1,B.II,Vorräte,aktiva,114,1775845.73,1680396.71
+2020,2,B.II.1,Vorräte,aktiva,1141,1775845.73,1680396.71
+2020,1,B.III,Liquide Mittel,aktiva,115,179922917.49,304062853.96
+2020,2,B.III.1,"Kassa, Bankguthaben, Schecks",aktiva,1151,179922917.49,304062853.96
+2020,1,B.IV,Aktive Finanzinstrumente/Kurzfristiges Finanzvermögen,aktiva,116,0.0,120.0
+2020,2,B.IV.1,Aktive Finanzinstrumente/Kurzfristiges Finanzvermögen,aktiva,1160,0.0,120.0
+2020,1,B.V,Aktive Rechnungsabgrenzung,aktiva,117,27334309.209999997,19587134.86
+2020,2,B.V.1,Aktive Rechnungsabgrenzung,aktiva,1170,27334309.209999997,19587134.86
+2020,SU,,Summe Aktiva (10 + 11),aktiva,,3002119449.7099996,3051921484.18
+2020,0,C,Nettovermögen (Ausgleichsposten),passiva,12,1355997065.1,1350688634.49
+2020,1,C.I,Saldo der Eröffnungsbilanz,passiva,121,1355997065.1,1355997065.1
+2020,2,C.I.1,Saldo der Eröffnungsbilanz,passiva,1210,1355997065.1,1355997065.1
+2020,1,C.II,Kumuliertes Nettoergebnis,passiva,122,0.0,-8076370.17
+2020,2,C.II.1,Kumuliertes Nettoergebnis,passiva,1220,0.0,-8076370.17
+2020,1,C.IV,Neubewertungsrücklagen (Umbewertungskonto),passiva,124,0.0,2767939.56
+2020,2,C.IV.1,Neubewertungsrücklagen (Umbewertungskonto),passiva,1240,0.0,2767939.56
+2020,0,D,Sonderposten Investitionszuschüsse (Kapitaltransfers),passiva,13,37182500.0,37219000.0
+2020,1,D.I,Investitionszuschüsse,passiva,131,37182500.0,37219000.0
+2020,2,D.I.1,Investitionszuschüsse von Trägern öffentlichen Rechts,passiva,1311,37182500.0,37219000.0
+2020,0,E,Langfristige Fremdmittel,passiva,14,1125473999.8,1215051420.31
+2020,1,E.I,"Langfristige Finanzschulden, netto",passiva,141,702698361.59,776699058.99
+2020,2,E.I.1,Langfristige Finanzschulden,passiva,1411,702698361.59,776699058.99
+2020,1,E.II,Langfristige Verbindlichkeiten,passiva,142,215121648.25,223399245.83
+2020,2,E.II.2,Leasingverbindlichkeiten,passiva,1422,24870.61,0.0
+2020,2,E.II.3,Sonstige langfristige Verbindlichkeiten,passiva,1423,215096777.64,223399245.83
+2020,1,E.III,Langfristige Rückstellungen,passiva,143,207653989.96,214953115.49
+2020,2,E.III.1,Rückstellungen für Abfertigungen,passiva,1431,67098783.91,67668551.17
+2020,2,E.III.2,Rückstellungen für Jubiläumszuwendungen,passiva,1432,41656877.37,41747418.69
+2020,2,E.III.3,Rückstellungen für Haftungen,passiva,1433,194250.0,720000.0
+2020,2,E.III.6,Sonstige langfristige Rückstellungen,passiva,1436,98704078.68,104817145.63
+2020,0,F,Kurzfristige Fremdmittel,passiva,15,483465884.81,448962429.38
+2020,1,F.I,"Kurzfristige Finanzschulden, netto",passiva,151,118785257.97,91979302.6
+2020,2,F.I.1,Kurzfristige Finanzschulden,passiva,1511,118785257.97,91979302.6
+2020,1,F.II,Kurzfristige Verbindlichkeiten,passiva,152,256772261.66000003,263555118.36
+2020,2,F.II.1,Kurzfristige Verbindlichkeiten aus Lieferungen und Leistunge,passiva,1521,17056730.27,51436041.63
+2020,,,Kurzfristige Verbindlichkeiten aus Abgaben,passiva,1522,0.0,2216.95
+2020,2,F.II.2,Sonstige kurzfristige Verbindlichkeiten,passiva,1523,92124029.6,59891300.55
+2020,2,F.II.3,Sonstige kurzfristige Verbindlichkeiten (nicht voranschlagsw,passiva,1524,147591501.79000002,152225559.23
+2020,1,F.III,Kurzfristige Rückstellungen,passiva,153,40059959.95000001,16526904.77
+2020,2,F.III.1,Rückstellungen für Prozesskosten,passiva,1531,24997938.05,647688.56
+2020,2,F.III.2,Rückstellungen für ausstehende Rechnungen,passiva,1532,169284.67,0.0
+2020,2,F.III.3,Rückstellungen für nicht konsumierte Urlaube,passiva,1533,14320319.21,14694123.18
+2020,2,F.III.4,Sonstige kurzfristige Rückstellungen,passiva,1534,572418.02,1185093.03
+2020,1,F.IV,Passive Rechnungsabgrenzung,passiva,154,67848405.23,76901103.65
+2020,2,F.IV.1,Passive Rechnungsabgrenzung,passiva,1540,67848405.23,76901103.65
+2020,SU,,Summe Passiva (12 + 13 + 14 + 15),passiva,,3002119449.7099996,3051921484.1800003
+2021,,,Aktiva,aktiva,AKTIVA,3055566132.3900003,2985112951.2
+2021,0,A,Langfristiges Vermögen,aktiva,10,2603669578.5400004,2452635140.37
+2021,1,A.I,Immaterielle Vermögenswerte,aktiva,101,616919.68,615253.06
+2021,2,A.I.1,Immaterielle Vermögenswerte,aktiva,1010,616919.68,615253.06
+2021,1,A.II,Sachanlagen,aktiva,102,943328383.7199999,930393028.03
+2021,2,A.II.1,"Grundstücke, Grundstückseinrichtungen und Infrastruktur",aktiva,1021,791219304.41,767094129.19
+2021,2,A.II.2,Gebäude und Bauten,aktiva,1022,1241459.24,1197065.11
+2021,2,A.II.4,Sonderanlagen,aktiva,1024,4238560.2,3860659.66
+2021,2,A.II.5,"Technische Anlagen, Fahrzeuge und Maschinen",aktiva,1025,17485259.619999997,17862469.68
+2021,2,A.II.6,"Amts-, Betriebs- und Geschäftsausstattung",aktiva,1026,3533713.24,3682831.56
+2021,2,A.II.7,Kulturgüter,aktiva,1027,3894209.39,3914064.02
+2021,2,A.II.8,Geleistete Anzahlungen für Anlagen und Anlagen in Bau,aktiva,1028,121715877.62,132781808.81
+2021,1,A.III,Aktive Finanzinstrumente/Langfristiges Finanzvermögen,aktiva,103,170000000.0,115000000.0
+2021,2,A.III.2,Zur Veräußerung verfügbare Finanzinstrumente,aktiva,1032,170000000.0,115000000.0
+2021,1,A.IV,Beteiligungen,aktiva,104,55118793.019999996,30873669.27
+2021,2,A.IV.1,Beteiligungen an verbundenen Unternehmen,aktiva,1041,8344850.26,8343084.07
+2021,2,A.IV.2,Beteiligungen an assoziierten Unternehmen,aktiva,1042,574714.86,25668.52
+2021,2,A.IV.3,Sonstige Beteiligungen,aktiva,1043,2117861.85,2116276.97
+2021,2,A.IV.4,"Verwaltete Einrichtungen, die der Kontrolle unterliegen",aktiva,1044,44081366.05,20388639.71
+2021,1,A.V,Langfristige Forderungen,aktiva,106,1434605482.1200001,1375753190.01
+2021,2,A.V.1,Langfristige Forderungen aus Lieferungen und Leistungen,aktiva,1061,888486.77,894808.25
+2021,2,A.V.2,Langfristige Forderungen aus gewährten Darlehen,aktiva,1062,1422474514.89,1360761274.17
+2021,2,A.V.3,Sonstige langfristige Forderungen,aktiva,1063,11242480.46,14097107.59
+2021,0,B,Kurzfristiges Vermögen,aktiva,11,451896553.84999996,532477810.83
+2021,1,B.I,Kurzfristige Forderungen,aktiva,113,125243831.05000001,200099944.46
+2021,2,B.I.1,Kurzfristige Forderungen aus Lieferungen und Leistungen,aktiva,1131,447857.15,2166769.81
+2021,2,B.I.2,Kurzfristige Forderungen aus Abgaben,aktiva,1132,3276421.23,50088064.3
+2021,2,B.I.3,Sonstige kurzfristige Forderungen,aktiva,1133,117991993.9,140792396.38
+2021,2,B.I.4,Sonstige kurzfristige Forderungen (nicht voranschlagswirksam,aktiva,1134,3527558.77,7052713.97
+2021,1,B.II,Vorräte,aktiva,114,1734591.44,2043733.52
+2021,2,B.II.1,Vorräte,aktiva,1141,1734591.44,2043733.52
+2021,2,B.II.2,Gegebene Anzahlungen auf Vorräte,aktiva,1142,0.0,0.0
+2021,1,B.III,Liquide Mittel,aktiva,115,304975896.38,308793352.48
+2021,2,B.III.1,"Kassa, Bankguthaben, Schecks",aktiva,1151,304975896.38,308793352.48
+2021,2,B.III.2,Zahlungsmittelreserven,aktiva,1152,0.0,0.0
+2021,1,B.IV,Aktive Finanzinstrumente/Kurzfristiges Finanzvermögen,aktiva,116,120.0,120.0
+2021,2,B.IV.1,Aktive Finanzinstrumente/Kurzfristiges Finanzvermögen,aktiva,1160,120.0,120.0
+2021,1,B.V,Aktive Rechnungsabgrenzung,aktiva,117,19942114.98,21540660.37
+2021,2,B.V.1,Aktive Rechnungsabgrenzung,aktiva,1170,19942114.98,21540660.37
+2021,SU,,Summe Aktiva (10 + 11),aktiva,,3055566132.3900003,2985112951.2
+2021,,,Passiva,passiva,PASSIVA,3055566132.39,2985112951.2
+2021,0,C,Nettovermögen (Ausgleichsposten),passiva,12,1353177531.87,1319678349.39
+2021,1,C.I,Saldo der Eröffnungsbilanz,passiva,121,1355997065.1,1426358930.36
+2021,2,C.I.1,Saldo der Eröffnungsbilanz,passiva,1210,1355997065.1,1426358930.36
+2021,1,C.II,Kumuliertes Nettoergebnis,passiva,122,-3010009.4299999997,108355698.83
+2021,2,C.II.1,Kumuliertes Nettoergebnis,passiva,1220,-3010009.4299999997,108355698.83
+2021,1,C.III,Haushaltsrücklagen,passiva,123,-0.0,-0.0
+2021,2,C.III.1,Haushaltsrücklagen,passiva,1230,-0.0,-0.0
+2021,1,C.IV,Neubewertungsrücklagen (Umbewertungskonto),passiva,124,190476.2000000002,1675117.86
+2021,2,C.IV.1,Neubewertungsrücklagen (Umbewertungskonto),passiva,1240,190476.2000000002,1675117.86
+2021,1,C.V,Fremdwährungsumrechnungsrücklagen,passiva,125,-0.0,-0.0
+2021,2,C.V.1,Fremdwährungsumrechnungsrücklagen,passiva,1250,-0.0,-0.0
+2021,0,D,Sonderposten Investitionszuschüsse (Kapitaltransfers),passiva,13,37450085.19,37489400.35
+2021,1,D.I,Investitionszuschüsse,passiva,131,37450085.19,37489400.35
+2021,2,D.I.1,Investitionszuschüsse von Trägern öffentlichen Rechts,passiva,1311,37450085.19,37489400.35
+2021,0,E,Langfristige Fremdmittel,passiva,14,1215051420.31,1219630274.59
+2021,1,E.I,"Langfristige Finanzschulden, netto",passiva,141,776699058.99,800507531.09
+2021,2,E.I.1,Langfristige Finanzschulden,passiva,1411,776699058.99,800507531.09
+2021,1,E.II,Langfristige Verbindlichkeiten,passiva,142,223399245.83,223401345.83
+2021,2,E.II.1,Langfristige Verbindlichkeiten aus Lieferungen und Leistunge,passiva,1421,-0.0,-0.0
+2021,2,E.II.2,Leasingverbindlichkeiten,passiva,1422,-0.0,-0.0
+2021,2,E.II.3,Sonstige langfristige Verbindlichkeiten,passiva,1423,223399245.83,223401345.83
+2021,1,E.III,Langfristige Rückstellungen,passiva,143,214953115.49,195721397.67
+2021,2,E.III.1,Rückstellungen für Abfertigungen,passiva,1431,67668551.17,66516638.59
+2021,2,E.III.2,Rückstellungen für Jubiläumszuwendungen,passiva,1432,41747418.69,42164467.84
+2021,2,E.III.3,Rückstellungen für Haftungen,passiva,1433,720000.0,678593.68
+2021,2,E.III.6,Sonstige langfristige Rückstellungen,passiva,1436,104817145.63,86361697.56
+2021,0,F,Kurzfristige Fremdmittel,passiva,15,449887095.02,408314926.87
+2021,1,F.I,"Kurzfristige Finanzschulden, netto",passiva,151,91979302.6,65691527.9
+2021,2,F.I.1,Kurzfristige Finanzschulden,passiva,1511,91979302.6,65691527.9
+2021,1,F.II,Kurzfristige Verbindlichkeiten,passiva,152,263866317.92,239848659.99
+2021,2,F.II.1,Kurzfristige Verbindlichkeiten aus Lieferungen und Leistunge,passiva,1521,51461227.970000006,54712336.56
+2021,,,Kurzfristige Verbindlichkeiten aus Abgaben,passiva,1522,2216.95,36507.81
+2021,2,F.II.2,Sonstige kurzfristige Verbindlichkeiten,passiva,1523,60012656.98,94485761.37
+2021,2,F.II.3,Sonstige kurzfristige Verbindlichkeiten (nicht voranschlagsw,passiva,1524,152390216.01999998,90614054.25
+2021,1,F.III,Kurzfristige Rückstellungen,passiva,153,16729857.809999999,28416950.48
+2021,2,F.III.1,Rückstellungen für Prozesskosten,passiva,1531,647688.56,969374.28
+2021,2,F.III.2,Rückstellungen für ausstehende Rechnungen,passiva,1532,-0.0,516672.55
+2021,2,F.III.3,Rückstellungen für nicht konsumierte Urlaube,passiva,1533,14824728.28,18747643.82
+2021,2,F.III.4,Sonstige kurzfristige Rückstellungen,passiva,1534,1257440.97,8183259.83
+2021,1,F.IV,Passive Rechnungsabgrenzung,passiva,154,77311616.69000001,74357788.5
+2021,2,F.IV.1,Passive Rechnungsabgrenzung,passiva,1540,77311616.69000001,74357788.5
+2021,SU,,Summe Passiva (12 + 13 + 14 + 15),passiva,,3055566132.39,2985112951.2
+2022,0,A,Langfristiges Vermögen,aktiva,10,2452635140.37,2370553213.53
+2022,1,A.I,Immaterielle Vermögenswerte,aktiva,101,615253.06,754998.44
+2022,2,A.I.1,Immaterielle Vermögenswerte,aktiva,1010,615253.06,754998.44
+2022,1,A.II,Sachanlagen,aktiva,102,930393028.03,921450237.55
+2022,2,A.II.1,"Grundstücke, Grundstückseinrichtungen und Infrastruktur",aktiva,1021,767094129.19,742968953.97
+2022,2,A.II.2,Gebäude und Bauten,aktiva,1022,1197065.11,1164579.78
+2022,2,A.II.3,Wasser- und Abwasserbauten und -anlagen,aktiva,1023,0.0,0.0
+2022,2,A.II.4,Sonderanlagen,aktiva,1024,3860659.66,3886069.7
+2022,2,A.II.5,"Technische Anlagen, Fahrzeuge und Maschinen",aktiva,1025,17862469.68,19915110.81
+2022,2,A.II.6,"Amts-, Betriebs- und Geschäftsausstattung",aktiva,1026,3682831.56,3628145.3
+2022,2,A.II.7,Kulturgüter,aktiva,1027,3914064.02,4033135.16
+2022,2,A.II.8,Geleistete Anzahlungen für Anlagen und Anlagen in Bau,aktiva,1028,132781808.81,145854242.83
+2022,1,A.III,Aktive Finanzinstrumente/Langfristiges Finanzvermögen,aktiva,103,115000000.0,110000000.0
+2022,2,A.III.1,Bis zur Endfälligkeit gehaltene Finanzinstrumente,aktiva,1031,0.0,0.0
+2022,2,A.III.2,Zur Veräußerung verfügbare Finanzinstrumente,aktiva,1032,115000000.0,110000000.0
+2022,2,A.III.3,Parizipations- und Hybridkapital,aktiva,1033,0.0,0.0
+2022,2,A.III.4,Derivative Finanzinstrumente ohne Grundgeschäft,aktiva,1034,0.0,0.0
+2022,1,A.IV,Beteiligungen,aktiva,104,30873669.27,36997213.62
+2022,2,A.IV.1,Beteiligungen an verbundenen Unternehmen,aktiva,1041,8343084.07,8347477.16
+2022,2,A.IV.2,Beteiligungen an assoziierten Unternehmen,aktiva,1042,25668.52,19567.61
+2022,2,A.IV.3,Sonstige Beteiligungen,aktiva,1043,2116276.97,2285910.95
+2022,2,A.IV.4,"Verwaltete Einrichtungen, die der Kontrolle unterliegen",aktiva,1044,20388639.71,26344257.9
+2022,1,A.V,Langfristige Forderungen,aktiva,106,1375753190.01,1301350763.92
+2022,2,A.V.1,Langfristige Forderungen aus Lieferungen und Leistungen,aktiva,1061,894808.25,894808.25
+2022,2,A.V.2,Langfristige Forderungen aus gewährten Darlehen,aktiva,1062,1360761274.17,1290327723.2
+2022,2,A.V.3,Sonstige langfristige Forderungen,aktiva,1063,14097107.59,10128232.47
+2022,0,B,Kurzfristiges Vermögen,aktiva,11,532477810.83,446292312.16
+2022,1,B.I,Kurzfristige Forderungen,aktiva,113,200100135.16,191352250.53
+2022,2,B.I.1,Kurzfristige Forderungen aus Lieferungen und Leistungen1,aktiva,1131,2166840.51,993318.88
+2022,2,B.I.2,Kurzfristige Forderungen aus Abgaben,aktiva,1132,50088064.3,51500102.38
+2022,2,B.I.3,Sonstige kurzfristige Forderungen2,aktiva,1133,140792516.38,127190247.88
+2022,2,B.I.4,Sonstige kurzfristige Forderungen (nicht voranschlagswirksam,aktiva,1134,7052713.97,11668581.39
+2022,1,B.II,Vorräte,aktiva,114,2043733.52,2509035.02
+2022,2,B.II.1,Vorräte,aktiva,1141,2043733.52,2509035.02
+2022,2,B.II.2,Gegebene Anzahlungen auf Vorräte,aktiva,1142,0.0,0.0
+2022,1,B.III,Liquide Mittel,aktiva,115,308793281.78,242203629.32
+2022,2,B.III.1,"Kassa, Bankguthaben, Schecks",aktiva,1151,308793281.78,242203629.32
+2022,2,B.III.2,Zahlungsmittelreserven,aktiva,1152,0.0,0.0
+2022,1,B.IV,Aktive Finanzinstrumente/Kurzfristiges Finanzvermögen,aktiva,116,0.0,0.0
+2022,2,B.IV.1,Aktive Finanzinstrumente/Kurzfristiges Finanzvermögen,aktiva,1160,0.0,0.0
+2022,1,B.V,Aktive Rechnungsabgrenzung,aktiva,117,21540660.37,10227397.29
+2022,2,B.V.1,Aktive Rechnungsabgrenzung,aktiva,1170,21540660.37,10227397.29
+2022,SU,,Summe Aktiva (10 + 11),aktiva,,2985112951.2,2816845525.69
+2022,0,C,Nettovermögen (Ausgleichsposten),passiva,12,1319678349.39,1351766773.6
+2022,1,C.I,Saldo der Eröffnungsbilanz,passiva,121,1426358930.36,1479931193.83
+2022,2,C.I.1,Saldo der Eröffnungsbilanz,passiva,1210,1426358930.36,1479931193.83
+2022,1,C.II,Kumuliertes Nettoergebnis,passiva,122,108355698.83,-136065655.25
+2022,2,C.II.1,Kumuliertes Nettoergebnis,passiva,1220,108355698.83,-136065655.25
+2022,1,C.III,Haushaltsrücklagen,passiva,123,0.0,0.0
+2022,2,C.III.1,Haushaltsrücklagen,passiva,1230,0.0,0.0
+2022,1,C.IV,Neubewertungsrücklagen (Umbewertungskonto),passiva,124,1675117.86,7901235.02
+2022,2,C.IV.1,Neubewertungsrücklagen (Umbewertungskonto),passiva,1240,1675117.86,7901235.02
+2022,1,C.V,Fremdwährungsumrechnungsrücklagen,passiva,125,0.0,0.0
+2022,2,C.V.1,Fremdwährungsumrechnungsrücklagen,passiva,1250,0.0,0.0
+2022,0,D,Sonderposten Investitionszuschüsse (Kapitaltransfers),passiva,13,37489400.35,39725095.4
+2022,1,D.I,Investitionszuschüsse,passiva,131,37489400.35,39725095.4
+2022,2,D.I.1,Investitionszuschüsse von Trägern öffentlichen Rechts,passiva,1311,37489400.35,37488715.51
+2022,2,D.I.2,Investitionszuschüsse von Beteiligungen,passiva,1312,0.0,0.0
+2022,2,D.I.3,Investitionszuschüsse von übrigen,passiva,1313,0.0,2236379.89
+2022,0,E,Langfristige Fremdmittel,passiva,14,1219630274.59,1052449131.77
+2022,1,E.I,"Langfristige Finanzschulden, netto",passiva,141,800507531.09,750304851.87
+2022,2,E.I.1,Langfristige Finanzschulden,passiva,1411,800507531.09,750304851.87
+2022,1,E.II,Langfristige Verbindlichkeiten,passiva,142,223401345.83,142046588.85
+2022,2,E.II.1,Langfristige Verbindlichkeiten aus Lieferungen und Leistungen,passiva,1421,0.0,0.0
+2022,2,E.II.2,Leasingverbindlichkeiten,passiva,1422,0.0,0.0
+2022,2,E.II.3,Sonstige langfristige Verbindlichkeiten,passiva,1423,223401345.83,142046588.85
+2022,1,E.III,Langfristige Rückstellungen,passiva,143,195721397.67,160097691.05
+2022,2,E.III.1,Rückstellungen für Abfertigungen,passiva,1431,66516638.59,68479930.99
+2022,2,E.III.2,Rückstellungen für Jubiläumszuwendungen,passiva,1432,42164467.84,29901441.83
+2022,2,E.III.3,Rückstellungen für Haftungen,passiva,1433,678593.68,848520.63
+2022,2,E.III.4,Rückstellungen für Haftungen,passiva,1434,0.0,0.0
+2022,2,E.III.5,Rückstellungen für Haftungen,passiva,1435,0.0,0.0
+2022,2,E.III.6,Sonstige langfristige Rückstellungen,passiva,1436,86361697.56,60867797.6
+2022,0,F,Kurzfristige Fremdmittel,passiva,15,408314926.87,372904524.92
+2022,1,F.I,"Kurzfristige Finanzschulden, netto",passiva,151,65691527.9,74552679.22
+2022,2,F.I.1,Kurzfristige Finanzschulden,passiva,1511,65691527.9,74552679.22
+2022,2,F.I.1,Kurzfristige Forderungen aus derivativen Finanzinstrumenten mit Grundgeschäft (-),passiva,1512,0.0,0.0
+2022,2,F.I.1,Kurzfristige Verbindlichkeiten aus derivativen Finanzinstrumenten mit Grundgeschäft,passiva,1513,0.0,0.0
+2022,1,F.II,Kurzfristige Verbindlichkeiten,passiva,152,239848659.99,174641889.73
+2022,2,F.II.1,Kurzfristige Verbindlichkeiten aus Lieferungen und Leistungen,passiva,1521,54712336.56,2724483.29
+2022,2,F.II.2,Kurzfristige Verbindlichkeiten aus Abgaben,passiva,1522,36507.81,167130.84
+2022,2,F.II.3,Sonstige kurzfristige Verbindlichkeiten,passiva,1523,94485761.37,137894568.0
+2022,2,F.II.4,Sonstige kurzfristige Verbindlichkeiten (nicht voranschlagswirksam),passiva,1524,90614054.25,33855707.6
+2022,1,F.III,Kurzfristige Rückstellungen,passiva,153,28416950.48,49710362.47
+2022,2,F.III.1,Rückstellungen für Prozesskosten,passiva,1531,969374.28,891759.06
+2022,2,F.III.2,Rückstellungen für ausstehende Rechnungen,passiva,1532,516672.55,865548.63
+2022,2,F.III.3,Rückstellungen für nicht konsumierte Urlaube,passiva,1533,18747643.82,21440386.7
+2022,2,F.III.4,Sonstige kurzfristige Rückstellungen,passiva,1534,8183259.83,26512668.08
+2022,1,F.IV,Passive Rechnungsabgrenzung,passiva,154,74357788.5,73999593.5
+2022,2,F.IV.1,Passive Rechnungsabgrenzung,passiva,1540,74357788.5,73999593.5
+2022,SU,,Summe Passiva (12 + 13 + 14 + 15),passiva,,2985112951.2,2816845525.69
+2023,0,A,Langfristiges Vermögen,aktiva,10,2370553213.53,2311672911.15
+2023,1,A.I,Immaterielle Vermögenswerte,aktiva,101,754998.44,1562690.88
+2023,2,A.I.1,Immaterielle Vermögenswerte,aktiva,1010,754998.44,1562690.88
+2023,1,A.II,Sachanlagen,aktiva,102,921450237.55,902762626.33
+2023,2,A.II.1,"Grundstücke, Grundstückseinrichtungen und Infrastruktur",aktiva,1021,742968953.97,752280052.13
+2023,2,A.II.2,Gebäude und Bauten,aktiva,1022,1164579.78,1194222.77
+2023,2,A.II.3,Wasser- und Abwasserbauten und -anlagen,aktiva,1023,0.0,0.0
+2023,2,A.II.4,Sonderanlagen,aktiva,1024,3886069.7,4227806.53
+2023,2,A.II.5,"Technische Anlagen, Fahrzeuge und Maschinen",aktiva,1025,19915110.81,23016215.22
+2023,2,A.II.6,"Amts-, Betriebs- und Geschäftsausstattung",aktiva,1026,3628145.3,3355494.24
+2023,2,A.II.7,Kulturgüter,aktiva,1027,4033135.16,4134831.12
+2023,2,A.II.8,Geleistete Anzahlungen für Anlagen und Anlagen in Bau,aktiva,1028,145854242.83,114554004.32
+2023,1,A.III,Aktive Finanzinstrumente/Langfristiges Finanzvermögen,aktiva,103,110000000.0,105000000.0
+2023,2,A.III.1,Bis zur Endfälligkeit gehaltene Finanzinstrumente,aktiva,1031,0.0,105000000.0
+2023,2,A.III.2,Zur Veräußerung verfügbare Finanzinstrumente,aktiva,1032,110000000.0,0.0
+2023,2,A.III.3,Parizipations- und Hybridkapital,aktiva,1033,0.0,0.0
+2023,2,A.III.4,Derivative Finanzinstrumente ohne Grundgeschäft,aktiva,1034,0.0,0.0
+2023,1,A.IV,Beteiligungen,aktiva,104,36997213.62,58112180.13
+2023,2,A.IV.1,Beteiligungen an verbundenen Unternehmen,aktiva,1041,8347477.16,17627982.37
+2023,2,A.IV.2,Beteiligungen an assoziierten Unternehmen,aktiva,1042,19567.61,23305.47
+2023,2,A.IV.3,Sonstige Beteiligungen,aktiva,1043,2285910.95,5314747.25
+2023,2,A.IV.4,"Verwaltete Einrichtungen, die der Kontrolle unterliegen",aktiva,1044,26344257.9,35146145.04
+2023,1,A.V,Langfristige Forderungen,aktiva,106,1301350763.92,1244235413.81
+2023,2,A.V.1,Langfristige Forderungen aus Lieferungen und Leistungen,aktiva,1061,894808.25,891053.41
+2023,2,A.V.2,Langfristige Forderungen aus gewährten Darlehen,aktiva,1062,1290327723.2,1233003434.25
+2023,2,A.V.3,Sonstige langfristige Forderungen,aktiva,1063,10128232.47,10340926.15
+2023,0,B,Kurzfristiges Vermögen,aktiva,11,446292312.16,387267430.93
+2023,1,B.I,Kurzfristige Forderungen,aktiva,113,191352250.53,135395135.14
+2023,2,B.I.1,Kurzfristige Forderungen aus Lieferungen und Leistungen1,aktiva,1131,993318.88,1794233.57
+2023,2,B.I.2,Kurzfristige Forderungen aus Abgaben,aktiva,1132,51500102.38,10278375.92
+2023,2,B.I.3,Sonstige kurzfristige Forderungen2,aktiva,1133,127190247.88,113319000.97
+2023,2,B.I.4,Sonstige kurzfristige Forderungen (nicht voranschlagswirksam,aktiva,1134,11668581.39,10003524.68
+2023,1,B.II,Vorräte,aktiva,114,2509035.02,2493629.33
+2023,2,B.II.1,Vorräte,aktiva,1141,2509035.02,2493629.33
+2023,2,B.II.2,Gegebene Anzahlungen auf Vorräte,aktiva,1142,0.0,0.0
+2023,1,B.III,Liquide Mittel,aktiva,115,242203629.32,220119743.54
+2023,2,B.III.1,"Kassa, Bankguthaben, Schecks",aktiva,1151,242203629.32,220119743.54
+2023,2,B.III.2,Zahlungsmittelreserven,aktiva,1152,0.0,0.0
+2023,1,B.IV,Aktive Finanzinstrumente/Kurzfristiges Finanzvermögen,aktiva,116,0.0,0.0
+2023,2,B.IV.1,Aktive Finanzinstrumente/Kurzfristiges Finanzvermögen,aktiva,1160,0.0,0.0
+2023,1,B.V,Aktive Rechnungsabgrenzung,aktiva,117,10227397.29,29258922.92
+2023,2,B.V.1,Aktive Rechnungsabgrenzung,aktiva,1170,10227397.29,29258922.92
+2023,SU,,Summe Aktiva (10 + 11),aktiva,,2816845525.69,2698940342.08
+2023,0,C,Nettovermögen (Ausgleichsposten),passiva,12,1351766773.6,1221060054.47
+2023,1,C.I,Saldo der Eröffnungsbilanz,passiva,121,1479931193.83,1472713934.74
+2023,2,C.I.1,Saldo der Eröffnungsbilanz,passiva,1210,1479931193.83,1472713934.74
+2023,1,C.II,Kumuliertes Nettoergebnis,passiva,122,-136065655.25,-261355432.41
+2023,2,C.II.1,Kumuliertes Nettoergebnis,passiva,1220,-136065655.25,-261355432.41
+2023,1,C.III,Haushaltsrücklagen,passiva,123,0.0,0.0
+2023,2,C.III.1,Haushaltsrücklagen,passiva,1230,0.0,0.0
+2023,1,C.IV,Neubewertungsrücklagen (Umbewertungskonto),passiva,124,7901235.02,9701552.14
+2023,2,C.IV.1,Neubewertungsrücklagen (Umbewertungskonto),passiva,1240,7901235.02,9701552.14
+2023,1,C.V,Fremdwährungsumrechnungsrücklagen,passiva,125,0.0,0.0
+2023,2,C.V.1,Fremdwährungsumrechnungsrücklagen,passiva,1250,0.0,0.0
+2023,0,D,Sonderposten Investitionszuschüsse (Kapitaltransfers),passiva,13,39725095.4,36072650.1
+2023,1,D.I,Investitionszuschüsse,passiva,131,39725095.4,36072650.1
+2023,2,D.I.1,Investitionszuschüsse von Trägern öffentlichen Rechts,passiva,1311,37488715.51,33836270.21
+2023,2,D.I.2,Investitionszuschüsse von Beteiligungen,passiva,1312,0.0,0.0
+2023,2,D.I.3,Investitionszuschüsse von übrigen,passiva,1313,2236379.89,2236379.89
+2023,0,E,Langfristige Fremdmittel,passiva,14,1052449131.77,1009711458.47
+2023,1,E.I,"Langfristige Finanzschulden, netto",passiva,141,750304851.87,750879661.36
+2023,2,E.I.1,Langfristige Finanzschulden,passiva,1411,750304851.87,750879661.36
+2023,1,E.II,Langfristige Verbindlichkeiten,passiva,142,142046588.85,80206906.76
+2023,2,E.II.1,Langfristige Verbindlichkeiten aus Lieferungen und Leistungen,passiva,1421,0.0,0.0
+2023,2,E.II.2,Leasingverbindlichkeiten,passiva,1422,0.0,0.0
+2023,2,E.II.3,Sonstige langfristige Verbindlichkeiten,passiva,1423,142046588.85,80206906.76
+2023,1,E.III,Langfristige Rückstellungen,passiva,143,160097691.05,178624890.35
+2023,2,E.III.1,Rückstellungen für Abfertigungen,passiva,1431,68479930.99,70724921.1
+2023,2,E.III.2,Rückstellungen für Jubiläumszuwendungen,passiva,1432,29901441.83,38319765.76
+2023,2,E.III.3,Rückstellungen für Haftungen,passiva,1433,848520.63,3017525.45
+2023,2,E.III.4,Rückstellungen für Haftungen,passiva,1434,0.0,0.0
+2023,2,E.III.5,Rückstellungen für Haftungen,passiva,1435,0.0,0.0
+2023,2,E.III.6,Sonstige langfristige Rückstellungen,passiva,1436,60867797.6,66562678.04
+2023,0,F,Kurzfristige Fremdmittel,passiva,15,372904524.92,432096179.04
+2023,1,F.I,"Kurzfristige Finanzschulden, netto",passiva,151,74552679.22,80225190.51
+2023,2,F.I.1,Kurzfristige Finanzschulden,passiva,1511,74552679.22,80225190.51
+2023,2,F.I.1,Kurzfristige Forderungen aus derivativen Finanzinstrumenten mit Grundgeschäft (-),passiva,1512,0.0,0.0
+2023,2,F.I.1,Kurzfristige Verbindlichkeiten aus derivativen Finanzinstrumenten mit Grundgeschäft,passiva,1513,0.0,0.0
+2023,1,F.II,Kurzfristige Verbindlichkeiten,passiva,152,174641889.73,220243645.44
+2023,2,F.II.1,Kurzfristige Verbindlichkeiten aus Lieferungen und Leistungen,passiva,1521,2724483.29,2842038.65
+2023,2,F.II.2,Kurzfristige Verbindlichkeiten aus Abgaben,passiva,1522,167130.84,48883.43
+2023,2,F.II.3,Sonstige kurzfristige Verbindlichkeiten,passiva,1523,137894568.0,157046814.34
+2023,2,F.II.4,Sonstige kurzfristige Verbindlichkeiten (nicht voranschlagswirksam),passiva,1524,33855707.6,60305909.02
+2023,1,F.III,Kurzfristige Rückstellungen,passiva,153,49710362.47,55505876.5
+2023,2,F.III.1,Rückstellungen für Prozesskosten,passiva,1531,891759.06,298896.87
+2023,2,F.III.2,Rückstellungen für ausstehende Rechnungen,passiva,1532,865548.63,415942.14
+2023,2,F.III.3,Rückstellungen für nicht konsumierte Urlaube,passiva,1533,21440386.7,22698438.21
+2023,2,F.III.4,Sonstige kurzfristige Rückstellungen,passiva,1534,26512668.08,32092599.28
+2023,1,F.IV,Passive Rechnungsabgrenzung,passiva,154,73999593.5,76121466.59
+2023,2,F.IV.1,Passive Rechnungsabgrenzung,passiva,1540,73999593.5,76121466.59
+2023,SU,,Summe Passiva (12 + 13 + 14 + 15),passiva,,2816845525.69,2698940342.08
+2024,0,A,Langfristiges Vermögen,aktiva,10,2311672911.15,2272327047.55
+2024,1,A.I,Immaterielle Vermögenswerte,aktiva,101,1562690.88,3018366.37
+2024,2,A.I.1,Immaterielle Vermögenswerte,aktiva,1010,1562690.88,3018366.37
+2024,1,A.II,Sachanlagen,aktiva,102,902762626.33,890733412.99
+2024,2,A.II.1,"Grundstücke, Grundstückseinrichtungen und Infrastruktur",aktiva,1021,752280052.13,734672452.33
+2024,2,A.II.2,Gebäude und Bauten,aktiva,1022,1194222.77,1449911.23
+2024,2,A.II.4,Sonderanlagen,aktiva,1024,4227806.53,5413094.13
+2024,2,A.II.5,"Technische Anlagen, Fahrzeuge und Maschinen",aktiva,1025,23016215.22,24188661.6
+2024,2,A.II.6,"Amts-, Betriebs- und Geschäftsausstattung",aktiva,1026,3355494.24,3543963.04
+2024,2,A.II.7,Kulturgüter,aktiva,1027,4134831.12,4254671.22
+2024,2,A.II.8,Geleistete Anzahlungen für Anlagen und Anlagen in Bau,aktiva,1028,114554004.32,117210659.44
+2024,1,A.III,Aktive Finanzinstrumente/Langfristiges Finanzvermögen,aktiva,103,105000000.0,33000000.0
+2024,2,A.III.1,Bis zur Endfälligkeit gehaltene Finanzinstrumente,aktiva,1031,105000000.0,33000000.0
+2024,2,A.III.2,Zur Veräußerung verfügbare Finanzinstrumente,aktiva,1032,0.0,0.0
+2024,1,A.IV,Beteiligungen,aktiva,104,58112180.13,134177874.06
+2024,2,A.IV.1,Beteiligungen an verbundenen Unternehmen,aktiva,1041,17627982.37,83245069.84
+2024,2,A.IV.2,Beteiligungen an assoziierten Unternehmen,aktiva,1042,23305.47,26097.19
+2024,2,A.IV.3,Sonstige Beteiligungen,aktiva,1043,5314747.25,5476074.26
+2024,2,A.IV.4,"Verwaltete Einrichtungen, die der Kontrolle unterliegen",aktiva,1044,35146145.04,45430632.77
+2024,1,A.V,Langfristige Forderungen,aktiva,106,1244235413.81,1211397394.13
+2024,2,A.V.1,Langfristige Forderungen aus Lieferungen und Leistungen,aktiva,1061,891053.41,892677.6
+2024,2,A.V.2,Langfristige Forderungen aus gewährten Darlehen,aktiva,1062,1233003434.25,1192746875.74
+2024,2,A.V.3,Sonstige langfristige Forderungen,aktiva,1063,10340926.15,17757840.79
+2024,0,B,Kurzfristiges Vermögen,aktiva,11,387267430.93,193795025.88
+2024,1,B.I,Kurzfristige Forderungen,aktiva,113,135395135.14,166188722.44
+2024,2,B.I.1,Kurzfristige Forderungen aus Lieferungen und Leistungen1,aktiva,1131,1794233.57,1774994.84
+2024,2,B.I.2,Kurzfristige Forderungen aus Abgaben,aktiva,1132,10278375.92,13313454.49
+2024,2,B.I.3,Sonstige kurzfristige Forderungen2,aktiva,1133,113319000.97,135781644.41
+2024,2,B.I.4,Sonstige kurzfristige Forderungen (nicht voranschlagswirksam,aktiva,1134,10003524.68,15318628.7
+2024,1,B.II,Vorräte,aktiva,114,2493629.33,3344919.48
+2024,2,B.II.1,Vorräte,aktiva,1141,2493629.33,3344919.48
+2024,2,B.II.2,Gegebene Anzahlungen auf Vorräte,aktiva,1142,0.0,0.0
+2024,1,B.III,Liquide Mittel,aktiva,115,220119743.54,17722540.86
+2024,2,B.III.1,"Kassa, Bankguthaben, Schecks",aktiva,1151,220119743.54,17722540.86
+2024,2,B.III.2,Zahlungsmittelreserven,aktiva,1152,0.0,0.0
+2024,1,B.IV,Aktive Finanzinstrumente/Kurzfristiges Finanzvermögen,aktiva,116,0.0,0.0
+2024,2,B.IV.1,Aktive Finanzinstrumente/Kurzfristiges Finanzvermögen,aktiva,1160,0.0,0.0
+2024,1,B.V,Aktive Rechnungsabgrenzung,aktiva,117,29258922.92,6538843.1
+2024,2,B.V.1,Aktive Rechnungsabgrenzung,aktiva,1170,29258922.92,6538843.1
+2024,SU,,Summe Aktiva (10 + 11),aktiva,,2698940342.08,2466122073.4300003
+2024,0,C,Nettovermögen (Ausgleichsposten),passiva,12,1221060054.47,1028416707.25
+2024,1,C.I,Saldo der Eröffnungsbilanz,passiva,121,1472713934.74,1473920847.14
+2024,2,C.I.1,Saldo der Eröffnungsbilanz,passiva,1210,1472713934.74,1473920847.14
+2024,1,C.II,Kumuliertes Nettoergebnis,passiva,122,-261355432.41,-465126435.11
+2024,2,C.II.1,Kumuliertes Nettoergebnis,passiva,1220,-261355432.41,-465126435.11
+2024,1,C.III,Haushaltsrücklagen,passiva,123,0.0,0.0
+2024,2,C.III.1,Haushaltsrücklagen,passiva,1230,0.0,0.0
+2024,1,C.IV,Neubewertungsrücklagen (Umbewertungskonto),passiva,124,9701552.14,19622295.22
+2024,2,C.IV.1,Neubewertungsrücklagen (Umbewertungskonto),passiva,1240,9701552.14,19622295.22
+2024,1,C.V,Fremdwährungsumrechnungsrücklagen,passiva,125,0.0,0.0
+2024,2,C.V.1,Fremdwährungsumrechnungsrücklagen,passiva,1250,0.0,0.0
+2024,0,D,Sonderposten Investitionszuschüsse (Kapitaltransfers),passiva,13,36072650.1,35197948.69
+2024,1,D.I,Investitionszuschüsse,passiva,131,36072650.1,35197948.69
+2024,2,D.I.1,Investitionszuschüsse von Trägern öffentlichen Rechts,passiva,1311,33836270.21,32893865.24
+2024,2,D.I.3,Investitionszuschüsse von übrigen,passiva,1313,2236379.89,2304083.45
+2024,0,E,Langfristige Fremdmittel,passiva,14,1009711458.47,965482820.95
+2024,1,E.I,"Langfristige Finanzschulden, netto",passiva,141,750879661.36,738782174.94
+2024,2,E.I.1,Langfristige Finanzschulden,passiva,1411,750879661.36,738782174.94
+2024,1,E.II,Langfristige Verbindlichkeiten,passiva,142,80206906.76,76989900.53
+2024,2,E.II.1,Langfristige Verbindlichkeiten aus Lieferungen und Leistungen,passiva,1421,0.0,0.0
+2024,2,E.II.2,Leasingverbindlichkeiten,passiva,1422,0.0,0.0
+2024,2,E.II.3,Sonstige langfristige Verbindlichkeiten,passiva,1423,80206906.76,76989900.53
+2024,1,E.III,Langfristige Rückstellungen,passiva,143,178624890.35,149710745.48
+2024,2,E.III.1,Rückstellungen für Abfertigungen,passiva,1431,70724921.1,66968574.32
+2024,2,E.III.2,Rückstellungen für Jubiläumszuwendungen,passiva,1432,38319765.76,35794401.87
+2024,2,E.III.3,Rückstellungen für Haftungen,passiva,1433,3017525.45,3718238.32
+2024,2,E.III.6,Sonstige langfristige Rückstellungen,passiva,1436,66562678.04,43229530.97
+2024,0,F,Kurzfristige Fremdmittel,passiva,15,432096179.04,437024596.54
+2024,1,F.I,"Kurzfristige Finanzschulden, netto",passiva,151,80225190.51,57819060.05
+2024,2,F.I.1,Kurzfristige Finanzschulden,passiva,1511,80225190.51,57819060.05
+2024,1,F.II,Kurzfristige Verbindlichkeiten,passiva,152,220243645.44,267523855.6
+2024,2,F.II.1,Kurzfristige Verbindlichkeiten aus Lieferungen und Leistungen,passiva,1521,2842038.65,2911815.38
+2024,2,F.II.2,Kurzfristige Verbindlichkeiten aus Abgaben,passiva,1522,48883.43,14387.16
+2024,2,F.II.3,Sonstige kurzfristige Verbindlichkeiten,passiva,1523,157046814.34,222688770.98
+2024,2,F.II.4,Sonstige kurzfristige Verbindlichkeiten (nicht voranschlagswirksam),passiva,1524,60305909.02,41908882.08
+2024,1,F.III,Kurzfristige Rückstellungen,passiva,153,55505876.5,41634890.33
+2024,2,F.III.1,Rückstellungen für Prozesskosten,passiva,1531,298896.87,365251.48
+2024,2,F.III.2,Rückstellungen für ausstehende Rechnungen,passiva,1532,415942.14,700798.48
+2024,2,F.III.3,Rückstellungen für nicht konsumierte Urlaube,passiva,1533,22698438.21,27566446.42
+2024,2,F.III.4,Sonstige kurzfristige Rückstellungen,passiva,1534,32092599.28,13002393.95
+2024,1,F.IV,Passive Rechnungsabgrenzung,passiva,154,76121466.59,70046790.56
+2024,2,F.IV.1,Passive Rechnungsabgrenzung,passiva,1540,76121466.59,70046790.56
+2024,SU,,Summe Passiva (12 + 13 + 14 + 15),passiva,,2698940342.08,2466122073.43
+2025,0,A,Langfristiges Vermögen,aktiva,10,2272327047.55,2174610675.71
+2025,1,A.I,Immaterielle Vermögenswerte,aktiva,101,3018366.37,3009512.58
+2025,2,A.I.1,Immaterielle Vermögenswerte,aktiva,1010,3018366.37,3009512.58
+2025,1,A.II,Sachanlagen,aktiva,102,890733412.99,867984313.42
+2025,2,A.II.1,"Grundstücke, Grundstückseinrichtungen und Infrastruktur",aktiva,1021,734672452.33,725899370.29
+2025,2,A.II.2,Gebäude und Bauten,aktiva,1022,1449911.23,1323997.46
+2025,2,A.II.4,Sonderanlagen,aktiva,1024,5413094.13,5891573.39
+2025,2,A.II.5,"Technische Anlagen, Fahrzeuge und Maschinen",aktiva,1025,24188661.6,21227653.41
+2025,2,A.II.6,"Amts-, Betriebs- und Geschäftsausstattung",aktiva,1026,3543963.04,3933596.5
+2025,2,A.II.7,Kulturgüter,aktiva,1027,4254671.22,4379051.37
+2025,2,A.II.8,Geleistete Anzahlungen für Anlagen und Anlagen in Bau,aktiva,1028,117210659.44,105329071.0
+2025,1,A.III,Aktive Finanzinstrumente/Langfristiges Finanzvermögen,aktiva,103,33000000.0,0.0
+2025,2,A.III.1,Bis zur Endfälligkeit gehaltene Finanzinstrumente,aktiva,1031,33000000.0,0.0
+2025,2,A.III.2,Zur Veräußerung verfügbare Finanzinstrumente,aktiva,1032,0.0,0.0
+2025,1,A.IV,Beteiligungen,aktiva,104,134177874.06,150009989.61
+2025,2,A.IV.1,Beteiligungen an verbundenen Unternehmen,aktiva,1041,83245069.84,93856948.08
+2025,2,A.IV.2,Beteiligungen an assoziierten Unternehmen,aktiva,1042,26097.19,28904.77
+2025,2,A.IV.3,Sonstige Beteiligungen,aktiva,1043,5476074.26,4744917.66
+2025,2,A.IV.4,"Verwaltete Einrichtungen, die der Kontrolle unterliegen",aktiva,1044,45430632.77,51379219.1
+2025,1,A.V,Langfristige Forderungen,aktiva,106,1211397394.13,1153606860.1
+2025,2,A.V.1,Langfristige Forderungen aus Lieferungen und Leistungen,aktiva,1061,892677.6,892510.96
+2025,2,A.V.2,Langfristige Forderungen aus gewährten Darlehen,aktiva,1062,1192746875.74,1143378468.34
+2025,2,A.V.3,Sonstige langfristige Forderungen,aktiva,1063,17757840.79,9335880.8
+2025,0,B,Kurzfristiges Vermögen,aktiva,11,193795025.88,224526073.46
+2025,1,B.I,Kurzfristige Forderungen,aktiva,113,166188722.44,166223513.38
+2025,2,B.I.1,Kurzfristige Forderungen aus Lieferungen und Leistungen1,aktiva,1131,1774994.84,1437878.18
+2025,2,B.I.2,Kurzfristige Forderungen aus Abgaben,aktiva,1132,13313454.49,19829434.84
+2025,2,B.I.3,Sonstige kurzfristige Forderungen2,aktiva,1133,135781644.41,123048324.26
+2025,2,B.I.4,Sonstige kurzfristige Forderungen (nicht voranschlagswirksam,aktiva,1134,15318628.7,21907876.1
+2025,1,B.II,Vorräte,aktiva,114,3344919.48,3013596.9
+2025,2,B.II.1,Vorräte,aktiva,1141,3344919.48,3013596.9
+2025,2,B.II.2,Gegebene Anzahlungen auf Vorräte,aktiva,1142,0.0,0.0
+2025,1,B.III,Liquide Mittel,aktiva,115,17722540.86,38529368.06
+2025,2,B.III.1,"Kassa, Bankguthaben, Schecks",aktiva,1151,17722540.86,38529368.06
+2025,2,B.III.2,Zahlungsmittelreserven,aktiva,1152,0.0,0.0
+2025,1,B.IV,Aktive Finanzinstrumente/Kurzfristiges Finanzvermögen,aktiva,116,0.0,0.0
+2025,2,B.IV.1,Aktive Finanzinstrumente/Kurzfristiges Finanzvermögen,aktiva,1160,0.0,0.0
+2025,1,B.V,Aktive Rechnungsabgrenzung,aktiva,117,6538843.1,16759595.12
+2025,2,B.V.1,Aktive Rechnungsabgrenzung,aktiva,1170,6538843.1,16759595.12
+2025,SU,,Summe Aktiva (10 + 11),aktiva,,2466122073.4300003,2399136749.17
+2025,0,C,Nettovermögen (Ausgleichsposten),passiva,12,1028416707.25,799345790.08
+2025,1,C.I,Saldo der Eröffnungsbilanz,passiva,121,1473920847.14,1474046208.29
+2025,2,C.I.1,Saldo der Eröffnungsbilanz,passiva,1210,1473920847.14,1474046208.29
+2025,1,C.II,Kumuliertes Nettoergebnis,passiva,122,-465126435.11,-698147886.37
+2025,2,C.II.1,Kumuliertes Nettoergebnis,passiva,1220,-465126435.11,-698147886.37
+2025,1,C.III,Haushaltsrücklagen,passiva,123,0.0,0.0
+2025,2,C.III.1,Haushaltsrücklagen,passiva,1230,0.0,0.0
+2025,1,C.IV,Neubewertungsrücklagen (Umbewertungskonto),passiva,124,19622295.22,23447468.16
+2025,2,C.IV.1,Neubewertungsrücklagen (Umbewertungskonto),passiva,1240,19622295.22,23447468.16
+2025,1,C.V,Fremdwährungsumrechnungsrücklagen,passiva,125,0.0,0.0
+2025,2,C.V.1,Fremdwährungsumrechnungsrücklagen,passiva,1250,0.0,0.0
+2025,0,D,Sonderposten Investitionszuschüsse (Kapitaltransfers),passiva,13,35197948.69,34975367.09
+2025,1,D.I,Investitionszuschüsse,passiva,131,35197948.69,34975367.09
+2025,2,D.I.1,Investitionszuschüsse von Trägern öffentlichen Rechts,passiva,1311,32893865.24,32682685.49
+2025,2,D.I.3,Investitionszuschüsse von übrigen,passiva,1313,2304083.45,2292681.6
+2025,0,E,Langfristige Fremdmittel,passiva,14,965482820.95,1042765789.71
+2025,1,E.I,"Langfristige Finanzschulden, netto",passiva,141,738782174.94,827911274.32
+2025,2,E.I.1,Langfristige Finanzschulden,passiva,1411,738782174.94,827911274.32
+2025,1,E.II,Langfristige Verbindlichkeiten,passiva,142,76989900.53,68178479.13
+2025,2,E.II.1,Langfristige Verbindlichkeiten aus Lieferungen und Leistungen,passiva,1421,0.0,0.0
+2025,2,E.II.2,Leasingverbindlichkeiten,passiva,1422,0.0,68399.12
+2025,2,E.II.3,Sonstige langfristige Verbindlichkeiten,passiva,1423,76989900.53,68110080.01
+2025,1,E.III,Langfristige Rückstellungen,passiva,143,149710745.48,146676036.26
+2025,2,E.III.1,Rückstellungen für Abfertigungen,passiva,1431,66968574.32,66015369.5
+2025,2,E.III.2,Rückstellungen für Jubiläumszuwendungen,passiva,1432,35794401.87,34936918.24
+2025,2,E.III.3,Rückstellungen für Haftungen,passiva,1433,3718238.32,3898657.75
+2025,2,E.III.6,Sonstige langfristige Rückstellungen,passiva,1436,43229530.97,41825090.77
+2025,0,F,Kurzfristige Fremdmittel,passiva,15,437024596.54,522049802.29
+2025,1,F.I,"Kurzfristige Finanzschulden, netto",passiva,151,57819060.05,132770900.63
+2025,2,F.I.1,Kurzfristige Finanzschulden,passiva,1511,57819060.05,132770900.63
+2025,1,F.II,Kurzfristige Verbindlichkeiten,passiva,152,267523855.6,289934240.66
+2025,2,F.II.1,Kurzfristige Verbindlichkeiten aus Lieferungen und Leistungen,passiva,1521,2911815.38,2829757.19
+2025,2,F.II.2,Kurzfristige Verbindlichkeiten aus Abgaben,passiva,1522,14387.16,1618.33
+2025,2,F.II.3,Sonstige kurzfristige Verbindlichkeiten,passiva,1523,222688770.98,244685057.94
+2025,2,F.II.4,Sonstige kurzfristige Verbindlichkeiten (nicht voranschlagswirksam),passiva,1524,41908882.08,42417807.2
+2025,1,F.III,Kurzfristige Rückstellungen,passiva,153,41634890.33,30551087.47
+2025,2,F.III.1,Rückstellungen für Prozesskosten,passiva,1531,365251.48,83000.0
+2025,2,F.III.2,Rückstellungen für ausstehende Rechnungen,passiva,1532,700798.48,1059557.51
+2025,2,F.III.3,Rückstellungen für nicht konsumierte Urlaube,passiva,1533,27566446.42,25460824.42
+2025,2,F.III.4,Sonstige kurzfristige Rückstellungen,passiva,1534,13002393.95,3947705.54
+2025,1,F.IV,Passive Rechnungsabgrenzung,passiva,154,70046790.56,68793573.53
+2025,2,F.IV.1,Passive Rechnungsabgrenzung,passiva,1540,70046790.56,68793573.53
+2025,SU,,Summe Passiva (12 + 13 + 14 + 15),passiva,,2466122073.43,2399136749.17

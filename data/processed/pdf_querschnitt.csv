@@ -1,0 +1,477 @@
+typ,jahr,position_nr,bezeichnung,ord,ao,summe_ord_ao,fonds,gesamt
+LVA,2016,10,10 Eigene Steuern,28055400.0,0.0,28055400.0,0.0,28055400.0
+LVA,2016,11,11 Ertragsanteile,510110300.0,0.0,510110300.0,0.0,510110300.0
+LVA,2016,12,12 Einnahmen aus Leistungen,11414000.0,0.0,11414000.0,0.0,11414000.0
+LVA,2016,13,13 Einnahmen aus Besitz und wirtschaftlicher Tätigkeit,25878600.0,24591700.0,50470300.0,300.0,50470600.0
+LVA,2016,14,14 Laufende Transferzahlungen von Trägern des öffentl.Rechtes,360437000.0,100.0,360437100.0,237400.0,360674500.0
+LVA,2016,15,15 Sonstige laufende Transfereinnahmen,57992100.0,300.0,57992400.0,0.0,57992400.0
+LVA,2016,16,16 Einnahmen aus Veräußerungen und sonstige Einnahmen,110103700.0,0.0,110103700.0,0.0,110103700.0
+LVA,2016,19,19 Summe 1 (laufende Einnahmen),1103991100.0,24592100.0,1128583200.0,237700.0,1128820900.0
+LVA,2016,20,20 Leistungen für Personal,332825200.0,0.0,332825200.0,0.0,332825200.0
+LVA,2016,21,21 Pensionen und sonstige Ruhebezüge,126083000.0,0.0,126083000.0,0.0,126083000.0
+LVA,2016,22,22 Bezüge der gewählten Organe,5809800.0,0.0,5809800.0,0.0,5809800.0
+LVA,2016,23,"23 Gebrauchs- und Verbrauchsgüter, Handelswaren",9079900.0,0.0,9079900.0,0.0,9079900.0
+LVA,2016,24,24 Verwaltungs- und Betriebsaufwand,181330600.0,0.0,181330600.0,20500.0,181351100.0
+LVA,2016,25,25 Zinsen für Finanzschulden,16532600.0,0.0,16532600.0,0.0,16532600.0
+LVA,2016,26,26 Laufende Transferzahlungen an Träger d.öffentlichen Rechts,151581100.0,0.0,151581100.0,0.0,151581100.0
+LVA,2016,27,27 Sonstige laufende Transferausgaben,202050000.0,24592400.0,226642400.0,237100.0,226879500.0
+LVA,2016,29,29 Summe 2 (laufende Ausgaben),1025292200.0,24592400.0,1049884600.0,257600.0,1050142200.0
+LVA,2016,91,91 Saldo 1:Ergebnis der laufenden Gebarung (Summe 1-Summe 2),78698900.0,-300.0,78698600.0,-19900.0,78678700.0
+LVA,2016,30,30 Veräußerung von unbeweglichem Vermögen,8300.0,0.0,8300.0,0.0,8300.0
+LVA,2016,31,31 Veräußerung von beweglichem Vermögen,67000.0,0.0,67000.0,0.0,67000.0
+LVA,2016,32,32 Veräußerung von aktivierungsfähigen Rechten,0.0,0.0,0.0,0.0,0.0
+LVA,2016,33,33 Veräußerung von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+LVA,2016,34,34 Kapitaltransferzahlungen von Trägern des öffentlichen Rechts,1056500.0,0.0,1056500.0,3400000.0,4456500.0
+LVA,2016,35,35 Sonstige Kapitaltransfereinnahmen,100.0,0.0,100.0,0.0,100.0
+LVA,2016,,aktionen,1131900.0,0.0,1131900.0,3400000.0,4531900.0
+LVA,2016,40,40 Erwerb von unbeweglichem Vermögen,3481000.0,0.0,3481000.0,0.0,3481000.0
+LVA,2016,41,41 Erwerb von beweglichem Vermögen,5273700.0,0.0,5273700.0,0.0,5273700.0
+LVA,2016,42,42 Erwerb von aktivierungsfähigen Rechten,0.0,0.0,0.0,0.0,0.0
+LVA,2016,43,43 Erwerb von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+LVA,2016,44,44 Kapitaltransferzahlungen an Träger des öffentlichen Rechts,9921300.0,0.0,9921300.0,3400000.0,13321300.0
+LVA,2016,45,45 Sonstige Kapitaltransferausgaben,25557300.0,0.0,25557300.0,0.0,25557300.0
+LVA,2016,,aktionen,44233300.0,0.0,44233300.0,3400000.0,47633300.0
+LVA,2016,,aktionen,-43101400.0,0.0,-43101400.0,0.0,-43101400.0
+LVA,2016,50,50 Veräußerung von Beteiligungen und Wertpapieren,100.0,0.0,100.0,0.0,100.0
+LVA,2016,,u.marktbest.Betrieben,0.0,0.0,0.0,0.0,0.0
+LVA,2016,52,52 Entnahmen aus Rücklagen,29278300.0,7700.0,29286000.0,20300.0,29306300.0
+LVA,2016,,öffentlichen Rechts,252000.0,0.0,252000.0,0.0,252000.0
+LVA,2016,,Unternehmungen und Haushalte,10614500.0,0.0,10614500.0,0.0,10614500.0
+LVA,2016,,Rechts,100.0,100.0,200.0,0.0,200.0
+LVA,2016,56,56 Aufnahme von sonstigen Finanzschulden,200.0,100.0,300.0,0.0,300.0
+LVA,2016,57,57 Einnahmen aus der Rückzahlung von Haftungsinanspruchnahmen,0.0,0.0,0.0,0.0,0.0
+LVA,2016,,u.marktbest.Betrieben,0.0,0.0,0.0,0.0,0.0
+LVA,2016,59,59 Summe 5 (Einnahmen aus Finanztransaktionen,40145200.0,7900.0,40153100.0,20300.0,40173400.0
+LVA,2016,60,60 Erwerb von Beteiligungen und Wertpapieren,400.0,0.0,400.0,0.0,400.0
+LVA,2016,,marktbest.Betrieben des Landes und dem Land,0.0,0.0,0.0,0.0,0.0
+LVA,2016,62,62 Zuführungen an Rücklagen,169900.0,7600.0,177500.0,400.0,177900.0
+LVA,2016,63,63 Gewährung von Darlehen an Träger des öffentlichen Rechts,2230000.0,0.0,2230000.0,0.0,2230000.0
+LVA,2016,,Haushalte,71339500.0,0.0,71339500.0,0.0,71339500.0
+LVA,2016,,Rechts,2002800.0,0.0,2002800.0,0.0,2002800.0
+LVA,2016,,und Haushalten,100.0,0.0,100.0,0.0,100.0
+LVA,2016,67,67 Ausgaben aus der Inanspruchnahme aus Finanzhaftungen,0.0,0.0,0.0,0.0,0.0
+LVA,2016,68,68 Rückzahlungen von sonstigen Schulden,0.0,0.0,0.0,0.0,0.0
+LVA,2016,69,69 Summe 6 (Ausgaben aus Finanztransaktionen,75742700.0,7600.0,75750300.0,400.0,75750700.0
+LVA,2016,93,93 Saldo 3:Ergebnis der Finanztransaktionen (Summe 5 -Summe6),-35597500.0,300.0,-35597200.0,19900.0,-35577300.0
+LVA,2016,,"ergebnis(-) = Jahresfehlbetrag (Summen Salden 1, 2 und 3)",0.0,0.0,0.0,0.0,0.0
+LVA,2016,,aktionen,35597500.0,-300.0,35597200.0,-19900.0,35577300.0
+LVA,2016,95,"95 Finanzierungssaldo (""Maastricht-Ergebnis"")",35597500.0,-300.0,35597200.0,-19900.0,35577300.0
+LVA,2016,,"(Summen 1, 3 und 5)",1145268200.0,24600000.0,1169868200.0,3658000.0,1173526200.0
+LVA,2016,,Überschüsse Vorjahr; Soll-Abgang lfd.Jahr,0.0,0.0,0.0,0.0,0.0
+LVA,2016,79,79 Summe 7 (Gesamteinnahmen),1145268200.0,24600000.0,1169868200.0,3658000.0,1173526200.0
+LVA,2016,,"(Summen 2, 4 und 6)",0.0,0.0,0.0,0.0,0.0
+LVA,2016,,Abgänge Vorjahr; Soll-Überschuss lfd.Jahr,0.0,0.0,0.0,0.0,0.0
+LVA,2016,89,89 Summe 8 (Gesamtausgaben),1145268200.0,24600000.0,1169868200.0,3658000.0,1173526200.0
+LVA,2016,96,96 Administratives Jahresergebnis (Summe 7-Summe8),0.0,0.0,0.0,0.0,0.0
+LVA,2017,10,10 Eigene Steuern,29226600.0,0.0,29226600.0,0.0,29226600.0
+LVA,2017,11,11 Ertragsanteile,534966900.0,0.0,534966900.0,0.0,534966900.0
+LVA,2017,12,12 Einnahmen aus Leistungen,11232500.0,0.0,11232500.0,0.0,11232500.0
+LVA,2017,13,13 Einnahmen aus Besitz und wirtschaftlicher Tätigkeit,21625400.0,26850000.0,48475400.0,300.0,48475700.0
+LVA,2017,14,14 Laufende Transferzahlungen von Trägern des öffentl.Rechtes,393955800.0,0.0,393955800.0,234100.0,394189900.0
+LVA,2017,15,15 Sonstige laufende Transfereinnahmen,59351700.0,2400100.0,61751800.0,0.0,61751800.0
+LVA,2017,16,16 Einnahmen aus Veräußerungen und sonstige Einnahmen,11043800.0,0.0,11043800.0,0.0,11043800.0
+LVA,2017,19,19 Summe 1 (laufende Einnahmen),1061402700.0,29250100.0,1090652800.0,234400.0,1090887200.0
+LVA,2017,20,20 Leistungen für Personal,242025600.0,0.0,242025600.0,0.0,242025600.0
+LVA,2017,21,21 Pensionen und sonstige Ruhebezüge,128991800.0,0.0,128991800.0,0.0,128991800.0
+LVA,2017,22,22 Bezüge der gewählten Organe,5889700.0,0.0,5889700.0,0.0,5889700.0
+LVA,2017,23,"23 Gebrauchs- und Verbrauchsgüter, Handelswaren",9312500.0,0.0,9312500.0,0.0,9312500.0
+LVA,2017,24,24 Verwaltungs- und Betriebsaufwand,206755700.0,0.0,206755700.0,20500.0,206776200.0
+LVA,2017,25,25 Zinsen für Finanzschulden,14505000.0,0.0,14505000.0,0.0,14505000.0
+LVA,2017,26,26 Laufende Transferzahlungen an Träger d.öffentlichen Rechts,161928700.0,0.0,161928700.0,0.0,161928700.0
+LVA,2017,27,27 Sonstige laufende Transferausgaben,220384600.0,33974600.0,254359200.0,233800.0,254593000.0
+LVA,2017,29,29 Summe 2 (laufende Ausgaben),989793600.0,33974600.0,1023768200.0,254300.0,1024022500.0
+LVA,2017,91,91 Saldo 1:Ergebnis der laufenden Gebarung (Summe 1-Summe 2),71609100.0,-4724500.0,66884600.0,-19900.0,66864700.0
+LVA,2017,30,30 Veräußerung von unbeweglichem Vermögen,8300.0,0.0,8300.0,0.0,8300.0
+LVA,2017,31,31 Veräußerung von beweglichem Vermögen,60000.0,0.0,60000.0,0.0,60000.0
+LVA,2017,32,32 Veräußerung von aktivierungsfähigen Rechten,0.0,0.0,0.0,0.0,0.0
+LVA,2017,33,33 Veräußerung von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+LVA,2017,34,34 Kapitaltransferzahlungen von Trägern des öffentlichen Rechts,1070400.0,0.0,1070400.0,0.0,1070400.0
+LVA,2017,35,35 Sonstige Kapitaltransfereinnahmen,0.0,0.0,0.0,0.0,0.0
+LVA,2017,,aktionen,1138700.0,0.0,1138700.0,0.0,1138700.0
+LVA,2017,40,40 Erwerb von unbeweglichem Vermögen,3225300.0,0.0,3225300.0,0.0,3225300.0
+LVA,2017,41,41 Erwerb von beweglichem Vermögen,4306300.0,0.0,4306300.0,0.0,4306300.0
+LVA,2017,42,42 Erwerb von aktivierungsfähigen Rechten,0.0,0.0,0.0,0.0,0.0
+LVA,2017,43,43 Erwerb von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+LVA,2017,44,44 Kapitaltransferzahlungen an Träger des öffentlichen Rechts,9758300.0,0.0,9758300.0,0.0,9758300.0
+LVA,2017,45,45 Sonstige Kapitaltransferausgaben,20267900.0,0.0,20267900.0,0.0,20267900.0
+LVA,2017,,aktionen,37557800.0,0.0,37557800.0,0.0,37557800.0
+LVA,2017,,aktionen,-36419100.0,0.0,-36419100.0,0.0,-36419100.0
+LVA,2017,50,50 Veräußerung von Beteiligungen und Wertpapieren,100.0,0.0,100.0,0.0,100.0
+LVA,2017,,u.marktbest.Betrieben,0.0,0.0,0.0,0.0,0.0
+LVA,2017,52,52 Entnahmen aus Rücklagen,21712600.0,4731200.0,26443800.0,20100.0,26463900.0
+LVA,2017,,öffentlichen Rechts,540000.0,0.0,540000.0,0.0,540000.0
+LVA,2017,,Unternehmungen und Haushalte,17744500.0,0.0,17744500.0,0.0,17744500.0
+LVA,2017,,Rechts,0.0,0.0,0.0,0.0,0.0
+LVA,2017,56,56 Aufnahme von sonstigen Finanzschulden,200.0,0.0,200.0,0.0,200.0
+LVA,2017,57,57 Einnahmen aus der Rückzahlung von Haftungsinanspruchnahmen,0.0,0.0,0.0,0.0,0.0
+LVA,2017,,u.marktbest.Betrieben,0.0,0.0,0.0,0.0,0.0
+LVA,2017,59,59 Summe 5 (Einnahmen aus Finanztransaktionen,39997400.0,4731200.0,44728600.0,20100.0,44748700.0
+LVA,2017,60,60 Erwerb von Beteiligungen und Wertpapieren,400.0,0.0,400.0,0.0,400.0
+LVA,2017,,marktbest.Betrieben des Landes und dem Land,0.0,0.0,0.0,0.0,0.0
+LVA,2017,62,62 Zuführungen an Rücklagen,323900.0,6700.0,330600.0,200.0,330800.0
+LVA,2017,63,63 Gewährung von Darlehen an Träger des öffentlichen Rechts,2230000.0,0.0,2230000.0,0.0,2230000.0
+LVA,2017,,Haushalte,70630300.0,0.0,70630300.0,0.0,70630300.0
+LVA,2017,,Rechts,2002700.0,0.0,2002700.0,0.0,2002700.0
+LVA,2017,,und Haushalten,100.0,0.0,100.0,0.0,100.0
+LVA,2017,67,67 Ausgaben aus der Inanspruchnahme aus Finanzhaftungen,0.0,0.0,0.0,0.0,0.0
+LVA,2017,68,68 Rückzahlungen von sonstigen Schulden,0.0,0.0,0.0,0.0,0.0
+LVA,2017,69,69 Summe 6 (Ausgaben aus Finanztransaktionen,75187400.0,6700.0,75194100.0,200.0,75194300.0
+LVA,2017,93,93 Saldo 3:Ergebnis der Finanztransaktionen (Summe 5 -Summe6),-35190000.0,4724500.0,-30465500.0,19900.0,-30445600.0
+LVA,2017,,"ergebnis(-) = Jahresfehlbetrag (Summen Salden 1, 2 und 3)",0.0,0.0,0.0,0.0,0.0
+LVA,2017,,aktionen,35190000.0,-4724500.0,30465500.0,-19900.0,30445600.0
+LVA,2017,95,"95 Finanzierungssaldo (""Maastricht-Ergebnis"")",35190000.0,-4724500.0,30465500.0,-19900.0,30445600.0
+LVA,2017,,"(Summen 1, 3 und 5)",1102538800.0,33981300.0,1136520100.0,254500.0,1136774600.0
+LVA,2017,,Überschüsse Vorjahr; Soll-Abgang lfd.Jahr,0.0,0.0,0.0,0.0,0.0
+LVA,2017,79,79 Summe 7 (Gesamteinnahmen),1102538800.0,33981300.0,1136520100.0,254500.0,1136774600.0
+LVA,2017,,"(Summen 2, 4 und 6)",1102538800.0,33981300.0,1136520100.0,254500.0,1136774600.0
+LVA,2017,,Abgänge Vorjahr; Soll-Überschuss lfd.Jahr,0.0,0.0,0.0,0.0,0.0
+LVA,2017,89,89 Summe 8 (Gesamtausgaben),1102538800.0,33981300.0,1136520100.0,254500.0,1136774600.0
+LVA,2017,96,96 Administratives Jahresergebnis (Summe 7-Summe8),0.0,0.0,0.0,0.0,0.0
+LVA,2018,10,10 Eigene Steuern,55794400.0,0.0,55794400.0,0.0,55794400.0
+LVA,2018,11,11 Ertragsanteile,521100000.0,0.0,521100000.0,0.0,521100000.0
+LVA,2018,12,12 Einnahmen aus Leistungen,10081400.0,0.0,10081400.0,0.0,10081400.0
+LVA,2018,13,13 Einnahmen aus Besitz und wirtschaftlicher Tätigkeit,20902400.0,26403200.0,47305600.0,0.0,47305600.0
+LVA,2018,14,14 Laufende Transferzahlungen von Trägern des öffentl.Rechtes,415754700.0,0.0,415754700.0,253500.0,416008200.0
+LVA,2018,15,15 Sonstige laufende Transfereinnahmen,63592100.0,1200200.0,64792300.0,0.0,64792300.0
+LVA,2018,16,16 Einnahmen aus Veräußerungen und sonstige Einnahmen,7746800.0,0.0,7746800.0,0.0,7746800.0
+LVA,2018,19,19 Summe 1 (laufende Einnahmen),1094971800.0,27603400.0,1122575200.0,253500.0,1122828700.0
+LVA,2018,20,20 Leistungen für Personal,244470900.0,0.0,244470900.0,0.0,244470900.0
+LVA,2018,21,21 Pensionen und sonstige Ruhebezüge,131611700.0,0.0,131611700.0,0.0,131611700.0
+LVA,2018,22,22 Bezüge der gewählten Organe,5924500.0,0.0,5924500.0,0.0,5924500.0
+LVA,2018,23,"23 Gebrauchs- und Verbrauchsgüter, Handelswaren",8776800.0,0.0,8776800.0,0.0,8776800.0
+LVA,2018,24,24 Verwaltungs- und Betriebsaufwand,202221300.0,0.0,202221300.0,20300.0,202241600.0
+LVA,2018,25,25 Zinsen für Finanzschulden,14700000.0,0.0,14700000.0,0.0,14700000.0
+LVA,2018,26,26 Laufende Transferzahlungen an Träger d.öffentlichen Rechts,169677900.0,0.0,169677900.0,0.0,169677900.0
+LVA,2018,27,27 Sonstige laufende Transferausgaben,229268700.0,27603600.0,256872300.0,233200.0,257105500.0
+LVA,2018,29,29 Summe 2 (laufende Ausgaben),1006651800.0,27603600.0,1034255400.0,253500.0,1034508900.0
+LVA,2018,91,91 Saldo 1:Ergebnis der laufenden Gebarung (Summe 1 - Summe 2),88320000.0,-200.0,88319800.0,0.0,88319800.0
+LVA,2018,30,30 Veräußerung von unbeweglichem Vermögen,8100.0,0.0,8100.0,0.0,8100.0
+LVA,2018,31,31 Veräußerung von beweglichem Vermögen,75000.0,0.0,75000.0,0.0,75000.0
+LVA,2018,32,32 Veräußerung von aktivierungsfähigen Rechten,0.0,0.0,0.0,0.0,0.0
+LVA,2018,33,33 Veräußerung von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+LVA,2018,34,34 Kapitaltransferzahlungen von Trägern des öffentlichen Rechts,1498900.0,0.0,1498900.0,0.0,1498900.0
+LVA,2018,35,35 Sonstige Kapitaltransfereinnahmen,0.0,0.0,0.0,0.0,0.0
+LVA,2018,,aktionen),1582000.0,0.0,1582000.0,0.0,1582000.0
+LVA,2018,40,40 Erwerb von unbeweglichem Vermögen,13652500.0,0.0,13652500.0,0.0,13652500.0
+LVA,2018,41,41 Erwerb von beweglichem Vermögen,4232700.0,0.0,4232700.0,0.0,4232700.0
+LVA,2018,42,42 Erwerb von aktivierungsfähigen Rechten,579700.0,0.0,579700.0,0.0,579700.0
+LVA,2018,43,43 Erwerb von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+LVA,2018,44,44 Kapitaltransferzahlungen an Träger des öffentlichen Rechts,8087200.0,0.0,8087200.0,0.0,8087200.0
+LVA,2018,45,45 Sonstige Kapitaltransferausgaben,22263000.0,0.0,22263000.0,0.0,22263000.0
+LVA,2018,,aktionen),48815100.0,0.0,48815100.0,0.0,48815100.0
+LVA,2018,,aktionen,-47233100.0,0.0,-47233100.0,0.0,-47233100.0
+LVA,2018,50,50 Veräußerung von Beteiligungen und Wertpapieren,100.0,0.0,100.0,0.0,100.0
+LVA,2018,,u.marktbest.Betrieben,0.0,0.0,0.0,0.0,0.0
+LVA,2018,52,52 Entnahmen aus Rücklagen,11586100.0,6900.0,11593000.0,0.0,11593000.0
+LVA,2018,,öffentlichen Rechts,1570000.0,0.0,1570000.0,0.0,1570000.0
+LVA,2018,,Unternehmungen und Haushalte,20850000.0,0.0,20850000.0,0.0,20850000.0
+LVA,2018,,Rechts,0.0,0.0,0.0,0.0,0.0
+LVA,2018,56,56 Aufnahme von sonstigen Finanzschulden,200.0,0.0,200.0,0.0,200.0
+LVA,2018,57,57 Einnahmen aus der Rückzahlung von Haftungsinanspruchnahmen,0.0,0.0,0.0,0.0,0.0
+LVA,2018,,u.marktbest.Betrieben,0.0,0.0,0.0,0.0,0.0
+LVA,2018,59,59 Summe 5 (Einnahmen aus Finanztransaktionen),34006400.0,6900.0,34013300.0,0.0,34013300.0
+LVA,2018,60,60 Erwerb von Beteiligungen und Wertpapieren,400.0,0.0,400.0,0.0,400.0
+LVA,2018,,marktbest.Betrieben des Landes und dem Land,0.0,0.0,0.0,0.0,0.0
+LVA,2018,62,62 Zuführungen an Rücklagen,323400.0,6700.0,330100.0,0.0,330100.0
+LVA,2018,63,63 Gewährung von Darlehen an Träger des öffentlichen Rechts,1840000.0,0.0,1840000.0,0.0,1840000.0
+LVA,2018,,Haushalte,70926700.0,0.0,70926700.0,0.0,70926700.0
+LVA,2018,,Rechts,2002700.0,0.0,2002700.0,0.0,2002700.0
+LVA,2018,,und Haushalten,100.0,0.0,100.0,0.0,100.0
+LVA,2018,67,67 Ausgaben aus der Inanspruchnahme aus Finanzhaftungen,0.0,0.0,0.0,0.0,0.0
+LVA,2018,68,68 Rückzahlungen von sonstigen Schulden,0.0,0.0,0.0,0.0,0.0
+LVA,2018,69,69 Summe 6 (Ausgaben aus Finanztransaktionen),75093300.0,6700.0,75100000.0,0.0,75100000.0
+LVA,2018,93,93 Saldo 3:Ergebnis der Finanztransaktionen (Summe 5 - Summe 6),-41086900.0,200.0,-41086700.0,0.0,-41086700.0
+LVA,2018,,"ergebnis(-) = Jahresfehlbetrag (Summen Salden 1, 2 und 3)",0.0,0.0,0.0,0.0,0.0
+LVA,2018,,aktionen,41086900.0,-200.0,41086700.0,0.0,41086700.0
+LVA,2018,95,"95 Finanzierungssaldo (""Maastricht-Ergebnis"")",41086900.0,-200.0,41086700.0,0.0,41086700.0
+LVA,2018,,"(Summen 1, 3 und 5)",1130560200.0,27610300.0,1158170500.0,253500.0,1158424000.0
+LVA,2018,,Überschüsse Vorjahr; Soll-Abgang lfd.Jahr,0.0,0.0,0.0,0.0,0.0
+LVA,2018,79,79 Summe 7 (Gesamteinnahmen),1130560200.0,27610300.0,1158170500.0,253500.0,1158424000.0
+LVA,2018,,"(Summen 2, 4 und 6)",1130560200.0,27610300.0,1158170500.0,253500.0,1158424000.0
+LVA,2018,,Abgänge Vorjahr; Soll-Überschuss lfd.Jahr,0.0,0.0,0.0,0.0,0.0
+LVA,2018,89,89 Summe 8 (Gesamtausgaben),1130560200.0,27610300.0,1158170500.0,253500.0,1158424000.0
+LVA,2018,96,96 Administratives Jahresergebnis (Summe 7 - Summe 8),0.0,0.0,0.0,0.0,0.0
+LVA,2019,10,10 Eigene Steuern,57599000.0,0.0,57599000.0,0.0,57599000.0
+LVA,2019,11,11 Ertragsanteile,542747100.0,0.0,542747100.0,0.0,542747100.0
+LVA,2019,12,12 Einnahmen aus Leistungen,10397200.0,0.0,10397200.0,0.0,10397200.0
+LVA,2019,13,13 Einnahmen aus Besitz und wirtschaftlicher Tätigkeit,24241500.0,25207500.0,49449000.0,0.0,49449000.0
+LVA,2019,14,14 Laufende Transferzahlungen von Trägern des öffentl.Rechtes,419405200.0,0.0,419405200.0,253500.0,419658700.0
+LVA,2019,15,15 Sonstige laufende Transfereinnahmen,66665300.0,500.0,66665800.0,0.0,66665800.0
+LVA,2019,16,16 Einnahmen aus Veräußerungen und sonstige Einnahmen,8299800.0,0.0,8299800.0,0.0,8299800.0
+LVA,2019,19,19 Summe 1 (laufende Einnahmen),1129355100.0,25208000.0,1154563100.0,253500.0,1154816600.0
+LVA,2019,20,20 Leistungen für Personal,250862400.0,0.0,250862400.0,0.0,250862400.0
+LVA,2019,21,21 Pensionen und sonstige Ruhebezüge,132481200.0,0.0,132481200.0,0.0,132481200.0
+LVA,2019,22,22 Bezüge der gewählten Organe,5941900.0,0.0,5941900.0,0.0,5941900.0
+LVA,2019,23,"23 Gebrauchs- und Verbrauchsgüter, Handelswaren",9254600.0,0.0,9254600.0,0.0,9254600.0
+LVA,2019,24,24 Verwaltungs- und Betriebsaufwand,208955400.0,0.0,208955400.0,20300.0,208975700.0
+LVA,2019,25,25 Zinsen für Finanzschulden,15655900.0,0.0,15655900.0,0.0,15655900.0
+LVA,2019,26,26 Laufende Transferzahlungen an Träger d.öffentlichen Rechts,169709600.0,0.0,169709600.0,0.0,169709600.0
+LVA,2019,27,27 Sonstige laufende Transferausgaben,244402200.0,25208200.0,269610400.0,233200.0,269843600.0
+LVA,2019,29,29 Summe 2 (laufende Ausgaben),1037263200.0,25208200.0,1062471400.0,253500.0,1062724900.0
+LVA,2019,91,91 Saldo 1:Ergebnis der laufenden Gebarung (Summe 1 - Summe 2),92091900.0,-200.0,92091700.0,0.0,92091700.0
+LVA,2019,30,30 Veräußerung von unbeweglichem Vermögen,8100.0,0.0,8100.0,0.0,8100.0
+LVA,2019,31,31 Veräußerung von beweglichem Vermögen,75000.0,0.0,75000.0,0.0,75000.0
+LVA,2019,32,32 Veräußerung von aktivierungsfähigen Rechten,0.0,0.0,0.0,0.0,0.0
+LVA,2019,33,33 Veräußerung von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+LVA,2019,34,34 Kapitaltransferzahlungen von Trägern des öffentlichen Rechts,1498900.0,0.0,1498900.0,0.0,1498900.0
+LVA,2019,35,35 Sonstige Kapitaltransfereinnahmen,0.0,0.0,0.0,0.0,0.0
+LVA,2019,,aktionen),1582000.0,0.0,1582000.0,0.0,1582000.0
+LVA,2019,40,40 Erwerb von unbeweglichem Vermögen,13765000.0,0.0,13765000.0,0.0,13765000.0
+LVA,2019,41,41 Erwerb von beweglichem Vermögen,4905600.0,0.0,4905600.0,0.0,4905600.0
+LVA,2019,42,42 Erwerb von aktivierungsfähigen Rechten,200600.0,0.0,200600.0,0.0,200600.0
+LVA,2019,43,43 Erwerb von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+LVA,2019,44,44 Kapitaltransferzahlungen an Träger des öffentlichen Rechts,3728800.0,0.0,3728800.0,0.0,3728800.0
+LVA,2019,45,45 Sonstige Kapitaltransferausgaben,24461100.0,0.0,24461100.0,0.0,24461100.0
+LVA,2019,,aktionen),47061100.0,0.0,47061100.0,0.0,47061100.0
+LVA,2019,,aktionen,-45479100.0,0.0,-45479100.0,0.0,-45479100.0
+LVA,2019,50,50 Veräußerung von Beteiligungen und Wertpapieren,100.0,0.0,100.0,0.0,100.0
+LVA,2019,,u.marktbest.Betrieben,0.0,0.0,0.0,0.0,0.0
+LVA,2019,52,52 Entnahmen aus Rücklagen,5034600.0,6900.0,5041500.0,0.0,5041500.0
+LVA,2019,,öffentlichen Rechts,920000.0,0.0,920000.0,0.0,920000.0
+LVA,2019,,Unternehmungen und Haushalte,24545300.0,0.0,24545300.0,0.0,24545300.0
+LVA,2019,,Rechts,0.0,0.0,0.0,0.0,0.0
+LVA,2019,56,56 Aufnahme von sonstigen Finanzschulden,200.0,0.0,200.0,0.0,200.0
+LVA,2019,57,57 Einnahmen aus der Rückzahlung von Haftungsinanspruchnahmen,0.0,0.0,0.0,0.0,0.0
+LVA,2019,,u.marktbest.Betrieben,0.0,0.0,0.0,0.0,0.0
+LVA,2019,59,59 Summe 5 (Einnahmen aus Finanztransaktionen),30500200.0,6900.0,30507100.0,0.0,30507100.0
+LVA,2019,60,60 Erwerb von Beteiligungen und Wertpapieren,500.0,0.0,500.0,0.0,500.0
+LVA,2019,,marktbest.Betrieben des Landes und dem Land,0.0,0.0,0.0,0.0,0.0
+LVA,2019,62,62 Zuführungen an Rücklagen,613000.0,6700.0,619700.0,0.0,619700.0
+LVA,2019,63,63 Gewährung von Darlehen an Träger des öffentlichen Rechts,1835000.0,0.0,1835000.0,0.0,1835000.0
+LVA,2019,,Haushalte,72661700.0,0.0,72661700.0,0.0,72661700.0
+LVA,2019,,Rechts,2002700.0,0.0,2002700.0,0.0,2002700.0
+LVA,2019,,und Haushalten,100.0,0.0,100.0,0.0,100.0
+LVA,2019,67,67 Ausgaben aus der Inanspruchnahme aus Finanzhaftungen,0.0,0.0,0.0,0.0,0.0
+LVA,2019,68,68 Rückzahlungen von sonstigen Schulden,0.0,0.0,0.0,0.0,0.0
+LVA,2019,69,69 Summe 6 (Ausgaben aus Finanztransaktionen),77113000.0,6700.0,77119700.0,0.0,77119700.0
+LVA,2019,93,93 Saldo 3:Ergebnis der Finanztransaktionen (Summe 5 - Summe 6),-46612800.0,200.0,-46612600.0,0.0,-46612600.0
+LVA,2019,,"ergebnis(-) = Jahresfehlbetrag (Summen Salden 1, 2 und 3)",0.0,0.0,0.0,0.0,0.0
+LVA,2019,,aktionen,46612800.0,-200.0,46612600.0,0.0,46612600.0
+LVA,2019,95,"95 Finanzierungssaldo (""Maastricht-Ergebnis"")",46612800.0,-200.0,46612600.0,0.0,46612600.0
+LVA,2019,,"(Summen 1, 3 und 5)",1161437300.0,25214900.0,1186652200.0,253500.0,1186905700.0
+LVA,2019,,Überschüsse Vorjahr; Soll-Abgang lfd.Jahr,0.0,0.0,0.0,0.0,0.0
+LVA,2019,79,79 Summe 7 (Gesamteinnahmen),1161437300.0,25214900.0,1186652200.0,253500.0,1186905700.0
+LVA,2019,,"(Summen 2, 4 und 6)",1161437300.0,25214900.0,1186652200.0,253500.0,1186905700.0
+LVA,2019,,Abgänge Vorjahr; Soll-Überschuss lfd.Jahr,0.0,0.0,0.0,0.0,0.0
+LVA,2019,89,89 Summe 8 (Gesamtausgaben),1161437300.0,25214900.0,1186652200.0,253500.0,1186905700.0
+LVA,2019,96,96 Administratives Jahresergebnis (Summe 7 - Summe 8),0.0,0.0,0.0,0.0,0.0
+RA,2016,,Eigene Steuern,28922272.72,0.0,28922272.72,0.0,28922272.72
+RA,2016,,Ertragsanteile,518985560.0,0.0,518985560.0,0.0,518985560.0
+RA,2016,,Einnahmen aus Leistungen,10849070.5,0.0,10849070.5,0.0,10849070.5
+RA,2016,,Einnahmen aus Besitz und wirtschaftlicher Tätigkeit,23876287.54,23530820.42,47407107.96,0.0,47407107.96
+RA,2016,,Lfd. Transferzahlungen von Trägern d.öffentl.Rechts,385464987.73,0.0,385464987.73,311722.27,385776710.0
+RA,2016,,Sonstige laufende Transfereinnahmen,57567961.33,1215272.03,58783233.36,0.0,58783233.36
+RA,2016,,Einnahmen aus Veräußerungen und sonstige Einnahmen,135419723.44,0.0,135419723.44,0.0,135419723.44
+RA,2016,,Summe: Laufende Einnahmen,1161085863.26,24746092.45,1185831955.71,311722.27,1186143677.98
+RA,2016,,Leistungen für Personal,350741249.01,0.0,350741249.01,0.0,350741249.01
+RA,2016,,Pensionen und sonstige Ruhebezüge,121275541.29,0.0,121275541.29,0.0,121275541.29
+RA,2016,,Bezüge der gewählten Organe,5755443.52,0.0,5755443.52,0.0,5755443.52
+RA,2016,,"Gebrauchs- und Verbrauchsgüter, Handelswaren",7469967.36,0.0,7469967.36,0.0,7469967.36
+RA,2016,,Verwaltungs- und Betriebsaufwand,196240648.79,0.0,196240648.79,0.0,196240648.79
+RA,2016,,Zinsen für Finanzschulden,15345524.53,0.0,15345524.53,0.0,15345524.53
+RA,2016,,Lfd. Transferzahlungen an Träger d.öffentl.Rechts,153072772.0,0.0,153072772.0,0.0,153072772.0
+RA,2016,,Sonstige laufende Transferausgaben,217992011.55,19510918.98,237502930.53,311032.27,237813962.8
+RA,2016,,Summe: Laufende Ausgaben,1067893158.05,19510918.98,1087404077.03,311032.27,1087715109.3
+RA,2016,,ERGEBNIS DER LAUFENDEN GEBARUNG,93192705.21,5235173.47,98427878.68,690.0,98428568.68
+RA,2016,,Veräußerung von unbeweglichem Vermögen,56535.85,0.0,56535.85,0.0,56535.85
+RA,2016,,Veräußerung von beweglichem Vermögen,69155.0,0.0,69155.0,0.0,69155.0
+RA,2016,,Veräußerung von aktivierungsfähigen Rechten,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Veräußerung von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Kapitaltransferzahlungen von Trägern d.öffentl.Rechts,1513190.67,0.0,1513190.67,0.0,1513190.67
+RA,2016,,Sonstige Kapitaltransfereinnahmen,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Summe: Vermögensgebarung - Einnahmen,1638881.52,0.0,1638881.52,0.0,1638881.52
+RA,2016,,Erwerb von unbeweglichem Vermögen,9600015.53,0.0,9600015.53,0.0,9600015.53
+RA,2016,,Erwerb von beweglichem Vermögen,3371660.04,0.0,3371660.04,0.0,3371660.04
+RA,2016,,Erwerb von aktivierungsfähigen Rechten,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Erwerb von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Kapitaltransferzahlungen an Träger d.öffentl.Rechts,6190045.19,0.0,6190045.19,3378249.85,9568295.04
+RA,2016,,Sonstige Kapitaltransferausgaben,26020477.11,0.0,26020477.11,0.0,26020477.11
+RA,2016,,Summe: Vermögensgebarung - Ausgaben,45182197.87,0.0,45182197.87,3378249.85,48560447.72
+RA,2016,,ERGEBNIS DER VERMÖGENSGEBARUNG - - - -,-43543316.35,0.0,-43543316.35,-3378249.85,-46921566.2
+RA,2016,,Veräußerung von Beteiligungen und Wertpapieren,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Invest.-u.Tilg.zuschüsse zw.Untern.u.marktbest.Betr.,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Entnahmen aus Rücklagen,71899662.66,21544167.88,93443830.54,3500942.45,96944772.99
+RA,2016,,Einn.aus d.Rückzahlung v.Darlehen an Tr.d.öff.Rechts,2053673.65,0.0,2053673.65,0.0,2053673.65
+RA,2016,,Einn.aus d.Rückzahlung v.Darlehen an sonst.Unternehm.,18158759.61,0.0,18158759.61,0.0,18158759.61
+RA,2016,,Aufnahme von Finanzschulden bei Trägern d.öff.Rechts,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Aufnahme von sonstigen Finanzschulden,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Einnahmen aus d. Rückzlg. v.Haftungsinanspruchnahmen,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Aufnahmen von sonstigen Schulden,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Summe: Finanztransaktionen - Einnahmen,92112095.92,21544167.88,113656263.8,3500942.45,117157206.25
+RA,2016,,Erwerb von Beteiligungen und Wertpapieren,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Invest.-u.Tilg.zuschüsse zw.Untern.u.marktbest.Betr.,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Zuführungen an Rücklagen,76649883.18,26779341.35,103429224.53,123382.6,103552607.13
+RA,2016,,Gewährung von Darlehen an Träger d.öff.Rechts,980125.0,0.0,980125.0,0.0,980125.0
+RA,2016,,Gewährung von Darlehen an sonst.Untern.u.Haushalte,60689190.68,0.0,60689190.68,0.0,60689190.68
+RA,2016,,Rückzahlung von Finanzschulden bei Tr.d.öff.Rechts,2002251.82,0.0,2002251.82,0.0,2002251.82
+RA,2016,,Rückzahlung von Finanzschulden bei sonst.Unternehm.,1440034.1,0.0,1440034.1,0.0,1440034.1
+RA,2016,,Ausgaben aus d. Inanspruchnahme aus Finanzhaftungen,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Rückzahlung von sonstigen Schulden,0.0,0.0,0.0,0.0,0.0
+RA,2016,,Summe: Finanztransaktionen - Ausgaben,141761484.78,26779341.35,168540826.13,123382.6,168664208.73
+RA,2016,,ERGEBNIS DER FINANZTRANSAKTIONEN - - - -,-49649388.86,-5235173.47,-54884562.33,3377559.85,-51507002.48
+RA,2016,,JAHRESERGEBNIS (+) =Überschuss / (-) = Abgang,0.0,0.0,0.0,0.0,0.0
+RA,2017,29,Eigene Steuern 29 770 29 770 29 770,29770050.38,0.0,29770050.38,0.0,29770050.38
+RA,2017,,Ertragsanteile 528 459 528 459 528 459,528459261.0,0.0,528459261.0,0.0,528459261.0
+RA,2017,10,Einnahmen aus Leistungen 10 085 10 085 10 085,10085856.52,0.0,10085856.52,0.0,10085856.52
+RA,2017,23,Einnahmen aus Besitz und wirtschaftlicher Tätigkeit 23 224 27 187 50 412 50 412,23224905.04,27187204.8,50412109.84,117.2,50412227.04
+RA,2017,,Lfd. Transferzahlungen von Trägern d.öffentl.Rechts 400 855 400 855 252 401 108,400855948.93,0.0,400855948.93,252285.25,401108234.18
+RA,2017,59,Sonstige laufende Transfereinnahmen 59 503 6 271 65 775 65 775,59503932.33,6271614.41,65775546.74,0.0,65775546.74
+RA,2017,20,Einnahmen aus Veräußerungen und sonstige Einnahmen 20 471 20 471 20 471,20471782.27,0.0,20471782.27,0.0,20471782.27
+RA,2017,33,Summe: Laufende Einnahmen 1 072 371 33 458 1 105 830 252 1 106 082,1072371736.47,33458819.21,1105830555.68,252402.45,1106082958.13
+RA,2017,,Leistungen für Personal 241 122 241 122 241 122,241122247.72,0.0,241122247.72,0.0,241122247.72
+RA,2017,,Pensionen und sonstige Ruhebezüge 124 430 124 430 124 430,124430750.68,0.0,124430750.68,0.0,124430750.68
+RA,2017,,Bezüge der gewählten Organe 5 819 5 819 5 819,5819109.25,0.0,5819109.25,0.0,5819109.25
+RA,2017,,"Gebrauchs- und Verbrauchsgüter, Handelswaren 8 245 8 245 8 245",8245555.44,0.0,8245555.44,0.0,8245555.44
+RA,2017,,Verwaltungs- und Betriebsaufwand 201 220 201 220 263 201 483,201220402.14,0.0,201220402.14,263501.86,201483904.0
+RA,2017,15,Zinsen für Finanzschulden 15 849 15 849 15 849,15849844.57,0.0,15849844.57,0.0,15849844.57
+RA,2017,,Lfd. Transferzahlungen an Träger d.öffentl.Rechts 172 299 172 299 172 299,172299225.46,0.0,172299225.46,0.0,172299225.46
+RA,2017,24,Sonstige laufende Transferausgaben 228 440 24 850 253 291 300 253 592,228440923.57,24850117.54,253291041.11,300962.0,253592003.11
+RA,2017,24,Summe: Laufende Ausgaben 997 428 24 850 1 022 278 564 1 022 842,997428058.83,24850117.54,1022278176.37,564463.86,1022842640.23
+RA,2017,74,ERGEBNIS DER LAUFENDEN GEBARUNG 74 943 8 608 83 552 - 312 83 240,74943677.64,8608701.67,83552379.31,-312061.41,83240317.9
+RA,2017,14,Veräußerung von unbeweglichem Vermögen 14 14 14,14091.43,0.0,14091.43,0.0,14091.43
+RA,2017,39,Veräußerung von beweglichem Vermögen 39 39 39,39390.0,0.0,39390.0,0.0,39390.0
+RA,2017,,Veräußerung von aktivierungsfähigen Rechten,0.0,0.0,0.0,0.0,0.0
+RA,2017,,Veräußerung von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+RA,2017,,Kapitaltransferzahlungen von Trägern d.öffentl.Rechts 8 062 8 062 -6 450 1 612,8062582.26,0.0,8062582.26,-6450000.0,1612582.26
+RA,2017,,Sonstige Kapitaltransfereinnahmen,0.0,0.0,0.0,0.0,0.0
+RA,2017,,Summe: Vermögensgebarung - Einnahmen 8 116 8 116 -6 450 1 666,8116063.69,0.0,8116063.69,-6450000.0,1666063.69
+RA,2017,,Erwerb von unbeweglichem Vermögen 7 147 7 147 7 147,7147560.84,0.0,7147560.84,0.0,7147560.84
+RA,2017,,Erwerb von beweglichem Vermögen 5 367 5 367 5 367,5367539.31,0.0,5367539.31,0.0,5367539.31
+RA,2017,,Erwerb von aktivierungsfähigen Rechten,0.0,0.0,0.0,0.0,0.0
+RA,2017,,Erwerb von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+RA,2017,,Kapitaltransferzahlungen an Träger d.öffentl.Rechts 9 152 9 152 9 152,9152080.43,0.0,9152080.43,0.0,9152080.43
+RA,2017,21,Sonstige Kapitaltransferausgaben 21 972 21 972 21 972,21972253.53,0.0,21972253.53,0.0,21972253.53
+RA,2017,43,Summe: Vermögensgebarung - Ausgaben 43 639 43 639 43 639,43639434.11,0.0,43639434.11,0.0,43639434.11
+RA,2017,35,ERGEBNIS DER VERMÖGENSGEBARUNG - 35 523 - 35 523 - 6 450 - 41 973,-35523370.42,0.0,-35523370.42,-6450000.0,-41973370.42
+RA,2017,,Veräußerung von Beteiligungen und Wertpapieren,0.0,0.0,0.0,0.0,0.0
+RA,2017,,Invest.-u.Tilg.zuschüsse zw.Untern.u.marktbest.Betr.,0.0,0.0,0.0,0.0,0.0
+RA,2017,70,Entnahmen aus Rücklagen 70 264 10 281 80 546 6 880 87 426,70264586.77,10281703.09,80546289.86,6880151.74,87426441.6
+RA,2017,,Einn.aus d.Rückzahlung v.Darlehen an Tr.d.öff.Rechts 773 773 773,773371.08,0.0,773371.08,0.0,773371.08
+RA,2017,21,Einn.aus d.Rückzahlung v.Darlehen an sonst.Unternehm. 21 815 21 815 21 815,21815891.83,0.0,21815891.83,0.0,21815891.83
+RA,2017,,Aufnahme von Finanzschulden bei Trägern d.öff.Rechts,0.0,0.0,0.0,0.0,0.0
+RA,2017,,Aufnahme von sonstigen Finanzschulden,0.0,0.0,0.0,0.0,0.0
+RA,2017,,Einnahmen aus d. Rückzlg. v.Haftungsinanspruchnahmen,0.0,0.0,0.0,0.0,0.0
+RA,2017,,Aufnahmen von sonstigen Schulden,0.0,0.0,0.0,0.0,0.0
+RA,2017,92,Summe: Finanztransaktionen - Einnahmen 92 853 10 281 103 135 6 880 110 015,92853849.68,10281703.09,103135552.77,6880151.74,110015704.51
+RA,2017,,Erwerb von Beteiligungen und Wertpapieren,0.0,0.0,0.0,0.0,0.0
+RA,2017,,Invest.-u.Tilg.zuschüsse zw.Untern.u.marktbest.Betr.,0.0,0.0,0.0,0.0,0.0
+RA,2017,54,Zuführungen an Rücklagen 54 835 18 890 73 726 118 73 844,54835705.39,18890404.76,73726110.15,118090.33,73844200.48
+RA,2017,,Gewährung von Darlehen an Träger d.öff.Rechts 1 106 1 106 1 106,1106728.0,0.0,1106728.0,0.0,1106728.0
+RA,2017,60,Gewährung von Darlehen an sonst.Untern.u.Haushalte 60 080 60 080 60 080,60080733.54,0.0,60080733.54,0.0,60080733.54
+RA,2017,,Rückzahlung von Finanzschulden bei Tr.d.öff.Rechts 2 002 2 002 2 002,2002251.82,0.0,2002251.82,0.0,2002251.82
+RA,2017,14,Rückzahlung von Finanzschulden bei sonst.Unternehm. 14 248 14 248 14 248,14248738.15,0.0,14248738.15,0.0,14248738.15
+RA,2017,,Ausgaben aus d. Inanspruchnahme aus Finanzhaftungen,0.0,0.0,0.0,0.0,0.0
+RA,2017,,Rückzahlung von sonstigen Schulden,0.0,0.0,0.0,0.0,0.0
+RA,2017,18,Summe: Finanztransaktionen - Ausgaben 132 274 18 890 151 164 118 151 282,132274156.9,18890404.76,151164561.66,118090.33,151282651.99
+RA,2017,39,ERGEBNIS DER FINANZTRANSAKTIONEN - 39 420 - 8 608 - 48 029 6 762 - 41 266,-39420307.22,-8608701.67,-48029008.89,6762061.41,-41266947.48
+RA,2017,,JAHRESERGEBNIS (+) =Überschuss / (-) = Abgang,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Eigene Steuern,57569086.48,0.0,57569086.48,0.0,57569086.48
+RA,2018,,Ertragsanteile,527034781.0,0.0,527034781.0,0.0,527034781.0
+RA,2018,,Einnahmen aus Leistungen,9761889.96,0.0,9761889.96,0.0,9761889.96
+RA,2018,,Einnahmen aus Besitz und wirtschaftlicher Tätigkeit,23333519.35,26403200.0,49736719.35,0.0,49736719.35
+RA,2018,,Lfd. Transferzahlungen von Trägern d.öffentl.Rechts,426325231.62,0.0,426325231.62,226500.0,426551731.62
+RA,2018,,Sonstige laufende Transfereinnahmen,59498986.8,5896963.2,65395950.0,0.0,65395950.0
+RA,2018,,Einnahmen aus Veräußerungen und sonstige Einnahmen,10093627.28,0.0,10093627.28,0.0,10093627.28
+RA,2018,,Summe: Laufende Einnahmen,1113617122.49,32300163.2,1145917285.69,226500.0,1146143785.69
+RA,2018,,Leistungen für Personal,247097121.34,0.0,247097121.34,0.0,247097121.34
+RA,2018,,Pensionen und sonstige Ruhebezüge,127203727.0,0.0,127203727.0,0.0,127203727.0
+RA,2018,,Bezüge der gewählten Organe,5519713.27,0.0,5519713.27,0.0,5519713.27
+RA,2018,,"Gebrauchs- und Verbrauchsgüter, Handelswaren",8514419.53,0.0,8514419.53,0.0,8514419.53
+RA,2018,,Verwaltungs- und Betriebsaufwand,192287408.46,0.0,192287408.46,0.0,192287408.46
+RA,2018,,Zinsen für Finanzschulden,14655701.99,0.0,14655701.99,0.0,14655701.99
+RA,2018,,Lfd. Transferzahlungen an Träger d.öffentl.Rechts,169953486.9,0.0,169953486.9,0.0,169953486.9
+RA,2018,,Sonstige laufende Transferausgaben,227266656.72,25295430.03,252562086.75,206714.47,252768801.22
+RA,2018,,Summe: Laufende Ausgaben,992498235.21,25295430.03,1017793665.24,206714.47,1018000379.71
+RA,2018,,ERGEBNIS DER LAUFENDEN GEBARUNG,121118887.28,7004733.17,128123620.45,19785.53,128143405.98
+RA,2018,,Veräußerung von unbeweglichem Vermögen,3246.0,0.0,3246.0,0.0,3246.0
+RA,2018,,Veräußerung von beweglichem Vermögen,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Veräußerung von aktivierungsfähigen Rechten,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Veräußerung von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Kapitaltransferzahlungen von Trägern d.öffentl.Rechts,2049316.23,0.0,2049316.23,0.0,2049316.23
+RA,2018,,Sonstige Kapitaltransfereinnahmen,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Summe: Vermögensgebarung - Einnahmen,2052562.23,0.0,2052562.23,0.0,2052562.23
+RA,2018,,Erwerb von unbeweglichem Vermögen,17318027.63,0.0,17318027.63,0.0,17318027.63
+RA,2018,,Erwerb von beweglichem Vermögen,4685651.16,0.0,4685651.16,0.0,4685651.16
+RA,2018,,Erwerb von aktivierungsfähigen Rechten,51436.8,0.0,51436.8,0.0,51436.8
+RA,2018,,Erwerb von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Kapitaltransferzahlungen an Träger d.öffentl.Rechts,9552180.15,0.0,9552180.15,0.0,9552180.15
+RA,2018,,Sonstige Kapitaltransferausgaben,21425261.29,0.0,21425261.29,0.0,21425261.29
+RA,2018,,Summe: Vermögensgebarung - Ausgaben,53032557.03,0.0,53032557.03,0.0,53032557.03
+RA,2018,,ERGEBNIS DER VERMÖGENSGEBARUNG - - -,-50979994.8,0.0,-50979994.8,0.0,-50979994.8
+RA,2018,,Veräußerung von Beteiligungen und Wertpapieren,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Invest.-u.Tilg.zuschüsse zw.Untern.u.marktbest.Betr.,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Entnahmen aus Rücklagen,51976561.13,6426680.45,58403241.58,116578.34,58519819.92
+RA,2018,,Einn.aus d.Rückzahlung v.Darlehen an Tr.d.öff.Rechts,790187.98,0.0,790187.98,0.0,790187.98
+RA,2018,,Einn.aus d.Rückzahlung v.Darlehen an sonst.Unternehm.,27277143.08,0.0,27277143.08,0.0,27277143.08
+RA,2018,,Aufnahme von Finanzschulden bei Trägern d.öff.Rechts,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Aufnahme von sonstigen Finanzschulden,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Einnahmen aus d. Rückzlg. v.Haftungsinanspruchnahmen,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Aufnahmen von sonstigen Schulden,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Summe: Finanztransaktionen - Einnahmen,80043892.19,6426680.45,86470572.64,116578.34,86587150.98
+RA,2018,,Erwerb von Beteiligungen und Wertpapieren,35000.0,0.0,35000.0,0.0,35000.0
+RA,2018,,Invest.-u.Tilg.zuschüsse zw.Untern.u.marktbest.Betr.,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Zuführungen an Rücklagen,99683657.3,13431413.62,113115070.92,136363.87,113251434.79
+RA,2018,,Gewährung von Darlehen an Träger d.öff.Rechts,123689.0,0.0,123689.0,0.0,123689.0
+RA,2018,,Gewährung von Darlehen an sonst.Untern.u.Haushalte,48140834.55,0.0,48140834.55,0.0,48140834.55
+RA,2018,,Rückzahlung von Finanzschulden bei Tr.d.öff.Rechts,2002251.82,0.0,2002251.82,0.0,2002251.82
+RA,2018,,Rückzahlung von Finanzschulden bei sonst.Unternehm.,197352.0,0.0,197352.0,0.0,197352.0
+RA,2018,,Ausgaben aus d. Inanspruchnahme aus Finanzhaftungen,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Rückzahlung von sonstigen Schulden,0.0,0.0,0.0,0.0,0.0
+RA,2018,,Summe: Finanztransaktionen - Ausgaben,150182784.67,13431413.62,163614198.29,136363.87,163750562.16
+RA,2018,,ERGEBNIS DER FINANZTRANSAKTIONEN - - - - -,-70138892.48,-7004733.17,-77143625.65,-19785.53,-77163411.18
+RA,2018,,JAHRESERGEBNIS (+) =Überschuss / (-) = Abgang,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Eigene Steuern,59113962.51,0.0,59113962.51,0.0,59113962.51
+RA,2019,,Ertragsanteile,553175257.0,0.0,553175257.0,0.0,553175257.0
+RA,2019,,Einnahmen aus Leistungen,9716049.25,0.0,9716049.25,0.0,9716049.25
+RA,2019,,Einnahmen aus Besitz und wirtschaftlicher Tätigkeit,25408194.57,25823800.0,51231994.57,0.0,51231994.57
+RA,2019,,Lfd. Transferzahlungen von Trägern d.öffentl.Rechts,448086433.93,0.0,448086433.93,387366.25,448473800.18
+RA,2019,,Sonstige laufende Transfereinnahmen,70762180.8,2362956.81,73125137.61,0.0,73125137.61
+RA,2019,,Einnahmen aus Veräußerungen und sonstige Einnahmen,17369239.83,0.0,17369239.83,0.0,17369239.83
+RA,2019,,Summe: Laufende Einnahmen,1183631317.89,28186756.81,1211818074.7,387366.25,1212205440.95
+RA,2019,,Leistungen für Personal,259524795.53,0.0,259524795.53,0.0,259524795.53
+RA,2019,,Pensionen und sonstige Ruhebezüge,131949538.26,0.0,131949538.26,0.0,131949538.26
+RA,2019,,Bezüge der gewählten Organe,6279002.18,0.0,6279002.18,0.0,6279002.18
+RA,2019,,"Gebrauchs- und Verbrauchsgüter, Handelswaren",8549380.83,0.0,8549380.83,0.0,8549380.83
+RA,2019,,Verwaltungs- und Betriebsaufwand,220268072.49,0.0,220268072.49,10231.19,220278303.68
+RA,2019,,Zinsen für Finanzschulden,15735166.01,0.0,15735166.01,0.0,15735166.01
+RA,2019,,Lfd. Transferzahlungen an Träger d.öffentl.Rechts,177129065.57,0.0,177129065.57,0.0,177129065.57
+RA,2019,,Sonstige laufende Transferausgaben,310664078.71,25580720.38,336244799.09,204164.15,336448963.24
+RA,2019,,Summe: Laufende Ausgaben,1130099099.58,25580720.38,1155679819.96,214395.34,1155894215.3
+RA,2019,,ERGEBNIS DER LAUFENDEN GEBARUNG,53532218.31,2606036.43,56138254.74,172970.91,56311225.65
+RA,2019,,Veräußerung von unbeweglichem Vermögen,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Veräußerung von beweglichem Vermögen,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Veräußerung von aktivierungsfähigen Rechten,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Veräußerung von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Kapitaltransferzahlungen von Trägern d.öffentl.Rechts,2330567.23,0.0,2330567.23,0.0,2330567.23
+RA,2019,,Sonstige Kapitaltransfereinnahmen,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Summe: Vermögensgebarung - Einnahmen,2330567.23,0.0,2330567.23,0.0,2330567.23
+RA,2019,,Erwerb von unbeweglichem Vermögen,19196298.08,0.0,19196298.08,0.0,19196298.08
+RA,2019,,Erwerb von beweglichem Vermögen,7676328.25,0.0,7676328.25,0.0,7676328.25
+RA,2019,,Erwerb von aktivierungsfähigen Rechten,55410.07,0.0,55410.07,0.0,55410.07
+RA,2019,,Erwerb von Ersatzteilen,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Kapitaltransferzahlungen an Träger d.öffentl.Rechts,13124914.11,0.0,13124914.11,0.0,13124914.11
+RA,2019,,Sonstige Kapitaltransferausgaben,33030185.88,0.0,33030185.88,0.0,33030185.88
+RA,2019,,Summe: Vermögensgebarung - Ausgaben,73083136.39,0.0,73083136.39,0.0,73083136.39
+RA,2019,,ERGEBNIS DER VERMÖGENSGEBARUNG - - -,-70752569.16,0.0,-70752569.16,0.0,-70752569.16
+RA,2019,,Veräußerung von Beteiligungen und Wertpapieren,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Invest.-u.Tilg.zuschüsse zw.Untern.u.marktbest.Betr.,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Entnahmen aus Rücklagen,141577757.45,6478233.12,148055990.57,286995.86,148342986.43
+RA,2019,,Einn.aus d.Rückzahlung v.Darlehen an Tr.d.öff.Rechts,652552.62,0.0,652552.62,0.0,652552.62
+RA,2019,,Einn.aus d.Rückzahlung v.Darlehen an sonst.Unternehm.,33914888.22,0.0,33914888.22,0.0,33914888.22
+RA,2019,,Aufnahme von Finanzschulden bei Trägern d.öff.Rechts,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Aufnahme von sonstigen Finanzschulden,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Einnahmen aus d. Rückzlg. v.Haftungsinanspruchnahmen,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Aufnahmen von sonstigen Schulden,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Summe: Finanztransaktionen - Einnahmen,176145198.29,6478233.12,182623431.41,286995.86,182910427.27
+RA,2019,,Erwerb von Beteiligungen und Wertpapieren,87559.53,0.0,87559.53,0.0,87559.53
+RA,2019,,Invest.-u.Tilg.zuschüsse zw.Untern.u.marktbest.Betr.,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Zuführungen an Rücklagen,108617394.78,9084269.55,117701664.33,459966.77,118161631.1
+RA,2019,,Gewährung von Darlehen an Träger d.öff.Rechts,72033.34,0.0,72033.34,0.0,72033.34
+RA,2019,,Gewährung von Darlehen an sonst.Untern.u.Haushalte,47049222.37,0.0,47049222.37,0.0,47049222.37
+RA,2019,,Rückzahlung von Finanzschulden bei Tr.d.öff.Rechts,3022251.82,0.0,3022251.82,0.0,3022251.82
+RA,2019,,Rückzahlung von Finanzschulden bei sonst.Unternehm.,76385.6,0.0,76385.6,0.0,76385.6
+RA,2019,,Ausgaben aus d. Inanspruchnahme aus Finanzhaftungen,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Rückzahlung von sonstigen Schulden,0.0,0.0,0.0,0.0,0.0
+RA,2019,,Summe: Finanztransaktionen - Ausgaben,158924847.44,9084269.55,168009116.99,459966.77,168469083.76
+RA,2019,,ERGEBNIS DER FINANZTRANSAKTIONEN - -,17220350.85,-2606036.43,14614314.42,-172970.91,14441343.51
+RA,2019,,JAHRESERGEBNIS ( ) =Überschuss / (-) = Abgang,0.0,0.0,0.0,0.0,0.0

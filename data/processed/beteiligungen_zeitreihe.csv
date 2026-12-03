@@ -1,0 +1,567 @@
+jahr,typ,art_einheit,gesellschaft,kategorie,betrag,positionen
+2016,RA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,70498700.0,1
+2016,RA,GES,Businesspark Müllendorf GmbH,BETRIEB,0.0,1
+2016,RA,GES,Forschung Burgenland GmbH,BETRIEB,0.0,1
+2016,RA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,202780.31,2
+2016,RA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,25618043.44,3
+2016,RA,GES,Gästehäuser Burgenland GmbH,BETRIEB,0.0,1
+2016,RA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,3777149.48,1
+2016,RA,GES,Joanneum Research GmbH,BETRIEB,0.0,1
+2016,RA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,0.0,5
+2016,RA,GES,Kapitalbeteiligungen (diverse Gesellschaften),EK,0.0,2
+2016,RA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,0.0,1
+2016,RA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1483100.0,4
+2016,RA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,7437249.1,4
+2017,LVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,72496100.0,1
+2017,LVA,GES,Businesspark Müllendorf GmbH,BETRIEB,0.0,1
+2017,LVA,GES,Forschung Burgenland GmbH,BETRIEB,0.0,1
+2017,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,100100.0,2
+2017,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,2000100.0,3
+2017,LVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,0.0,1
+2017,LVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,4355000.0,1
+2017,LVA,GES,Joanneum Research GmbH,BETRIEB,0.0,1
+2017,LVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,5000000.0,5
+2017,LVA,GES,Kapitalbeteiligungen (diverse Gesellschaften),EK,200.0,2
+2017,LVA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,100.0,1
+2017,LVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,2137100.0,4
+2017,LVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,9650000.0,4
+2017,RA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,78357288.92,1
+2017,RA,GES,Burgenland Tourismus GmbH,BETRIEB,0.0,1
+2017,RA,GES,Businesspark Müllendorf GmbH,BETRIEB,0.0,1
+2017,RA,GES,Forschung Burgenland GmbH,BETRIEB,700000.0,2
+2017,RA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,146673.89,3
+2017,RA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,15374516.83,3
+2017,RA,GES,Gästehäuser Burgenland GmbH,BETRIEB,216700.0,1
+2017,RA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,4354997.37,1
+2017,RA,GES,Joanneum Research GmbH,BETRIEB,0.0,1
+2017,RA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,5000000.0,5
+2017,RA,GES,Kapitalbeteiligungen (diverse Gesellschaften),EK,0.0,3
+2017,RA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,2237000.0,3
+2017,RA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,11261941.67,4
+2018,LVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,239667900.0,3
+2018,LVA,GES,Burgenland Tourismus GmbH,BETRIEB,0.0,2
+2018,LVA,GES,Businesspark Müllendorf GmbH,BETRIEB,300.0,3
+2018,LVA,GES,Forschung Burgenland GmbH,BETRIEB,2550000.0,4
+2018,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,540300.0,8
+2018,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,8700300.0,9
+2018,LVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,944700.0,3
+2018,LVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,12615000.0,3
+2018,LVA,GES,Joanneum Research GmbH,BETRIEB,1380000.0,3
+2018,LVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,17584500.0,11
+2018,LVA,GES,Kapitalbeteiligungen (diverse Gesellschaften),EK,600.0,8
+2018,LVA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,0.0,1
+2018,LVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,6455700.0,10
+2018,LVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,30674700.0,12
+2018,NVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,79889300.0,1
+2018,NVA,GES,Burgenland Tourismus GmbH,BETRIEB,4335000.0,1
+2018,NVA,GES,Businesspark Müllendorf GmbH,BETRIEB,100.0,1
+2018,NVA,GES,Forschung Burgenland GmbH,BETRIEB,977500.0,1
+2018,NVA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,4828000.0,3
+2018,NVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,2900100.0,3
+2018,NVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,421200.0,1
+2018,NVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,4205000.0,1
+2018,NVA,GES,Joanneum Research GmbH,BETRIEB,533500.0,1
+2018,NVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,5861500.0,1
+2018,NVA,GES,Kapitalbeteiligungen (diverse Gesellschaften),EK,35200.0,3
+2018,NVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,2151900.0,3
+2018,NVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,10224900.0,4
+2018,RA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,79805521.47,1
+2018,RA,GES,Burgenland Tourismus GmbH,BETRIEB,3858000.0,1
+2018,RA,GES,Businesspark Müllendorf GmbH,BETRIEB,0.0,1
+2018,RA,GES,Forschung Burgenland GmbH,BETRIEB,850000.0,1
+2018,RA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,4783081.5200000005,3
+2018,RA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,3804807.87,3
+2018,RA,GES,Gästehäuser Burgenland GmbH,BETRIEB,373900.0,1
+2018,RA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,4125288.0,1
+2018,RA,GES,Joanneum Research GmbH,BETRIEB,232250.0,1
+2018,RA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,5861499.97,1
+2018,RA,GES,Kapitalbeteiligungen (diverse Gesellschaften),EK,35000.0,3
+2018,RA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,2381235.84,3
+2018,RA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,11732088.530000001,4
+2019,LVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,164337000.0,2
+2019,LVA,GES,Burgenland Tourismus GmbH,BETRIEB,8643600.0,2
+2019,LVA,GES,Businesspark Müllendorf GmbH,BETRIEB,765200.0,2
+2019,LVA,GES,Forschung Burgenland GmbH,BETRIEB,1700000.0,3
+2019,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,500400.0,6
+2019,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,5600200.0,6
+2019,LVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,652200.0,2
+2019,LVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,8547400.0,2
+2019,LVA,GES,Joanneum Research GmbH,BETRIEB,920000.0,2
+2019,LVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,17109000.0,6
+2019,LVA,GES,Kapitalbeteiligungen (diverse Gesellschaften),EK,600.0,6
+2019,LVA,GES,Landesholding Burgenland GmbH,EK,0.0,1
+2019,LVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,0.0,2
+2019,LVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,4564000.0,6
+2019,LVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,21540800.0,8
+2019,NVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,82168500.0,1
+2019,NVA,GES,Burgenland Tourismus GmbH,BETRIEB,4321800.0,1
+2019,NVA,GES,Businesspark Müllendorf GmbH,BETRIEB,382600.0,1
+2019,NVA,GES,Forschung Burgenland GmbH,BETRIEB,1300000.0,1
+2019,NVA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,10246700.0,3
+2019,NVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,2800100.0,3
+2019,NVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,326100.0,1
+2019,NVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,4273700.0,1
+2019,NVA,GES,Joanneum Research GmbH,BETRIEB,460000.0,1
+2019,NVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,13554500.0,1
+2019,NVA,GES,Kapitalbeteiligungen (diverse Gesellschaften),EK,300.0,3
+2019,NVA,GES,Landesholding Burgenland GmbH,EK,3550000.0,1
+2019,NVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,9250000.0,2
+2019,NVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,2282000.0,3
+2019,NVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,13770400.0,4
+2019,RA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,82167983.64,1
+2019,RA,GES,Burgenland Tourismus GmbH,BETRIEB,3846780.0,1
+2019,RA,GES,Businesspark Müllendorf GmbH,BETRIEB,191284.18,1
+2019,RA,GES,Forschung Burgenland GmbH,BETRIEB,1300000.0,1
+2019,RA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,10076811.87,3
+2019,RA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,38255361.199999996,3
+2019,RA,GES,Gästehäuser Burgenland GmbH,BETRIEB,277180.0,1
+2019,RA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,4315280.0,1
+2019,RA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2019,RA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,13556300.0,1
+2019,RA,GES,Kapitalbeteiligungen (diverse Gesellschaften),EK,0.0,3
+2019,RA,GES,Landesholding Burgenland GmbH,EK,3550000.0,1
+2019,RA,GES,Pflegeservice Burgenland GmbH,BETRIEB,8600000.0,2
+2019,RA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,2169275.74,3
+2019,RA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,15102191.31,4
+2020,LVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,87385700.0,2
+2020,LVA,GES,Burgenland Tourismus GmbH,BETRIEB,4356500.0,1
+2020,LVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052000.0,1
+2020,LVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2020,LVA,GES,FUBAK,EK,1000000.0,1
+2020,LVA,GES,Forschung Burgenland GmbH,BETRIEB,850000.0,1
+2020,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,53000200.0,4
+2020,LVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,326100.0,1
+2020,LVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,4780000.0,2
+2020,LVA,GES,Joanneum Research GmbH,BETRIEB,460000.0,1
+2020,LVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,5500000.0,1
+2020,LVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,1200000.0,1
+2020,LVA,GES,Landesholding Burgenland GmbH,EK,100.0,1
+2020,LVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,550100.0,2
+2020,LVA,GES,Raaberbahn AG,BETRIEB,1500000.0,1
+2020,LVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,1745700.0,6
+2020,LVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,71672000.0,17
+2020,LVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1420000.0,2
+2020,LVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,11483800.0,3
+2020,NVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,99799400.0,2
+2020,NVA,GES,Burgenland Tourismus GmbH,BETRIEB,4356500.0,1
+2020,NVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052000.0,1
+2020,NVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2020,NVA,GES,FUBAK,EK,1436000.0,1
+2020,NVA,GES,Forschung Burgenland GmbH,BETRIEB,850000.0,1
+2020,NVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,54621500.0,4
+2020,NVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,326100.0,1
+2020,NVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,4780000.0,2
+2020,NVA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2020,NVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,5500000.0,1
+2020,NVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,1020000.0,1
+2020,NVA,GES,Landesholding Burgenland GmbH,EK,11400100.0,1
+2020,NVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,468200.0,3
+2020,NVA,GES,Raaberbahn AG,BETRIEB,1500000.0,1
+2020,NVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,1575000.0,9
+2020,NVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,72082400.0,19
+2020,NVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1385000.0,2
+2020,NVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,11870800.0,3
+2020,NVA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,2770000.0,1
+2020,RA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,99799377.77,2
+2020,RA,GES,Burgenland Tourismus GmbH,BETRIEB,4356500.0,1
+2020,RA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2051995.06,1
+2020,RA,GES,Businesspark Müllendorf GmbH,INVEST,382568.36,1
+2020,RA,GES,FUBAK,EK,1621224.0,1
+2020,RA,GES,Forschung Burgenland GmbH,BETRIEB,850000.0,1
+2020,RA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,4360419.13,3
+2020,RA,GES,Gästehäuser Burgenland GmbH,BETRIEB,316239.03,1
+2020,RA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,4806393.96,2
+2020,RA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2020,RA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,5286729.0,1
+2020,RA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,1096503.16,2
+2020,RA,GES,Landesholding Burgenland GmbH,EK,11400000.0,1
+2020,RA,GES,Pflegeservice Burgenland GmbH,BETRIEB,19319.01,1
+2020,RA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,1212824.08,5
+2020,RA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,1101783.65,5
+2020,RA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1361071.61,2
+2020,RA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,17965034.880000003,3
+2020,RA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,2770000.0,1
+2020,RA,GES,Wohnen im Burgenland GmbH,BETRIEB,15647631.850000001,3
+2021,LVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,103908700.0,2
+2021,LVA,GES,Burgenland Tourismus GmbH,BETRIEB,4321800.0,1
+2021,LVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052000.0,1
+2021,LVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2021,LVA,GES,FUBAK,EK,1400000.0,1
+2021,LVA,GES,Forschung Burgenland GmbH,BETRIEB,850000.0,1
+2021,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,57696500.0,4
+2021,LVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,326100.0,1
+2021,LVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,5029200.0,2
+2021,LVA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2021,LVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,13500000.0,1
+2021,LVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,1130000.0,1
+2021,LVA,GES,Landesholding Burgenland GmbH,EK,100.0,1
+2021,LVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,1490000.0,3
+2021,LVA,GES,Raaberbahn AG,BETRIEB,1509700.0,1
+2021,LVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,2001200.0,8
+2021,LVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,62325100.0,19
+2021,LVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1465100.0,2
+2021,LVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,26736300.0,3
+2021,LVA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,2216000.0,1
+2021,NVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,109733800.0,2
+2021,NVA,GES,Burgenland Tourismus GmbH,BETRIEB,14415000.0,1
+2021,NVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052000.0,1
+2021,NVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2021,NVA,GES,FUBAK,EK,2145100.0,1
+2021,NVA,GES,Forschung Burgenland GmbH,BETRIEB,850000.0,1
+2021,NVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,58834000.0,4
+2021,NVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,739100.0,1
+2021,NVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,5029200.0,2
+2021,NVA,GES,Joanneum Research GmbH,BETRIEB,477000.0,1
+2021,NVA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,650500.0,1
+2021,NVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,17000000.0,1
+2021,NVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,1130000.0,1
+2021,NVA,GES,Landesholding Burgenland GmbH,EK,149500.0,1
+2021,NVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,1855900.0,3
+2021,NVA,GES,Raaberbahn AG,BETRIEB,1509700.0,1
+2021,NVA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,3285400.0,2
+2021,NVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,4140700.0,12
+2021,NVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,61999900.0,19
+2021,NVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1479400.0,2
+2021,NVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,26736300.0,3
+2021,NVA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,3025000.0,1
+2021,RA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,108531736.92,2
+2021,RA,GES,Burgenland Tourismus GmbH,BETRIEB,12826535.7,1
+2021,RA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2051996.06,1
+2021,RA,GES,Businesspark Müllendorf GmbH,INVEST,382568.36,1
+2021,RA,GES,FUBAK,EK,2145056.06,1
+2021,RA,GES,Forschung Burgenland GmbH,BETRIEB,850000.0,1
+2021,RA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,57999111.31,4
+2021,RA,GES,Gästehäuser Burgenland GmbH,BETRIEB,739018.34,1
+2021,RA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,5001329.72,2
+2021,RA,GES,Joanneum Research GmbH,BETRIEB,477000.0,1
+2021,RA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,614462.97,1
+2021,RA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,17000000.0,1
+2021,RA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,1253830.14,3
+2021,RA,GES,Landesholding Burgenland GmbH,EK,149400.0,1
+2021,RA,GES,Pflegeservice Burgenland GmbH,BETRIEB,1836935.96,3
+2021,RA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,3367874.16,2
+2021,RA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,3242930.31,7
+2021,RA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,503597.19,6
+2021,RA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,4017323.0,2
+2021,RA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,22856984.86,3
+2021,RA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,3025000.0,1
+2021,RA,GES,Wohnen im Burgenland GmbH,BETRIEB,16998931.450000003,3
+2022,LVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,102747200.0,2
+2022,LVA,GES,Burgenland Tourismus GmbH,BETRIEB,5500000.0,1
+2022,LVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052000.0,1
+2022,LVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2022,LVA,GES,FUBAK,EK,1900000.0,1
+2022,LVA,GES,Forschung Burgenland GmbH,BETRIEB,850000.0,1
+2022,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,41340100.0,4
+2022,LVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,326100.0,1
+2022,LVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,5120000.0,2
+2022,LVA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2022,LVA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,4800000.0,1
+2022,LVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,17314900.0,1
+2022,LVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,475000.0,1
+2022,LVA,GES,Landesholding Burgenland GmbH,EK,3600000.0,1
+2022,LVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,9411000.0,3
+2022,LVA,GES,Raaberbahn AG,BETRIEB,3264000.0,1
+2022,LVA,GES,Seemanagement Burgenland GmbH,BETRIEB,6500000.0,1
+2022,LVA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,4055000.0,2
+2022,LVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,4111300.0,12
+2022,LVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,65569400.0,19
+2022,LVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,3137100.0,2
+2022,LVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,33790100.0,3
+2022,LVA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,4305000.0,1
+2022,NVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,112245800.0,2
+2022,NVA,GES,Burgenland Tourismus GmbH,BETRIEB,5500000.0,1
+2022,NVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052000.0,1
+2022,NVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2022,NVA,GES,FUBAK,EK,1900000.0,1
+2022,NVA,GES,Forschung Burgenland GmbH,BETRIEB,850000.0,1
+2022,NVA,GES,Gesellschafterzuschuss Eigenkapital (Sammelposition),EK,15000000.0,1
+2022,NVA,GES,Gesellschafterzuschuss Investitionen (Sammelposition),INVEST,15000000.0,1
+2022,NVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,41340100.0,4
+2022,NVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,1368500.0,1
+2022,NVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,5296400.0,2
+2022,NVA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2022,NVA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,4647400.0,1
+2022,NVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,17314900.0,1
+2022,NVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,475000.0,1
+2022,NVA,GES,Landesholding Burgenland GmbH,EK,3600000.0,1
+2022,NVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,8460900.0,3
+2022,NVA,GES,Raaberbahn AG,BETRIEB,2931900.0,1
+2022,NVA,GES,Seemanagement Burgenland GmbH,BETRIEB,6500000.0,1
+2022,NVA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,4835000.0,2
+2022,NVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,5931500.0,14
+2022,NVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),INVEST,100.0,1
+2022,NVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,65368100.0,20
+2022,NVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,3137100.0,2
+2022,NVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,33790100.0,3
+2022,NVA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,4305000.0,1
+2022,RA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,126295090.23,2
+2022,RA,GES,Burgenland Tourismus GmbH,BETRIEB,1500000.0,1
+2022,RA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2051996.06,1
+2022,RA,GES,Businesspark Müllendorf GmbH,INVEST,286926.27,1
+2022,RA,GES,FUBAK,EK,1574320.0,1
+2022,RA,GES,Gesellschafterzuschuss Eigenkapital (Sammelposition),EK,62506086.93,2
+2022,RA,GES,Gesellschafterzuschuss Investitionen (Sammelposition),INVEST,15000000.0,1
+2022,RA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,60249249.620000005,4
+2022,RA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,5296232.99,2
+2022,RA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2022,RA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,4577045.02,1
+2022,RA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,482393.3,2
+2022,RA,GES,Landesholding Burgenland GmbH,EK,1000000.0,1
+2022,RA,GES,Pflegeservice Burgenland GmbH,BETRIEB,5721538.51,2
+2022,RA,GES,Raaberbahn AG,BETRIEB,1985671.0,1
+2022,RA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,2419200.0,2
+2022,RA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,2529402.55,7
+2022,RA,GES,Transfers an Beteiligungen des Landes (Sammelposition),INVEST,1841460.99,1
+2022,RA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,564076.14,9
+2022,RA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,2771990.28,2
+2022,RA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,27149341.53,3
+2022,RA,GES,Wohnen im Burgenland GmbH,BETRIEB,18120050.86,3
+2023,LVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,123626600.0,2
+2023,LVA,GES,Burgenland Tourismus GmbH,BETRIEB,7600000.0,1
+2023,LVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052000.0,1
+2023,LVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2023,LVA,GES,FUBAK,EK,1900000.0,1
+2023,LVA,GES,Forschung Burgenland GmbH,BETRIEB,100.0,1
+2023,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,46580000.0,4
+2023,LVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,1000000.0,1
+2023,LVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,6359500.0,2
+2023,LVA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2023,LVA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,5499200.0,1
+2023,LVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,18000000.0,1
+2023,LVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,510000.0,1
+2023,LVA,GES,Landesholding Burgenland GmbH,EK,2600000.0,1
+2023,LVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,8960000.0,3
+2023,LVA,GES,Raaberbahn AG,BETRIEB,1985700.0,1
+2023,LVA,GES,Seemanagement Burgenland GmbH,BETRIEB,4000000.0,1
+2023,LVA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,5065000.0,2
+2023,LVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,7052400.0,15
+2023,LVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,68873400.0,18
+2023,LVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,3017100.0,2
+2023,LVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,36210400.0,3
+2023,LVA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,6143500.0,1
+2023,NVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,123626600.0,2
+2023,NVA,GES,BUMOG (Mobilitätsorganisationsges. mbH),BETRIEB,3500000.0,1
+2023,NVA,GES,BUMOG (Mobilitätsorganisationsges. mbH),INVEST,25000.0,1
+2023,NVA,GES,Burgenland Tourismus GmbH,BETRIEB,7736800.0,1
+2023,NVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052000.0,1
+2023,NVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2023,NVA,GES,FUBAK,EK,1900000.0,1
+2023,NVA,GES,Forschung Burgenland GmbH,BETRIEB,100.0,1
+2023,NVA,GES,Gesellschafterzuschuss Eigenkapital (Sammelposition),EK,35000.0,1
+2023,NVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,57038800.0,4
+2023,NVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,4548500.0,1
+2023,NVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,6393600.0,2
+2023,NVA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2023,NVA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,5499200.0,1
+2023,NVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,18000000.0,1
+2023,NVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,559200.0,1
+2023,NVA,GES,Landesholding Burgenland GmbH,EK,2600000.0,1
+2023,NVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,10791000.0,3
+2023,NVA,GES,Raaberbahn AG,BETRIEB,1985700.0,1
+2023,NVA,GES,Seemanagement Burgenland GmbH,BETRIEB,4000000.0,1
+2023,NVA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,7887400.0,2
+2023,NVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,7267500.0,16
+2023,NVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,67535300.0,19
+2023,NVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,3017100.0,2
+2023,NVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,30143700.0,3
+2023,NVA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,6429900.0,1
+2023,RA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,121142144.1,1
+2023,RA,GES,Burgenland Tourismus GmbH,BETRIEB,136433.82,1
+2023,RA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052039.48,1
+2023,RA,GES,Businesspark Müllendorf GmbH,INVEST,478210.45,1
+2023,RA,GES,FUBAK,EK,1710518.5,1
+2023,RA,GES,Gesellschafterzuschuss Eigenkapital (Sammelposition),EK,66936509.269999996,2
+2023,RA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,78879911.44,4
+2023,RA,GES,Gästehäuser Burgenland GmbH,INVEST,936006.79,1
+2023,RA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,6383274.33,2
+2023,RA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2023,RA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,5206140.0,1
+2023,RA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,557781.34,1
+2023,RA,GES,Landesholding Burgenland GmbH,EK,1200000.0,1
+2023,RA,GES,Pflegeservice Burgenland GmbH,BETRIEB,9312719.86,3
+2023,RA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,4087505.54,2
+2023,RA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,4215458.45,11
+2023,RA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,70095347.92,18
+2023,RA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,2983522.92,2
+2023,RA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,26741138.24,3
+2023,RA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,229005.34,1
+2024,LVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,126464600.0,2
+2024,LVA,GES,Burgenland Tourismus GmbH,BETRIEB,8000000.0,1
+2024,LVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052000.0,1
+2024,LVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2024,LVA,GES,FUBAK,EK,2063000.0,1
+2024,LVA,GES,Forschung Burgenland GmbH,BETRIEB,100.0,1
+2024,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,47000200.0,4
+2024,LVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,6074000.0,1
+2024,LVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,8388300.0,2
+2024,LVA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2024,LVA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,6022000.0,1
+2024,LVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,20000000.0,1
+2024,LVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,515000.0,1
+2024,LVA,GES,Landesholding Burgenland GmbH,EK,1400000.0,1
+2024,LVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,11780500.0,3
+2024,LVA,GES,Raaberbahn AG,BETRIEB,1985700.0,1
+2024,LVA,GES,Seemanagement Burgenland GmbH,BETRIEB,3000000.0,1
+2024,LVA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,6309700.0,2
+2024,LVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,13523300.0,18
+2024,LVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,70785500.0,21
+2024,LVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1573100.0,2
+2024,LVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,44658000.0,3
+2024,LVA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,6419000.0,1
+2024,NVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,119684600.0,2
+2024,NVA,GES,BUMOG (Mobilitätsorganisationsges. mbH),BETRIEB,16470000.0,1
+2024,NVA,GES,BUMOG (Mobilitätsorganisationsges. mbH),INVEST,540000.0,1
+2024,NVA,GES,Burgenland Tourismus GmbH,BETRIEB,8100000.0,1
+2024,NVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052000.0,1
+2024,NVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2024,NVA,GES,Digital Burgenland GmbH,EK,105000.0,1
+2024,NVA,GES,FUBAK,EK,2616100.0,1
+2024,NVA,GES,Forschung Burgenland GmbH,BETRIEB,100.0,1
+2024,NVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,41600200.0,4
+2024,NVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,9019500.0,1
+2024,NVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,7690300.0,2
+2024,NVA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2024,NVA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,6022000.0,1
+2024,NVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,20000000.0,1
+2024,NVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,515000.0,1
+2024,NVA,GES,Landesholding Burgenland GmbH,EK,1400000.0,1
+2024,NVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,13327700.0,3
+2024,NVA,GES,Raaberbahn AG,BETRIEB,1985700.0,1
+2024,NVA,GES,Seemanagement Burgenland GmbH,BETRIEB,1800000.0,1
+2024,NVA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,10058500.0,2
+2024,NVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,17374100.0,21
+2024,NVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,73256600.0,20
+2024,NVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1573100.0,2
+2024,NVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,27378600.0,3
+2024,NVA,GES,WindPV Holding GmbH,BETEILIGUNG,67000000.0,1
+2024,NVA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,6869000.0,1
+2024,RA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,118223968.66,1
+2024,RA,GES,BUMOG (Mobilitätsorganisationsges. mbH),BETRIEB,22470000.0,1
+2024,RA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052082.9,1
+2024,RA,GES,Businesspark Müllendorf GmbH,INVEST,382568.36,1
+2024,RA,GES,Digital Burgenland GmbH,EK,103102.9,1
+2024,RA,GES,FUBAK,EK,552918.5,1
+2024,RA,GES,Gesellschafterzuschuss Eigenkapital (Sammelposition),EK,56970038.18,1
+2024,RA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,42209210.58,3
+2024,RA,GES,Gästehäuser Burgenland GmbH,BETRIEB,1365016.51,1
+2024,RA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,7545277.16,2
+2024,RA,GES,HosPal,BETRIEB,94554.42,2
+2024,RA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2024,RA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,6022000.0,1
+2024,RA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,497342.13,2
+2024,RA,GES,Landesholding Burgenland GmbH,EK,1400000.0,1
+2024,RA,GES,Pflegeservice Burgenland GmbH,BETRIEB,11852124.52,3
+2024,RA,GES,Raaberbahn AG,BETRIEB,500000.0,1
+2024,RA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,4323109.029999999,2
+2024,RA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,11996052.790000001,11
+2024,RA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,746822.51,8
+2024,RA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1617507.26,2
+2024,RA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,21069528.06,3
+2024,RA,GES,WindPV Holding GmbH,BETEILIGUNG,67000000.0,1
+2024,RA,GES,Wohnen im Burgenland GmbH,BETRIEB,22762783.97,3
+2025,LVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,83648500.0,2
+2025,LVA,GES,BUMOG (Mobilitätsorganisationsges. mbH),BETRIEB,22000000.0,1
+2025,LVA,GES,BUMOG (Mobilitätsorganisationsges. mbH),INVEST,900000.0,1
+2025,LVA,GES,Burgenland Tourismus GmbH,BETRIEB,8500000.0,1
+2025,LVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2053000.0,1
+2025,LVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2025,LVA,GES,FUBAK,EK,100.0,1
+2025,LVA,GES,Forschung Burgenland GmbH,BETRIEB,100.0,1
+2025,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,139651000.0,1
+2025,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,2741300.0,4
+2025,LVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,9000000.0,1
+2025,LVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,8388300.0,2
+2025,LVA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2025,LVA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,6022000.0,1
+2025,LVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,25725000.0,1
+2025,LVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,540000.0,1
+2025,LVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,13138900.0,3
+2025,LVA,GES,Raaberbahn AG,BETRIEB,1985700.0,1
+2025,LVA,GES,Seemanagement Burgenland GmbH,BETRIEB,2300000.0,1
+2025,LVA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,6988100.0,2
+2025,LVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,15203900.0,14
+2025,LVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,76902200.0,19
+2025,LVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1683100.0,2
+2025,LVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,22664000.0,3
+2025,LVA,GES,WindPV Holding GmbH,BETEILIGUNG,51000000.0,1
+2025,LVA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,6740000.0,1
+2025,NVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,83648500.0,2
+2025,NVA,GES,BUMOG (Mobilitätsorganisationsges. mbH),BETRIEB,22000000.0,1
+2025,NVA,GES,BUMOG (Mobilitätsorganisationsges. mbH),INVEST,900000.0,1
+2025,NVA,GES,Burgenland Tourismus GmbH,BETRIEB,8500000.0,1
+2025,NVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2053000.0,1
+2025,NVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2025,NVA,GES,Digital Burgenland GmbH,INVEST,1200000.0,1
+2025,NVA,GES,Forschung Burgenland GmbH,BETRIEB,100.0,1
+2025,NVA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,135651000.0,1
+2025,NVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,2741300.0,4
+2025,NVA,GES,Gästehäuser Burgenland GmbH,BETRIEB,9000000.0,1
+2025,NVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,8388300.0,2
+2025,NVA,GES,HosPal,BETRIEB,1238000.0,1
+2025,NVA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2025,NVA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,6022000.0,1
+2025,NVA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,26171800.0,1
+2025,NVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,540000.0,1
+2025,NVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,13138900.0,3
+2025,NVA,GES,RSV,EK,8448400.0,12
+2025,NVA,GES,Raaberbahn AG,BETRIEB,1985700.0,1
+2025,NVA,GES,Seemanagement Burgenland GmbH,BETRIEB,2016000.0,1
+2025,NVA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,8663500.0,2
+2025,NVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,19811500.0,13
+2025,NVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,85218900.0,17
+2025,NVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1683100.0,2
+2025,NVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,22664000.0,3
+2025,NVA,GES,WindPV Holding GmbH,BETEILIGUNG,5006200.0,1
+2025,NVA,GES,Wirtschaftsagentur Burgenland GmbH,BETRIEB,6740000.0,1
+2025,RA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,83648371.74,1
+2025,RA,GES,BUMOG (Mobilitätsorganisationsges. mbH),BETRIEB,27000000.0,1
+2025,RA,GES,BUMOG (Mobilitätsorganisationsges. mbH),INVEST,750000.0,1
+2025,RA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2052082.9,1
+2025,RA,GES,Businesspark Müllendorf GmbH,INVEST,382568.36,1
+2025,RA,GES,Digital Burgenland GmbH,INVEST,1200000.0,1
+2025,RA,GES,Gesellschafterzuschuss Eigenkapital (Sammelposition),EK,61700254.45,1
+2025,RA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,135482650.49,1
+2025,RA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,2607018.03,1
+2025,RA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,8257293.14,2
+2025,RA,GES,HosPal,BETRIEB,2355545.72,4
+2025,RA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2025,RA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,6022000.0,1
+2025,RA,GES,KBB – Kultur-Betriebe Burgenland GmbH,BETRIEB,46210.94,1
+2025,RA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,535799.98,2
+2025,RA,GES,Pflegeservice Burgenland GmbH,BETRIEB,13797356.209999999,2
+2025,RA,GES,RSV,EK,5589251.0600000005,11
+2025,RA,GES,Raaberbahn AG,BETRIEB,3750000.0,1
+2025,RA,GES,Seemanagement Burgenland GmbH,BETRIEB,1615000.0,1
+2025,RA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,2877754.14,2
+2025,RA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,16977229.61,11
+2025,RA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,1271627.56,10
+2025,RA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1535192.34,2
+2025,RA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,12443409.85,5
+2025,RA,GES,WindPV Holding GmbH,BETEILIGUNG,5006160.0,1
+2025,RA,GES,Wohnen im Burgenland GmbH,BETRIEB,26872320.58,3
+2026,LVA,FONDS,Burgenländischer Gesundheitsfonds (BURGEF),BETRIEB,89298900.0,2
+2026,LVA,GES,BUMOG (Mobilitätsorganisationsges. mbH),BETRIEB,51520000.0,1
+2026,LVA,GES,BUMOG (Mobilitätsorganisationsges. mbH),INVEST,750000.0,1
+2026,LVA,GES,Businesspark Heiligenkreuz GmbH,INVEST,2053000.0,1
+2026,LVA,GES,Businesspark Müllendorf GmbH,INVEST,382600.0,1
+2026,LVA,GES,Digital Burgenland GmbH,EK,400000.0,1
+2026,LVA,GES,Digital Burgenland GmbH,INVEST,2500000.0,1
+2026,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),BETRIEB,400000000.0,2
+2026,LVA,GES,Gesundheit Burgenland GmbH (KRAGES),INVEST,8712000.0,3
+2026,LVA,GES,Hochschule Burgenland GmbH (FH),BETRIEB,10352600.0,2
+2026,LVA,GES,HosPal,BETRIEB,7133400.0,4
+2026,LVA,GES,Joanneum Research GmbH,BETRIEB,464500.0,1
+2026,LVA,GES,Joseph Haydn Privathochschule GmbH,BETRIEB,5300000.0,1
+2026,LVA,GES,LIB – Landesimmobilien Burgenland GmbH,BETRIEB,565000.0,1
+2026,LVA,GES,Landesholding Burgenland GmbH,EK,100.0,1
+2026,LVA,GES,Pflegeservice Burgenland GmbH,BETRIEB,14010000.0,2
+2026,LVA,GES,RSV,EK,3172100.0,10
+2026,LVA,GES,Raaberbahn AG,BETRIEB,1183000.0,1
+2026,LVA,GES,Soziale Dienste Burgenland GmbH,BETRIEB,1113600.0,1
+2026,LVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),BETRIEB,14974000.0,10
+2026,LVA,GES,Transfers an Beteiligungen des Landes (Sammelposition),INVEST,65541000.0,1
+2026,LVA,GES,Transfers an Unternehmen (Sammelposition),BETRIEB,84312400.0,14
+2026,LVA,GES,Verkehrsinfrastruktur Burgenland GmbH / Neusiedler Seebahn,BETRIEB,1351000.0,2
+2026,LVA,GES,Verkehrsverbund Ost-Region GmbH (VOR),BETRIEB,22674000.0,5
+2026,LVA,GES,WindPV Holding GmbH,BETEILIGUNG,30189600.0,1

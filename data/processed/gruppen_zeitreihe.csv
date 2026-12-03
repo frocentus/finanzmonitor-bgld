@@ -1,0 +1,616 @@
+jahr,typ,richtung,gruppe,betrag,quelle,gruppenname
+2016,LVA,AUS,0,182373800.0,PDF Gruppenübersicht,Vertretungskörper und Allgemeine Verwaltung
+2016,LVA,AUS,1,6126300.0,PDF Gruppenübersicht,Öffentliche Ordnung und Sicherheit
+2016,LVA,AUS,2,258235600.0,PDF Gruppenübersicht,"Unterricht, Erziehung, Sport und Wissenschaft"
+2016,LVA,AUS,3,22869400.0,PDF Gruppenübersicht,"Kunst, Kultur und Kultus"
+2016,LVA,AUS,4,309767600.0,PDF Gruppenübersicht,Soziale Wohlfahrt und Wohnbauförderung
+2016,LVA,AUS,5,199500900.0,PDF Gruppenübersicht,Gesundheit
+2016,LVA,AUS,6,52168300.0,PDF Gruppenübersicht,"Straßen- und Wasserbau, Verkehr"
+2016,LVA,AUS,7,46530700.0,PDF Gruppenübersicht,Wirtschaftsförderung
+2016,LVA,AUS,8,1219600.0,PDF Gruppenübersicht,Dienstleistungen
+2016,LVA,AUS,9,91076000.0,PDF Gruppenübersicht,Finanzwirtschaft
+2016,LVA,EIN,0,12150700.0,PDF Gruppenübersicht,Vertretungskörper und Allgemeine Verwaltung
+2016,LVA,EIN,1,500.0,PDF Gruppenübersicht,Öffentliche Ordnung und Sicherheit
+2016,LVA,EIN,2,211520000.0,PDF Gruppenübersicht,"Unterricht, Erziehung, Sport und Wissenschaft"
+2016,LVA,EIN,3,2112800.0,PDF Gruppenübersicht,"Kunst, Kultur und Kultus"
+2016,LVA,EIN,4,183722400.0,PDF Gruppenübersicht,Soziale Wohlfahrt und Wohnbauförderung
+2016,LVA,EIN,5,103539400.0,PDF Gruppenübersicht,Gesundheit
+2016,LVA,EIN,6,4659900.0,PDF Gruppenübersicht,"Straßen- und Wasserbau, Verkehr"
+2016,LVA,EIN,7,19700.0,PDF Gruppenübersicht,Wirtschaftsförderung
+2016,LVA,EIN,8,703800.0,PDF Gruppenübersicht,Dienstleistungen
+2016,LVA,EIN,9,651439000.0,PDF Gruppenübersicht,Finanzwirtschaft
+2016,NVA,AUS,0,183716400.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Vertretungskörper und Allgemeine Verwaltung
+2016,NVA,AUS,1,6126300.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Öffentliche Ordnung und Sicherheit
+2016,NVA,AUS,2,261298500.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),"Unterricht, Erziehung, Sport und Wissenschaft"
+2016,NVA,AUS,3,22873400.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),"Kunst, Kultur und Kultus"
+2016,NVA,AUS,4,329411100.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Soziale Wohlfahrt und Wohnbauförderung
+2016,NVA,AUS,5,223037300.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Gesundheit
+2016,NVA,AUS,6,51824900.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),"Straßen- und Wasserbau, Verkehr"
+2016,NVA,AUS,7,66222100.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Wirtschaftsförderung
+2016,NVA,AUS,8,1219600.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Dienstleistungen
+2016,NVA,AUS,9,92212200.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Finanzwirtschaft
+2016,NVA,EIN,0,12375100.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Vertretungskörper und Allgemeine Verwaltung
+2016,NVA,EIN,1,500.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Öffentliche Ordnung und Sicherheit
+2016,NVA,EIN,2,212631500.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),"Unterricht, Erziehung, Sport und Wissenschaft"
+2016,NVA,EIN,3,2112800.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),"Kunst, Kultur und Kultus"
+2016,NVA,EIN,4,201820900.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Soziale Wohlfahrt und Wohnbauförderung
+2016,NVA,EIN,5,103580100.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Gesundheit
+2016,NVA,EIN,6,4659900.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),"Straßen- und Wasserbau, Verkehr"
+2016,NVA,EIN,7,16733100.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Wirtschaftsförderung
+2016,NVA,EIN,8,703800.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Dienstleistungen
+2016,NVA,EIN,9,683323900.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Finanzwirtschaft
+2016,RA,AUS,0,183141454.21,PDF Gliederung nach Gruppen,Vertretungskörper und Allgemeine Verwaltung
+2016,RA,AUS,1,7145074.03,PDF Gliederung nach Gruppen,Öffentliche Ordnung und Sicherheit
+2016,RA,AUS,2,264743129.35,PDF Gliederung nach Gruppen,"Unterricht, Erziehung, Sport und Wissenschaft"
+2016,RA,AUS,3,22476238.02,PDF Gliederung nach Gruppen,"Kunst, Kultur und Kultus"
+2016,RA,AUS,4,339804888.53,PDF Gliederung nach Gruppen,Soziale Wohlfahrt und Wohnbauförderung
+2016,RA,AUS,5,235735306.14,PDF Gliederung nach Gruppen,Gesundheit
+2016,RA,AUS,6,73028320.6,PDF Gliederung nach Gruppen,"Straßen- und Wasserbau, Verkehr"
+2016,RA,AUS,7,74347096.19,PDF Gliederung nach Gruppen,Wirtschaftsförderung
+2016,RA,AUS,8,1191829.68,PDF Gliederung nach Gruppen,Dienstleistungen
+2016,RA,AUS,9,98493355.95,PDF Gliederung nach Gruppen,Finanzwirtschaft
+2016,RA,EIN,0,17544401.83,PDF Gliederung nach Gruppen,Vertretungskörper und Allgemeine Verwaltung
+2016,RA,EIN,1,1008178.1,PDF Gliederung nach Gruppen,Öffentliche Ordnung und Sicherheit
+2016,RA,EIN,2,212798461.03,PDF Gliederung nach Gruppen,"Unterricht, Erziehung, Sport und Wissenschaft"
+2016,RA,EIN,3,2936469.75,PDF Gliederung nach Gruppen,"Kunst, Kultur und Kultus"
+2016,RA,EIN,4,219848601.02,PDF Gliederung nach Gruppen,Soziale Wohlfahrt und Wohnbauförderung
+2016,RA,EIN,5,117767696.18,PDF Gliederung nach Gruppen,Gesundheit
+2016,RA,EIN,6,26251525.39,PDF Gliederung nach Gruppen,"Straßen- und Wasserbau, Verkehr"
+2016,RA,EIN,7,27894966.689999998,PDF Gliederung nach Gruppen,Wirtschaftsförderung
+2016,RA,EIN,8,741420.11,PDF Gliederung nach Gruppen,Dienstleistungen
+2016,RA,EIN,9,667082446.46,PDF Gliederung nach Gruppen,Finanzwirtschaft
+2017,LVA,AUS,0,185487400.0,PDF Gruppenübersicht,Vertretungskörper und Allgemeine Verwaltung
+2017,LVA,AUS,1,7922200.0,PDF Gruppenübersicht,Öffentliche Ordnung und Sicherheit
+2017,LVA,AUS,2,273177500.0,PDF Gruppenübersicht,"Unterricht, Erziehung, Sport und Wissenschaft"
+2017,LVA,AUS,3,23361100.0,PDF Gruppenübersicht,"Kunst, Kultur und Kultus"
+2017,LVA,AUS,4,339556200.0,PDF Gruppenübersicht,Soziale Wohlfahrt und Wohnbauförderung
+2017,LVA,AUS,5,102459000.0,PDF Gruppenübersicht,Gesundheit
+2017,LVA,AUS,6,49688000.0,PDF Gruppenübersicht,"Straßen- und Wasserbau, Verkehr"
+2017,LVA,AUS,7,60142000.0,PDF Gruppenübersicht,Wirtschaftsförderung
+2017,LVA,AUS,8,1148200.0,PDF Gruppenübersicht,Dienstleistungen
+2017,LVA,AUS,9,93578500.0,PDF Gruppenübersicht,Finanzwirtschaft
+2017,LVA,EIN,0,12618900.0,PDF Gruppenübersicht,Vertretungskörper und Allgemeine Verwaltung
+2017,LVA,EIN,1,500.0,PDF Gruppenübersicht,Öffentliche Ordnung und Sicherheit
+2017,LVA,EIN,2,218284500.0,PDF Gruppenübersicht,"Unterricht, Erziehung, Sport und Wissenschaft"
+2017,LVA,EIN,3,2222100.0,PDF Gruppenübersicht,"Kunst, Kultur und Kultus"
+2017,LVA,EIN,4,207339600.0,PDF Gruppenübersicht,Soziale Wohlfahrt und Wohnbauförderung
+2017,LVA,EIN,5,4380300.0,PDF Gruppenübersicht,Gesundheit
+2017,LVA,EIN,6,4086200.0,PDF Gruppenübersicht,"Straßen- und Wasserbau, Verkehr"
+2017,LVA,EIN,7,7142600.0,PDF Gruppenübersicht,Wirtschaftsförderung
+2017,LVA,EIN,8,743800.0,PDF Gruppenübersicht,Dienstleistungen
+2017,LVA,EIN,9,679701600.0,PDF Gruppenübersicht,Finanzwirtschaft
+2017,NVA,AUS,0,185962100.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Vertretungskörper und Allgemeine Verwaltung
+2017,NVA,AUS,1,7922200.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Öffentliche Ordnung und Sicherheit
+2017,NVA,AUS,2,273292500.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),"Unterricht, Erziehung, Sport und Wissenschaft"
+2017,NVA,AUS,3,23356000.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),"Kunst, Kultur und Kultus"
+2017,NVA,AUS,4,336027000.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Soziale Wohlfahrt und Wohnbauförderung
+2017,NVA,AUS,5,108184200.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Gesundheit
+2017,NVA,AUS,6,56921300.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),"Straßen- und Wasserbau, Verkehr"
+2017,NVA,AUS,7,67204500.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Wirtschaftsförderung
+2017,NVA,AUS,8,1148200.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Dienstleistungen
+2017,NVA,AUS,9,100344900.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Finanzwirtschaft
+2017,NVA,EIN,0,12734500.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Vertretungskörper und Allgemeine Verwaltung
+2017,NVA,EIN,1,500.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Öffentliche Ordnung und Sicherheit
+2017,NVA,EIN,2,219634600.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),"Unterricht, Erziehung, Sport und Wissenschaft"
+2017,NVA,EIN,3,2222100.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),"Kunst, Kultur und Kultus"
+2017,NVA,EIN,4,205299600.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Soziale Wohlfahrt und Wohnbauförderung
+2017,NVA,EIN,5,4380500.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Gesundheit
+2017,NVA,EIN,6,10536300.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),"Straßen- und Wasserbau, Verkehr"
+2017,NVA,EIN,7,8007900.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Wirtschaftsförderung
+2017,NVA,EIN,8,743800.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Dienstleistungen
+2017,NVA,EIN,9,696691000.0,PDF Gliederung nach Gruppen (Gesamtvoranschlag),Finanzwirtschaft
+2017,RA,AUS,0,194183657.74,PDF Gliederung nach Gruppen,Vertretungskörper und Allgemeine Verwaltung
+2017,RA,AUS,1,8094237.91,PDF Gliederung nach Gruppen,Öffentliche Ordnung und Sicherheit
+2017,RA,AUS,2,272244944.4,PDF Gliederung nach Gruppen,"Unterricht, Erziehung, Sport und Wissenschaft"
+2017,RA,AUS,3,22483921.02,PDF Gliederung nach Gruppen,"Kunst, Kultur und Kultus"
+2017,RA,AUS,4,325014032.23,PDF Gliederung nach Gruppen,Soziale Wohlfahrt und Wohnbauförderung
+2017,RA,AUS,5,121931491.55,PDF Gliederung nach Gruppen,Gesundheit
+2017,RA,AUS,6,69985154.13,PDF Gliederung nach Gruppen,"Straßen- und Wasserbau, Verkehr"
+2017,RA,AUS,7,89411972.71000001,PDF Gliederung nach Gruppen,Wirtschaftsförderung
+2017,RA,AUS,8,1481411.19,PDF Gliederung nach Gruppen,Dienstleistungen
+2017,RA,AUS,9,117845214.97,PDF Gliederung nach Gruppen,Finanzwirtschaft
+2017,RA,EIN,0,20046141.76,PDF Gliederung nach Gruppen,Vertretungskörper und Allgemeine Verwaltung
+2017,RA,EIN,1,463303.07,PDF Gliederung nach Gruppen,Öffentliche Ordnung und Sicherheit
+2017,RA,EIN,2,219161049.3,PDF Gliederung nach Gruppen,"Unterricht, Erziehung, Sport und Wissenschaft"
+2017,RA,EIN,3,2421045.86,PDF Gliederung nach Gruppen,"Kunst, Kultur und Kultus"
+2017,RA,EIN,4,212691998.02,PDF Gliederung nach Gruppen,Soziale Wohlfahrt und Wohnbauförderung
+2017,RA,EIN,5,19197787.45,PDF Gliederung nach Gruppen,Gesundheit
+2017,RA,EIN,6,13951884.54,PDF Gliederung nach Gruppen,"Straßen- und Wasserbau, Verkehr"
+2017,RA,EIN,7,25699307.59,PDF Gliederung nach Gruppen,Wirtschaftsförderung
+2017,RA,EIN,8,711069.28,PDF Gliederung nach Gruppen,Dienstleistungen
+2017,RA,EIN,9,685840081.55,PDF Gliederung nach Gruppen,Finanzwirtschaft
+2018,LVA,AUS,0,188522700.0,Positionsextrakt (ord+ao),Vertretungskörper und Allgemeine Verwaltung
+2018,LVA,AUS,1,8638200.0,Positionsextrakt (ord+ao),Öffentliche Ordnung und Sicherheit
+2018,LVA,AUS,2,276156000.0,Positionsextrakt (ord+ao),"Unterricht, Erziehung, Sport und Wissenschaft"
+2018,LVA,AUS,3,23859700.0,Positionsextrakt (ord+ao),"Kunst, Kultur und Kultus"
+2018,LVA,AUS,4,351071200.0,Positionsextrakt (ord+ao),Soziale Wohlfahrt und Wohnbauförderung
+2018,LVA,AUS,5,111893100.0,Positionsextrakt (ord+ao),Gesundheit
+2018,LVA,AUS,6,49224000.0,Positionsextrakt (ord+ao),"Straßen- und Wasserbau, Verkehr"
+2018,LVA,AUS,7,54949500.0,Positionsextrakt (ord+ao),Wirtschaftsförderung
+2018,LVA,AUS,8,1089700.0,Positionsextrakt (ord+ao),Dienstleistungen
+2018,LVA,AUS,9,92766400.0,Positionsextrakt (ord+ao),Finanzwirtschaft
+2018,LVA,EIN,0,13005100.0,Positionsextrakt (ord+ao),Vertretungskörper und Allgemeine Verwaltung
+2018,LVA,EIN,1,200.0,Positionsextrakt (ord+ao),Öffentliche Ordnung und Sicherheit
+2018,LVA,EIN,2,223117200.0,Positionsextrakt (ord+ao),"Unterricht, Erziehung, Sport und Wissenschaft"
+2018,LVA,EIN,3,2279300.0,Positionsextrakt (ord+ao),"Kunst, Kultur und Kultus"
+2018,LVA,EIN,4,220914400.0,Positionsextrakt (ord+ao),Soziale Wohlfahrt und Wohnbauförderung
+2018,LVA,EIN,5,4588000.0,Positionsextrakt (ord+ao),Gesundheit
+2018,LVA,EIN,6,4253300.0,Positionsextrakt (ord+ao),"Straßen- und Wasserbau, Verkehr"
+2018,LVA,EIN,7,1218200.0,Positionsextrakt (ord+ao),Wirtschaftsförderung
+2018,LVA,EIN,8,766600.0,Positionsextrakt (ord+ao),Dienstleistungen
+2018,LVA,EIN,9,688028200.0,Positionsextrakt (ord+ao),Finanzwirtschaft
+2018,NVA,AUS,0,192200500.0,Positionsextrakt (ord+ao),Vertretungskörper und Allgemeine Verwaltung
+2018,NVA,AUS,1,8641400.0,Positionsextrakt (ord+ao),Öffentliche Ordnung und Sicherheit
+2018,NVA,AUS,2,276928000.0,Positionsextrakt (ord+ao),"Unterricht, Erziehung, Sport und Wissenschaft"
+2018,NVA,AUS,3,23850700.0,Positionsextrakt (ord+ao),"Kunst, Kultur und Kultus"
+2018,NVA,AUS,4,351071200.0,Positionsextrakt (ord+ao),Soziale Wohlfahrt und Wohnbauförderung
+2018,NVA,AUS,5,117413400.0,Positionsextrakt (ord+ao),Gesundheit
+2018,NVA,AUS,6,49378600.0,Positionsextrakt (ord+ao),"Straßen- und Wasserbau, Verkehr"
+2018,NVA,AUS,7,55637000.0,Positionsextrakt (ord+ao),Wirtschaftsförderung
+2018,NVA,AUS,8,1089700.0,Positionsextrakt (ord+ao),Dienstleistungen
+2018,NVA,AUS,9,93278500.0,Positionsextrakt (ord+ao),Finanzwirtschaft
+2018,NVA,EIN,0,13363500.0,Positionsextrakt (ord+ao),Vertretungskörper und Allgemeine Verwaltung
+2018,NVA,EIN,1,83400.0,Positionsextrakt (ord+ao),Öffentliche Ordnung und Sicherheit
+2018,NVA,EIN,2,223367600.0,Positionsextrakt (ord+ao),"Unterricht, Erziehung, Sport und Wissenschaft"
+2018,NVA,EIN,3,2329300.0,Positionsextrakt (ord+ao),"Kunst, Kultur und Kultus"
+2018,NVA,EIN,4,222814700.0,Positionsextrakt (ord+ao),Soziale Wohlfahrt und Wohnbauförderung
+2018,NVA,EIN,5,4801000.0,Positionsextrakt (ord+ao),Gesundheit
+2018,NVA,EIN,6,4253400.0,Positionsextrakt (ord+ao),"Straßen- und Wasserbau, Verkehr"
+2018,NVA,EIN,7,2191300.0,Positionsextrakt (ord+ao),Wirtschaftsförderung
+2018,NVA,EIN,8,1190600.0,Positionsextrakt (ord+ao),Dienstleistungen
+2018,NVA,EIN,9,695094200.0,Positionsextrakt (ord+ao),Finanzwirtschaft
+2018,RA,AUS,0,195540760.78000003,Positionsextrakt (ord+ao),Vertretungskörper und Allgemeine Verwaltung
+2018,RA,AUS,1,8390553.6,Positionsextrakt (ord+ao),Öffentliche Ordnung und Sicherheit
+2018,RA,AUS,2,277896755.79999995,Positionsextrakt (ord+ao),"Unterricht, Erziehung, Sport und Wissenschaft"
+2018,RA,AUS,3,23810846.93,Positionsextrakt (ord+ao),"Kunst, Kultur und Kultus"
+2018,RA,AUS,4,342238152.3,Positionsextrakt (ord+ao),Soziale Wohlfahrt und Wohnbauförderung
+2018,RA,AUS,5,120211607.12,Positionsextrakt (ord+ao),Gesundheit
+2018,RA,AUS,6,61115308.47,Positionsextrakt (ord+ao),"Straßen- und Wasserbau, Verkehr"
+2018,RA,AUS,7,71026638.22,Positionsextrakt (ord+ao),Wirtschaftsförderung
+2018,RA,AUS,8,1020389.0199999999,Positionsextrakt (ord+ao),Dienstleistungen
+2018,RA,AUS,9,135953011.07,Positionsextrakt (ord+ao),Finanzwirtschaft
+2018,RA,EIN,0,22010199.639999997,Positionsextrakt (ord+ao),Vertretungskörper und Allgemeine Verwaltung
+2018,RA,EIN,1,190204.05,Positionsextrakt (ord+ao),Öffentliche Ordnung und Sicherheit
+2018,RA,EIN,2,224727009.88,Positionsextrakt (ord+ao),"Unterricht, Erziehung, Sport und Wissenschaft"
+2018,RA,EIN,3,2530663.61,Positionsextrakt (ord+ao),"Kunst, Kultur und Kultus"
+2018,RA,EIN,4,224567667.2,Positionsextrakt (ord+ao),Soziale Wohlfahrt und Wohnbauförderung
+2018,RA,EIN,5,6774141.33,Positionsextrakt (ord+ao),Gesundheit
+2018,RA,EIN,6,19083546.67,Positionsextrakt (ord+ao),"Straßen- und Wasserbau, Verkehr"
+2018,RA,EIN,7,16751375.729999999,Positionsextrakt (ord+ao),Wirtschaftsförderung
+2018,RA,EIN,8,1399037.31,Positionsextrakt (ord+ao),Dienstleistungen
+2018,RA,EIN,9,707663526.05,Positionsextrakt (ord+ao),Finanzwirtschaft
+2019,LVA,AUS,0,197579800.0,Positionsextrakt (ord+ao),Vertretungskörper und Allgemeine Verwaltung
+2019,LVA,AUS,1,9559800.0,Positionsextrakt (ord+ao),Öffentliche Ordnung und Sicherheit
+2019,LVA,AUS,2,277152300.0,Positionsextrakt (ord+ao),"Unterricht, Erziehung, Sport und Wissenschaft"
+2019,LVA,AUS,3,26510300.0,Positionsextrakt (ord+ao),"Kunst, Kultur und Kultus"
+2019,LVA,AUS,4,357646500.0,Positionsextrakt (ord+ao),Soziale Wohlfahrt und Wohnbauförderung
+2019,LVA,AUS,5,116841100.0,Positionsextrakt (ord+ao),Gesundheit
+2019,LVA,AUS,6,51797500.0,Positionsextrakt (ord+ao),"Straßen- und Wasserbau, Verkehr"
+2019,LVA,AUS,7,54609500.0,Positionsextrakt (ord+ao),Wirtschaftsförderung
+2019,LVA,AUS,8,700500.0,Positionsextrakt (ord+ao),Dienstleistungen
+2019,LVA,AUS,9,94254900.0,Positionsextrakt (ord+ao),Finanzwirtschaft
+2019,LVA,EIN,0,13580400.0,Positionsextrakt (ord+ao),Vertretungskörper und Allgemeine Verwaltung
+2019,LVA,EIN,1,121900.0,Positionsextrakt (ord+ao),Öffentliche Ordnung und Sicherheit
+2019,LVA,EIN,2,227137100.0,Positionsextrakt (ord+ao),"Unterricht, Erziehung, Sport und Wissenschaft"
+2019,LVA,EIN,3,2317700.0,Positionsextrakt (ord+ao),"Kunst, Kultur und Kultus"
+2019,LVA,EIN,4,220504300.0,Positionsextrakt (ord+ao),Soziale Wohlfahrt und Wohnbauförderung
+2019,LVA,EIN,5,4665800.0,Positionsextrakt (ord+ao),Gesundheit
+2019,LVA,EIN,6,4393300.0,Positionsextrakt (ord+ao),"Straßen- und Wasserbau, Verkehr"
+2019,LVA,EIN,7,495600.0,Positionsextrakt (ord+ao),Wirtschaftsförderung
+2019,LVA,EIN,8,746500.0,Positionsextrakt (ord+ao),Dienstleistungen
+2019,LVA,EIN,9,712689600.0,Positionsextrakt (ord+ao),Finanzwirtschaft
+2019,NVA,AUS,0,211325900.0,Positionsextrakt (ord+ao),Vertretungskörper und Allgemeine Verwaltung
+2019,NVA,AUS,1,10378000.0,Positionsextrakt (ord+ao),Öffentliche Ordnung und Sicherheit
+2019,NVA,AUS,2,284970900.0,Positionsextrakt (ord+ao),"Unterricht, Erziehung, Sport und Wissenschaft"
+2019,NVA,AUS,3,33490300.0,Positionsextrakt (ord+ao),"Kunst, Kultur und Kultus"
+2019,NVA,AUS,4,380407800.0,Positionsextrakt (ord+ao),Soziale Wohlfahrt und Wohnbauförderung
+2019,NVA,AUS,5,131962900.0,Positionsextrakt (ord+ao),Gesundheit
+2019,NVA,AUS,6,60146900.0,Positionsextrakt (ord+ao),"Straßen- und Wasserbau, Verkehr"
+2019,NVA,AUS,7,64008800.0,Positionsextrakt (ord+ao),Wirtschaftsförderung
+2019,NVA,AUS,8,700500.0,Positionsextrakt (ord+ao),Dienstleistungen
+2019,NVA,AUS,9,106521200.0,Positionsextrakt (ord+ao),Finanzwirtschaft
+2019,NVA,EIN,0,17027200.0,Positionsextrakt (ord+ao),Vertretungskörper und Allgemeine Verwaltung
+2019,NVA,EIN,1,286500.0,Positionsextrakt (ord+ao),Öffentliche Ordnung und Sicherheit
+2019,NVA,EIN,2,233241100.0,Positionsextrakt (ord+ao),"Unterricht, Erziehung, Sport und Wissenschaft"
+2019,NVA,EIN,3,3812400.0,Positionsextrakt (ord+ao),"Kunst, Kultur und Kultus"
+2019,NVA,EIN,4,245099700.0,Positionsextrakt (ord+ao),Soziale Wohlfahrt und Wohnbauförderung
+2019,NVA,EIN,5,7981600.0,Positionsextrakt (ord+ao),Gesundheit
+2019,NVA,EIN,6,5010600.0,Positionsextrakt (ord+ao),"Straßen- und Wasserbau, Verkehr"
+2019,NVA,EIN,7,5349000.0,Positionsextrakt (ord+ao),Wirtschaftsförderung
+2019,NVA,EIN,8,2593800.0,Positionsextrakt (ord+ao),Dienstleistungen
+2019,NVA,EIN,9,763511300.0,Positionsextrakt (ord+ao),Finanzwirtschaft
+2019,RA,AUS,0,219353622.71,Positionsextrakt (ord+ao),Vertretungskörper und Allgemeine Verwaltung
+2019,RA,AUS,1,11402077.820000002,Positionsextrakt (ord+ao),Öffentliche Ordnung und Sicherheit
+2019,RA,AUS,2,303046478.26000005,Positionsextrakt (ord+ao),"Unterricht, Erziehung, Sport und Wissenschaft"
+2019,RA,AUS,3,33460075.209999997,Positionsextrakt (ord+ao),"Kunst, Kultur und Kultus"
+2019,RA,AUS,4,344847259.66999996,Positionsextrakt (ord+ao),Soziale Wohlfahrt und Wohnbauförderung
+2019,RA,AUS,5,166175652.70000002,Positionsextrakt (ord+ao),Gesundheit
+2019,RA,AUS,6,71731965.89,Positionsextrakt (ord+ao),"Straßen- und Wasserbau, Verkehr"
+2019,RA,AUS,7,76617019.33,Positionsextrakt (ord+ao),Wirtschaftsförderung
+2019,RA,AUS,8,1018717.7899999999,Positionsextrakt (ord+ao),Dienstleistungen
+2019,RA,AUS,9,178100403.85999998,Positionsextrakt (ord+ao),Finanzwirtschaft
+2019,RA,EIN,0,30882424.5,Positionsextrakt (ord+ao),Vertretungskörper und Allgemeine Verwaltung
+2019,RA,EIN,1,899551.85,Positionsextrakt (ord+ao),Öffentliche Ordnung und Sicherheit
+2019,RA,EIN,2,249940311.65,Positionsextrakt (ord+ao),"Unterricht, Erziehung, Sport und Wissenschaft"
+2019,RA,EIN,3,4118916.75,Positionsextrakt (ord+ao),"Kunst, Kultur und Kultus"
+2019,RA,EIN,4,259384760.03,Positionsextrakt (ord+ao),Soziale Wohlfahrt und Wohnbauförderung
+2019,RA,EIN,5,44150810.58,Positionsextrakt (ord+ao),Gesundheit
+2019,RA,EIN,6,15892995.07,Positionsextrakt (ord+ao),"Straßen- und Wasserbau, Verkehr"
+2019,RA,EIN,7,30933360.46,Positionsextrakt (ord+ao),Wirtschaftsförderung
+2019,RA,EIN,8,2557032.5600000005,Positionsextrakt (ord+ao),Dienstleistungen
+2019,RA,EIN,9,753928411.7600001,Positionsextrakt (ord+ao),Finanzwirtschaft
+2020,LVA,AUS,0,221928100.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2020,LVA,AUS,1,6094100.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2020,LVA,AUS,2,290431700.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2020,LVA,AUS,3,19049800.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2020,LVA,AUS,4,373282400.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2020,LVA,AUS,5,172551500.0,Detailbudget (FHH),Gesundheit
+2020,LVA,AUS,6,51757100.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2020,LVA,AUS,7,46607700.0,Detailbudget (FHH),Wirtschaftsförderung
+2020,LVA,AUS,8,790100.0,Detailbudget (FHH),Dienstleistungen
+2020,LVA,AUS,9,175481300.0,Detailbudget (FHH),Finanzwirtschaft
+2020,LVA,EIN,0,17400700.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2020,LVA,EIN,1,100.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2020,LVA,EIN,2,240383400.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2020,LVA,EIN,3,2454200.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2020,LVA,EIN,4,240436300.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2020,LVA,EIN,5,4986500.0,Detailbudget (FHH),Gesundheit
+2020,LVA,EIN,6,4785800.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2020,LVA,EIN,7,175900.0,Detailbudget (FHH),Wirtschaftsförderung
+2020,LVA,EIN,8,746400.0,Detailbudget (FHH),Dienstleistungen
+2020,LVA,EIN,9,846604500.0,Detailbudget (FHH),Finanzwirtschaft
+2020,NVA,AUS,0,219082200.0,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2020,NVA,AUS,1,5815400.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2020,NVA,AUS,2,289912900.0,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2020,NVA,AUS,3,19052700.0,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2020,NVA,AUS,4,371905900.0,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2020,NVA,AUS,5,188439700.0,Voranschlagsvergleichsrechnung,Gesundheit
+2020,NVA,AUS,6,52048500.0,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2020,NVA,AUS,7,46895000.0,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2020,NVA,AUS,8,790100.0,Voranschlagsvergleichsrechnung,Dienstleistungen
+2020,NVA,AUS,9,183469700.0,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2020,NVA,EIN,0,17488600.0,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2020,NVA,EIN,1,100.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2020,NVA,EIN,2,240383400.0,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2020,NVA,EIN,3,2454200.0,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2020,NVA,EIN,4,240436700.0,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2020,NVA,EIN,5,9956700.0,Voranschlagsvergleichsrechnung,Gesundheit
+2020,NVA,EIN,6,4416300.0,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2020,NVA,EIN,7,246500.0,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2020,NVA,EIN,8,746400.0,Voranschlagsvergleichsrechnung,Dienstleistungen
+2020,NVA,EIN,9,861076800.0,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2020,RA,AUS,0,218501066.01,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2020,RA,AUS,1,5179574.48,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2020,RA,AUS,2,288954229.83,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2020,RA,AUS,3,17153543.43,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2020,RA,AUS,4,337238732.25,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2020,RA,AUS,5,134542925.03,Voranschlagsvergleichsrechnung,Gesundheit
+2020,RA,AUS,6,51383331.36,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2020,RA,AUS,7,44588753.75,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2020,RA,AUS,8,535010.92,Voranschlagsvergleichsrechnung,Dienstleistungen
+2020,RA,AUS,9,178989943.46,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2020,RA,EIN,0,13821895.53,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2020,RA,EIN,2,245038871.72,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2020,RA,EIN,3,2588525.23,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2020,RA,EIN,4,251474574.27,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2020,RA,EIN,5,6704113.52,Voranschlagsvergleichsrechnung,Gesundheit
+2020,RA,EIN,6,8612642.709999999,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2020,RA,EIN,7,7148237.6,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2020,RA,EIN,8,701331.49,Voranschlagsvergleichsrechnung,Dienstleistungen
+2020,RA,EIN,9,872400291.09,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2021,LVA,AUS,0,234008300.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2021,LVA,AUS,1,7244400.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2021,LVA,AUS,2,301727600.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2021,LVA,AUS,3,19333500.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2021,LVA,AUS,4,363033700.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2021,LVA,AUS,5,199082600.0,Detailbudget (FHH),Gesundheit
+2021,LVA,AUS,6,55728900.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2021,LVA,AUS,7,51922400.0,Detailbudget (FHH),Wirtschaftsförderung
+2021,LVA,AUS,8,1070100.0,Detailbudget (FHH),Dienstleistungen
+2021,LVA,AUS,9,165014500.0,Detailbudget (FHH),Finanzwirtschaft
+2021,LVA,EIN,0,14499800.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2021,LVA,EIN,1,482800.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2021,LVA,EIN,2,255378700.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2021,LVA,EIN,3,2428800.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2021,LVA,EIN,4,237625200.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2021,LVA,EIN,5,7320000.0,Detailbudget (FHH),Gesundheit
+2021,LVA,EIN,6,4642700.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2021,LVA,EIN,7,178300.0,Detailbudget (FHH),Wirtschaftsförderung
+2021,LVA,EIN,8,1026400.0,Detailbudget (FHH),Dienstleistungen
+2021,LVA,EIN,9,874583300.0,Detailbudget (FHH),Finanzwirtschaft
+2021,NVA,AUS,0,252639900.0,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2021,NVA,AUS,1,4269200.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2021,NVA,AUS,2,308187800.0,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2021,NVA,AUS,3,19270500.0,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2021,NVA,AUS,4,362808300.0,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2021,NVA,AUS,5,231861800.0,Voranschlagsvergleichsrechnung,Gesundheit
+2021,NVA,AUS,6,55729000.0,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2021,NVA,AUS,7,53823500.0,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2021,NVA,AUS,8,4045900.0,Voranschlagsvergleichsrechnung,Dienstleistungen
+2021,NVA,AUS,9,177994900.0,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2021,NVA,EIN,0,14729900.0,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2021,NVA,EIN,1,100.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2021,NVA,EIN,2,261423900.0,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2021,NVA,EIN,3,2538100.0,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2021,NVA,EIN,4,237625300.0,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2021,NVA,EIN,5,7440700.0,Voranschlagsvergleichsrechnung,Gesundheit
+2021,NVA,EIN,6,4642700.0,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2021,NVA,EIN,7,178400.0,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2021,NVA,EIN,8,1509100.0,Voranschlagsvergleichsrechnung,Dienstleistungen
+2021,NVA,EIN,9,913908500.0,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2021,RA,AUS,0,241977905.48,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2021,RA,AUS,1,4267049.16,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2021,RA,AUS,2,296445445.02,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2021,RA,AUS,3,18030015.82,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2021,RA,AUS,4,346876321.34,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2021,RA,AUS,5,222295543.82,Voranschlagsvergleichsrechnung,Gesundheit
+2021,RA,AUS,6,53767343.53,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2021,RA,AUS,7,46637902.75,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2021,RA,AUS,8,3307650.05,Voranschlagsvergleichsrechnung,Dienstleistungen
+2021,RA,AUS,9,172099785.1,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2021,RA,EIN,0,15075152.4,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2021,RA,EIN,2,239696121.81,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2021,RA,EIN,3,2725528.8599999994,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2021,RA,EIN,4,258287019.22,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2021,RA,EIN,5,39283811.730000004,Voranschlagsvergleichsrechnung,Gesundheit
+2021,RA,EIN,6,7501796.93,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2021,RA,EIN,7,1831790.23,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2021,RA,EIN,8,1517481.08,Voranschlagsvergleichsrechnung,Dienstleistungen
+2021,RA,EIN,9,835125481.02,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2022,LVA,AUS,0,262965600.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2022,LVA,AUS,1,4159300.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2022,LVA,AUS,2,309403100.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2022,LVA,AUS,3,15942200.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2022,LVA,AUS,4,374621200.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2022,LVA,AUS,5,175660000.0,Detailbudget (FHH),Gesundheit
+2022,LVA,AUS,6,63266600.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2022,LVA,AUS,7,47327800.0,Detailbudget (FHH),Wirtschaftsförderung
+2022,LVA,AUS,8,4378000.0,Detailbudget (FHH),Dienstleistungen
+2022,LVA,AUS,9,155276900.0,Detailbudget (FHH),Finanzwirtschaft
+2022,LVA,EIN,0,15708600.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2022,LVA,EIN,1,100.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2022,LVA,EIN,2,262279300.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2022,LVA,EIN,3,2504000.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2022,LVA,EIN,4,283705100.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2022,LVA,EIN,5,7453900.0,Detailbudget (FHH),Gesundheit
+2022,LVA,EIN,6,5100300.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2022,LVA,EIN,7,859600.0,Detailbudget (FHH),Wirtschaftsförderung
+2022,LVA,EIN,8,1602200.0,Detailbudget (FHH),Dienstleistungen
+2022,LVA,EIN,9,781728500.0,Detailbudget (FHH),Finanzwirtschaft
+2022,NVA,AUS,0,274057000.0,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2022,NVA,AUS,1,4910500.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2022,NVA,AUS,2,322168000.0,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2022,NVA,AUS,3,23151100.0,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2022,NVA,AUS,4,389402300.0,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2022,NVA,AUS,5,212188900.0,Voranschlagsvergleichsrechnung,Gesundheit
+2022,NVA,AUS,6,61331100.0,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2022,NVA,AUS,7,63496500.0,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2022,NVA,AUS,8,4378300.0,Voranschlagsvergleichsrechnung,Dienstleistungen
+2022,NVA,AUS,9,190252900.0,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2022,NVA,EIN,0,15755000.0,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2022,NVA,EIN,1,100.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2022,NVA,EIN,2,275279500.0,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2022,NVA,EIN,3,5664900.0,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2022,NVA,EIN,4,283705300.0,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2022,NVA,EIN,5,14133900.0,Voranschlagsvergleichsrechnung,Gesundheit
+2022,NVA,EIN,6,5100500.0,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2022,NVA,EIN,7,860100.0,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2022,NVA,EIN,8,1602200.0,Voranschlagsvergleichsrechnung,Dienstleistungen
+2022,NVA,EIN,9,849197400.0,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2022,RA,AUS,0,261716724.37,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2022,RA,AUS,1,4998065.2299999995,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2022,RA,AUS,2,309721158.9,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2022,RA,AUS,3,21085355.39,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2022,RA,AUS,4,376458311.53000003,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2022,RA,AUS,5,268934824.75,Voranschlagsvergleichsrechnung,Gesundheit
+2022,RA,AUS,6,55386581.29,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2022,RA,AUS,7,63851676.47,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2022,RA,AUS,8,3272924.77,Voranschlagsvergleichsrechnung,Dienstleistungen
+2022,RA,AUS,9,200647584.83,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2022,RA,EIN,0,21473240.37,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2022,RA,EIN,2,242120127.14,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2022,RA,EIN,3,2643666.94,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2022,RA,EIN,4,272996197.26,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2022,RA,EIN,5,48869078.75,Voranschlagsvergleichsrechnung,Gesundheit
+2022,RA,EIN,6,4470800.99,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2022,RA,EIN,7,3251163.2,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2022,RA,EIN,8,1633304.23,Voranschlagsvergleichsrechnung,Dienstleistungen
+2022,RA,EIN,9,883972881.01,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2023,LVA,AUS,0,292952800.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2023,LVA,AUS,1,5114100.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2023,LVA,AUS,2,313319100.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2023,LVA,AUS,3,20666500.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2023,LVA,AUS,4,406445000.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2023,LVA,AUS,5,222119700.0,Detailbudget (FHH),Gesundheit
+2023,LVA,AUS,6,66963200.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2023,LVA,AUS,7,69782700.0,Detailbudget (FHH),Wirtschaftsförderung
+2023,LVA,AUS,8,4137300.0,Detailbudget (FHH),Dienstleistungen
+2023,LVA,AUS,9,164892400.0,Detailbudget (FHH),Finanzwirtschaft
+2023,LVA,EIN,0,20242200.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2023,LVA,EIN,1,100.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2023,LVA,EIN,2,263731600.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2023,LVA,EIN,3,3216800.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2023,LVA,EIN,4,302176400.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2023,LVA,EIN,5,19477300.0,Detailbudget (FHH),Gesundheit
+2023,LVA,EIN,6,3952400.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2023,LVA,EIN,7,2250400.0,Detailbudget (FHH),Wirtschaftsförderung
+2023,LVA,EIN,8,1665300.0,Detailbudget (FHH),Dienstleistungen
+2023,LVA,EIN,9,907466400.0,Detailbudget (FHH),Finanzwirtschaft
+2023,NVA,AUS,0,296887700.0,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2023,NVA,AUS,1,5114100.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2023,NVA,AUS,2,329213900.0,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2023,NVA,AUS,3,20885900.0,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2023,NVA,AUS,4,439716200.0,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2023,NVA,AUS,5,235017800.0,Voranschlagsvergleichsrechnung,Gesundheit
+2023,NVA,AUS,6,67389200.0,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2023,NVA,AUS,7,75936700.0,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2023,NVA,AUS,8,4507300.0,Voranschlagsvergleichsrechnung,Dienstleistungen
+2023,NVA,AUS,9,175912500.0,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2023,NVA,EIN,0,20340600.0,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2023,NVA,EIN,1,100.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2023,NVA,EIN,2,281898000.0,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2023,NVA,EIN,3,3217000.0,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2023,NVA,EIN,4,326726200.0,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2023,NVA,EIN,5,20750500.0,Voranschlagsvergleichsrechnung,Gesundheit
+2023,NVA,EIN,6,3952400.0,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2023,NVA,EIN,7,2250500.0,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2023,NVA,EIN,8,1735400.0,Voranschlagsvergleichsrechnung,Dienstleistungen
+2023,NVA,EIN,9,922394700.0,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2023,RA,AUS,0,281157852.39,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2023,RA,AUS,1,9446088.09,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2023,RA,AUS,2,333124372.67,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2023,RA,AUS,3,19580467.1,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2023,RA,AUS,4,411728626.95,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2023,RA,AUS,5,246495294.94,Voranschlagsvergleichsrechnung,Gesundheit
+2023,RA,AUS,6,60658539.36,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2023,RA,AUS,7,81198529.84,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2023,RA,AUS,8,4351800.57,Voranschlagsvergleichsrechnung,Dienstleistungen
+2023,RA,AUS,9,202224689.27,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2023,RA,EIN,0,19015245.56,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2023,RA,EIN,2,279173040.1,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2023,RA,EIN,3,2868270.0100000002,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2023,RA,EIN,4,311011801.71,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2023,RA,EIN,5,30257527.5,Voranschlagsvergleichsrechnung,Gesundheit
+2023,RA,EIN,6,3692030.42,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2023,RA,EIN,7,7740296.99,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2023,RA,EIN,8,1854687.9200000002,Voranschlagsvergleichsrechnung,Dienstleistungen
+2023,RA,EIN,9,947552021.51,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2024,LVA,AUS,0,320740500.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2024,LVA,AUS,1,12658000.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2024,LVA,AUS,2,348221300.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2024,LVA,AUS,3,20936600.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2024,LVA,AUS,4,450210800.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2024,LVA,AUS,5,219861800.0,Detailbudget (FHH),Gesundheit
+2024,LVA,AUS,6,59962500.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2024,LVA,AUS,7,70718500.0,Detailbudget (FHH),Wirtschaftsförderung
+2024,LVA,AUS,8,5913500.0,Detailbudget (FHH),Dienstleistungen
+2024,LVA,AUS,9,194352000.0,Detailbudget (FHH),Finanzwirtschaft
+2024,LVA,EIN,0,22761100.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2024,LVA,EIN,1,100.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2024,LVA,EIN,2,294463300.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2024,LVA,EIN,3,2994400.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2024,LVA,EIN,4,327171900.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2024,LVA,EIN,5,49368800.0,Detailbudget (FHH),Gesundheit
+2024,LVA,EIN,6,3996100.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2024,LVA,EIN,7,1231300.0,Detailbudget (FHH),Wirtschaftsförderung
+2024,LVA,EIN,8,2028700.0,Detailbudget (FHH),Dienstleistungen
+2024,LVA,EIN,9,959844200.0,Detailbudget (FHH),Finanzwirtschaft
+2024,NVA,AUS,0,336226600.0,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2024,NVA,AUS,1,14442500.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2024,NVA,AUS,2,408503400.0,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2024,NVA,AUS,3,21437600.0,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2024,NVA,AUS,4,477443000.0,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2024,NVA,AUS,5,214873000.0,Voranschlagsvergleichsrechnung,Gesundheit
+2024,NVA,AUS,6,59925400.0,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2024,NVA,AUS,7,71192800.0,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2024,NVA,AUS,8,6023500.0,Voranschlagsvergleichsrechnung,Dienstleistungen
+2024,NVA,AUS,9,294204600.0,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2024,NVA,EIN,0,22761300.0,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2024,NVA,EIN,1,100.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2024,NVA,EIN,2,349668600.0,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2024,NVA,EIN,3,2994400.0,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2024,NVA,EIN,4,332834700.0,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2024,NVA,EIN,5,25294000.0,Voranschlagsvergleichsrechnung,Gesundheit
+2024,NVA,EIN,6,3996600.0,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2024,NVA,EIN,7,2889300.0,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2024,NVA,EIN,8,2028700.0,Voranschlagsvergleichsrechnung,Dienstleistungen
+2024,NVA,EIN,9,1034546000.0,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2024,RA,AUS,0,326238979.92,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2024,RA,AUS,1,15454929.18,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2024,RA,AUS,2,376530488.32,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2024,RA,AUS,3,20883296.66,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2024,RA,AUS,4,472747674.51,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2024,RA,AUS,5,214987820.32,Voranschlagsvergleichsrechnung,Gesundheit
+2024,RA,AUS,6,58890138.44,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2024,RA,AUS,7,82154999.32000001,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2024,RA,AUS,8,4981707.35,Voranschlagsvergleichsrechnung,Dienstleistungen
+2024,RA,AUS,9,306320267.51,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2024,RA,EIN,0,24663354.87,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2024,RA,EIN,2,306777820.46,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2024,RA,EIN,3,2741588.97,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2024,RA,EIN,4,280219206.82,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2024,RA,EIN,5,18287090.990000002,Voranschlagsvergleichsrechnung,Gesundheit
+2024,RA,EIN,6,3687465.7199999997,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2024,RA,EIN,7,9044480.209999999,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2024,RA,EIN,8,1952350.8800000001,Voranschlagsvergleichsrechnung,Dienstleistungen
+2024,RA,EIN,9,1053222251.24,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2025,LVA,AUS,0,336373500.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2025,LVA,AUS,1,12438200.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2025,LVA,AUS,2,410271300.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2025,LVA,AUS,3,21241500.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2025,LVA,AUS,4,488491100.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2025,LVA,AUS,5,297577600.0,Detailbudget (FHH),Gesundheit
+2025,LVA,AUS,6,43866400.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2025,LVA,AUS,7,76509700.0,Detailbudget (FHH),Wirtschaftsförderung
+2025,LVA,AUS,8,6282600.0,Detailbudget (FHH),Dienstleistungen
+2025,LVA,AUS,9,244087400.0,Detailbudget (FHH),Finanzwirtschaft
+2025,LVA,EIN,0,24296300.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2025,LVA,EIN,1,100.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2025,LVA,EIN,2,362314800.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2025,LVA,EIN,3,3069000.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2025,LVA,EIN,4,377532100.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2025,LVA,EIN,5,30845900.0,Detailbudget (FHH),Gesundheit
+2025,LVA,EIN,6,3591100.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2025,LVA,EIN,7,645600.0,Detailbudget (FHH),Wirtschaftsförderung
+2025,LVA,EIN,8,2677200.0,Detailbudget (FHH),Dienstleistungen
+2025,LVA,EIN,9,1077694100.0,Detailbudget (FHH),Finanzwirtschaft
+2025,NVA,AUS,0,347162900.0,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2025,NVA,AUS,1,12446500.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2025,NVA,AUS,2,411251800.0,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2025,NVA,AUS,3,21081000.0,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2025,NVA,AUS,4,524445000.0,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2025,NVA,AUS,5,293842900.0,Voranschlagsvergleichsrechnung,Gesundheit
+2025,NVA,AUS,6,61018900.0,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2025,NVA,AUS,7,88898000.0,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2025,NVA,AUS,8,6282600.0,Voranschlagsvergleichsrechnung,Dienstleistungen
+2025,NVA,AUS,9,224594500.0,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2025,NVA,EIN,0,24428600.0,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2025,NVA,EIN,1,100.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2025,NVA,EIN,2,352464800.0,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2025,NVA,EIN,3,3219200.0,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2025,NVA,EIN,4,339093700.0,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2025,NVA,EIN,5,31964900.0,Voranschlagsvergleichsrechnung,Gesundheit
+2025,NVA,EIN,6,3591100.0,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2025,NVA,EIN,7,2295600.0,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2025,NVA,EIN,8,2677200.0,Voranschlagsvergleichsrechnung,Dienstleistungen
+2025,NVA,EIN,9,1168606200.0,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2025,RA,AUS,0,336257817.36,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2025,RA,AUS,1,10060296.5,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2025,RA,AUS,2,393688103.39,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2025,RA,AUS,3,20094308.95,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2025,RA,AUS,4,523180009.91999996,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2025,RA,AUS,5,288644679.35,Voranschlagsvergleichsrechnung,Gesundheit
+2025,RA,AUS,6,47070315.47,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2025,RA,AUS,7,89891790.55,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2025,RA,AUS,8,5076564.65,Voranschlagsvergleichsrechnung,Dienstleistungen
+2025,RA,AUS,9,325739335.3,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2025,RA,EIN,0,20349208.74,Voranschlagsvergleichsrechnung,Vertretungskörper und Allgemeine Verwaltung
+2025,RA,EIN,1,47400.0,Voranschlagsvergleichsrechnung,Öffentliche Ordnung und Sicherheit
+2025,RA,EIN,2,331641655.86999995,Voranschlagsvergleichsrechnung,"Unterricht, Erziehung, Sport und Wissenschaft"
+2025,RA,EIN,3,2941626.63,Voranschlagsvergleichsrechnung,"Kunst, Kultur und Kultus"
+2025,RA,EIN,4,341204404.08,Voranschlagsvergleichsrechnung,Soziale Wohlfahrt und Wohnbauförderung
+2025,RA,EIN,5,30314684.08,Voranschlagsvergleichsrechnung,Gesundheit
+2025,RA,EIN,6,3492856.86,Voranschlagsvergleichsrechnung,"Straßen- und Wasserbau, Verkehr"
+2025,RA,EIN,7,7584441.58,Voranschlagsvergleichsrechnung,Wirtschaftsförderung
+2025,RA,EIN,8,2954325.47,Voranschlagsvergleichsrechnung,Dienstleistungen
+2025,RA,EIN,9,1325934495.97,Voranschlagsvergleichsrechnung,Finanzwirtschaft
+2026,LVA,AUS,0,361922000.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2026,LVA,AUS,1,8987800.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2026,LVA,AUS,2,424208600.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2026,LVA,AUS,3,20300200.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2026,LVA,AUS,4,525098000.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2026,LVA,AUS,5,619492500.0,Detailbudget (FHH),Gesundheit
+2026,LVA,AUS,6,74681200.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2026,LVA,AUS,7,69155000.0,Detailbudget (FHH),Wirtschaftsförderung
+2026,LVA,AUS,8,4084100.0,Detailbudget (FHH),Dienstleistungen
+2026,LVA,AUS,9,720463600.0,Detailbudget (FHH),Finanzwirtschaft
+2026,LVA,EIN,0,23519500.0,Detailbudget (FHH),Vertretungskörper und Allgemeine Verwaltung
+2026,LVA,EIN,1,100.0,Detailbudget (FHH),Öffentliche Ordnung und Sicherheit
+2026,LVA,EIN,2,364273000.0,Detailbudget (FHH),"Unterricht, Erziehung, Sport und Wissenschaft"
+2026,LVA,EIN,3,3083800.0,Detailbudget (FHH),"Kunst, Kultur und Kultus"
+2026,LVA,EIN,4,1046118200.0,Detailbudget (FHH),Soziale Wohlfahrt und Wohnbauförderung
+2026,LVA,EIN,5,31850600.0,Detailbudget (FHH),Gesundheit
+2026,LVA,EIN,6,547700.0,Detailbudget (FHH),"Straßen- und Wasserbau, Verkehr"
+2026,LVA,EIN,7,1517400.0,Detailbudget (FHH),Wirtschaftsförderung
+2026,LVA,EIN,8,2203400.0,Detailbudget (FHH),Dienstleistungen
+2026,LVA,EIN,9,1256132800.0,Detailbudget (FHH),Finanzwirtschaft

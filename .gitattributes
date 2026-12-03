@@ -1,0 +1,8 @@
+# Zeilenenden im Repository vereinheitlichen
+* text=auto eol=lf
+
+# Binärdateien unverändert übernehmen
+*.pdf binary
+*.xlsx binary
+*.png binary
+*.jpg binary

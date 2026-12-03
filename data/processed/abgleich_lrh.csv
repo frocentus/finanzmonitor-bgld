@@ -1,0 +1,45 @@
+kennzahl,jahr,eigene_auswertung,lrh,differenz,differenz_pct,bewertung,quelle
+Nettoergebnis (Ergebnisrechnung),2020,-8076370.170000076,-8080000.0,3629.829999923706,-0.044923638612917156,stimmt überein,"Tabelle 36 (S. 111), Kurzfassung S. 14"
+Nettoergebnis (Ergebnisrechnung),2021,-91049493.46000004,-91050000.0,506.539999961853,-0.0005563316858449787,stimmt überein,"Tabelle 36 (S. 111), Kurzfassung S. 14"
+Nettoergebnis (Ergebnisrechnung),2022,-5342193.8600001335,-5340000.0,-2193.8600001335144,0.0410835206017512,stimmt überein,"Tabelle 36 (S. 111), Kurzfassung S. 14"
+Nettoergebnis (Ergebnisrechnung),2023,-89668227.25000024,-89670000.0,1772.7499997615814,-0.001976971116049494,stimmt überein,"Tabelle 36 (S. 111), Kurzfassung S. 14"
+Nettoergebnis (Ergebnisrechnung),2024,-227492009.91999984,-227490000.0,-2009.9199998378754,0.0008835201546608094,stimmt überein,"Tabelle 36 (S. 111), Kurzfassung S. 14"
+Erträge (Ergebnisrechnung),2020,1123922189.37,1123920000.0,2189.369999885559,0.00019479767242201927,stimmt überein,Tabelle 36 (S. 111)
+Erträge (Ergebnisrechnung),2021,1195791718.49,1195790000.0,1718.4900000095367,0.00014371168850797688,stimmt überein,Tabelle 36 (S. 111)
+Erträge (Ergebnisrechnung),2022,1466570995.89,1466570000.0,995.8900001049042,6.790606654335654e-05,stimmt überein,Tabelle 36 (S. 111)
+Erträge (Ergebnisrechnung),2023,1457008852.09,1457010000.0,-1147.9100000858307,-7.878532062826135e-05,stimmt überein,Tabelle 36 (S. 111)
+Aufwendungen (Ergebnisrechnung),2020,1131998559.54,1132000000.0,-1440.460000038147,-0.00012724911661114372,stimmt überein,Tabelle 36 (S. 111)
+Aufwendungen (Ergebnisrechnung),2021,1286841211.95,1286840000.0,1211.9500000476837,9.418031768111681e-05,stimmt überein,Tabelle 36 (S. 111)
+Aufwendungen (Ergebnisrechnung),2022,1471913189.75,1471910000.0,3189.75,0.00021670822264948264,stimmt überein,Tabelle 36 (S. 111)
+Aufwendungen (Ergebnisrechnung),2023,1546677079.3400002,1546680000.0,-2920.659999847412,-0.0001888341479716174,stimmt überein,Tabelle 36 (S. 111)
+Bilanzsumme,2020,3051921484.18,3051920000.0,1484.1799998283386,4.863102570933506e-05,stimmt überein,Tabelle 21 (S. 92)
+Bilanzsumme,2021,2985112951.2,2985110000.0,2951.199999809265,9.886402845487319e-05,stimmt überein,Tabelle 21 (S. 92)
+Bilanzsumme,2022,2816845525.69,2816850000.0,-4474.3099999427795,-0.00015884090384446384,stimmt überein,Tabelle 21 (S. 92)
+Bilanzsumme,2023,2698940342.08,2698940000.0,342.07999992370605,1.2674605583069874e-05,stimmt überein,Tabelle 21 (S. 92)
+Nettovermögen (Jahresende),2020,1350688634.49,1350690000.0,-1365.5099999904633,-0.00010109721697728295,stimmt überein,Tabelle 22 (S. 92)
+Nettovermögen (Jahresende),2021,1319678349.39,1319680000.0,-1650.6099998950958,-0.00012507653369719143,stimmt überein,Tabelle 22 (S. 92)
+Nettovermögen (Jahresende),2022,1351766773.6,1351770000.0,-3226.4000000953674,-0.0002386796570493033,stimmt überein,Tabelle 22 (S. 92)
+Nettovermögen (Jahresende),2023,1221060054.47,1221060000.0,54.47000002861023,4.4608782556639505e-06,stimmt überein,Tabelle 22 (S. 92)
+Beteiligungen (A.IV),2020,57731256.38,57730000.0,1256.3800000026822,0.0021763034817299186,stimmt überein,Tabelle 8 (S. 69)
+Beteiligungen (A.IV),2021,30873669.27,30870000.0,3669.269999999553,0.01188620019436201,stimmt überein,Tabelle 8 (S. 69)
+Beteiligungen (A.IV),2022,36997213.62,37000000.0,-2786.380000002682,-0.007530756756764007,stimmt überein,Tabelle 8 (S. 69)
+Beteiligungen (A.IV),2023,58112180.13,58110000.0,2180.130000002682,0.003751729478579732,stimmt überein,Tabelle 8 (S. 69)
+Kumuliertes Nettoergebnis (Jahresende),2020,-8076370.17,-8080000.0,3629.8300000000745,-0.04492363861386231,stimmt überein,Tabelle 22 (S. 92)
+Kumuliertes Nettoergebnis (Jahresende),2021,108355698.83,-108360000.0,216715698.82999998,-199.99603066629751,Abweichung,Tabelle 22 (S. 92)
+Kumuliertes Nettoergebnis (Jahresende),2022,-136065655.25,-136070000.0,4344.75,-0.0031930256485632395,stimmt überein,Tabelle 22 (S. 92)
+Kumuliertes Nettoergebnis (Jahresende),2023,-261355432.41,-261360000.0,4567.590000003576,-0.001747623966943517,stimmt überein,Tabelle 22 (S. 92)
+Zahlungsflüsse an Landesunternehmen gesamt,2020,176870114.55,248010000.0,-71139885.44999999,-28.684281057215433,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),"Tabelle 51 (S. 146), Kurzfassung S. 12"
+Zahlungsflüsse an Landesunternehmen gesamt,2021,265871622.51,353940000.0,-88068377.49000001,-24.882290074588916,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),"Tabelle 51 (S. 146), Kurzfassung S. 12"
+Zahlungsflüsse an Landesunternehmen gesamt,2022,344386572.28000003,471300000.0,-126913427.71999997,-26.928374224485456,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),"Tabelle 51 (S. 146), Kurzfassung S. 12"
+Zahlungsflüsse an Landesunternehmen gesamt,2023,403748167.79,496190000.0,-92441832.20999998,-18.63032955319534,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),"Tabelle 51 (S. 146), Kurzfassung S. 12"
+Zahlungsflüsse an Landesunternehmen gesamt,2024,402220508.44,603270000.0,-201049491.56,-33.32661852238633,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),"Tabelle 51 (S. 146), Kurzfassung S. 12"
+Zahlungsflüsse an BURGEF,2020,99799377.77,121320000.0,-21520622.230000004,-17.73872587372239,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),Tabelle 53 (S. 148)
+Zahlungsflüsse an BURGEF,2021,108531736.92,137020000.0,-28488263.08,-20.791317384323456,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),Tabelle 53 (S. 148)
+Zahlungsflüsse an BURGEF,2022,126295090.23,164410000.0,-38114909.769999996,-23.182841536402893,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),Tabelle 53 (S. 148)
+Zahlungsflüsse an BURGEF,2023,121142144.1,161500000.0,-40357855.900000006,-24.989384458204338,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),Tabelle 53 (S. 148)
+Zahlungsflüsse an BURGEF,2024,118223968.66,179920000.0,-61696031.34,-34.290813328145845,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),Tabelle 53 (S. 148)
+Zahlungsflüsse an Gesundheit Burgenland,2020,4360419.13,4510000.0,-149580.8700000001,-3.316649002217297,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),Tabelle 51/52 (S. 146 f)
+Zahlungsflüsse an Gesundheit Burgenland,2021,57999111.31,59790000.0,-1790888.6899999976,-2.9952980264258198,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),Tabelle 51/52 (S. 146 f)
+Zahlungsflüsse an Gesundheit Burgenland,2022,60249249.620000005,61480000.0,-1230750.3799999952,-2.0018711450878257,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),Tabelle 51/52 (S. 146 f)
+Zahlungsflüsse an Gesundheit Burgenland,2023,78879911.44,84980000.0,-6100088.560000002,-7.178263779712876,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),Tabelle 51/52 (S. 146 f)
+Zahlungsflüsse an Gesundheit Burgenland,2024,42209210.58,8940000.0,33269210.58,372.1388208053691,Abgrenzung (Finanzposition vs. Kreditor/Leistungsaustausch),Tabelle 51/52 (S. 146 f)

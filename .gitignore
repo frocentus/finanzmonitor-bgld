@@ -1,0 +1,34 @@
+# Rohdaten (281 MB) – werden mit scripts/download.py von burgenland.at geladen
+data/raw/
+
+# Textauszüge aus den PDFs – regenerierbar mit scripts/pdf_dump.py
+data/pdftext/
+
+# Große Faktentabellen (Positionsebene) – regenerierbar aus den Rohdaten
+data/processed/facts_*.csv
+
+# Zwischenstände und Kontrollausgaben
+data/*.txt
+
+# Generierte Website – wird von der CI aus den Quellen gebaut
+/dashboard/index.html
+/dashboard/analyse.html
+/dashboard/wirtschaftsbericht-land.html
+/dashboard/wirtschaftsbericht-landesholding.html
+/dashboard/abgleich-lrh.html
+/dashboard/abgleich-landesholding.html
+/dashboard/methodik.html
+_site/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Betriebssystem / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

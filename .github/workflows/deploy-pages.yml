@@ -1,0 +1,78 @@
+name: Website bauen und veröffentlichen
+
+# Baut die Website aus den Markdown-Quellen und dem Dashboard-Template
+# und veröffentlicht sie auf GitHub Pages.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Rechte für das Deployment in GitHub Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Es läuft immer nur ein Deployment gleichzeitig
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Website bauen
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Website erzeugen
+        run: python scripts/build_site.py --out _site
+
+      - name: Ergebnis prüfen
+        run: |
+          set -e
+          for seite in index analyse wirtschaftsbericht-land \
+                       wirtschaftsbericht-landesholding abgleich-lrh \
+                       abgleich-landesholding methodik; do
+            if [ ! -s "_site/$seite.html" ]; then
+              echo "FEHLER: _site/$seite.html fehlt oder ist leer"
+              exit 1
+            fi
+            if ! grep -q 'class="topnav"' "_site/$seite.html"; then
+              echo "FEHLER: Navigation fehlt in $seite.html"
+              exit 1
+            fi
+          done
+          echo "Alle 7 Seiten erzeugt, Navigation vorhanden."
+          du -sh _site
+
+      - name: GitHub Pages konfigurieren
+        uses: actions/configure-pages@v5
+
+      - name: Website als Artefakt hochladen
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Veröffentlichen
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Auf GitHub Pages deployen
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -6,6 +6,7 @@ name: Website bauen und veröffentlichen
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 # Rechte für das Deployment in GitHub Pages
@@ -58,15 +59,18 @@ jobs:
           du -sh _site
 
       - name: GitHub Pages konfigurieren
+        if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v6
 
       - name: Website als Artefakt hochladen
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
   deploy:
     name: Veröffentlichen
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     environment:

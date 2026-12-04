@@ -11,6 +11,7 @@ von den Originaldokumenten über eine konsistente Datenbasis bis zum interaktive
 | Datei | Inhalt |
 |---|---|
 | [`dashboard/index.html`](dashboard/index.html) | **Website-Einstieg**: Dashboard mit Navigation zu allen Berichten |
+| [`dashboard/konzern.html`](dashboard/konzern.html) | **Konzern Burgenland**: Land und Landesholding-Konzern in einer konsolidierten Rechnung |
 | [`dashboard/analyse.html`](dashboard/analyse.html) | Analyse der Landesfinanzen 2016–2026 |
 | [`dashboard/wirtschaftsbericht-land.html`](dashboard/wirtschaftsbericht-land.html) | Wirtschaftsbericht Land Burgenland 2024 |
 | [`dashboard/wirtschaftsbericht-landesholding.html`](dashboard/wirtschaftsbericht-landesholding.html) | Wirtschaftsbericht Landesholding-Konzern 2024 |
@@ -21,7 +22,9 @@ von den Originaldokumenten über eine konsistente Datenbasis bis zum interaktive
 
 Die Berichte liegen zusätzlich als Markdown vor (`ANALYSE.md`, `WIRTSCHAFTSBERICHT_LAND.md`,
 `WIRTSCHAFTSBERICHT_LANDESHOLDING.md`, `ABGLEICH_LRH.md`, `ABGLEICH_LANDESHOLDING.md`);
-die HTML-Seiten werden daraus automatisch erzeugt.
+die HTML-Seiten werden daraus automatisch erzeugt. Die Seite **Konzern Burgenland** wird
+programmatisch aus `scripts/build_konzern.py` aufgebaut (konsolidierte Rechnung Land +
+Landesholding-Konzern 2024).
 
 Die Website benötigt keine Server-Komponente: `dashboard/index.html` im Browser öffnen, fertig.
 Alle Unterseiten sind über die Menüleiste im Kopf erreichbar und funktionieren offline.
@@ -38,7 +41,7 @@ jedem Push auf `main`, bei Pull Requests (dort nur Build-Prüfung, kein Deployme
 
 1. **Website erzeugen** – `python scripts/build_site.py --out _site` wandelt die Markdown-Berichte
    in HTML um und rendert das Dashboard aus `template.html` + `data.json`.
-2. **Ergebnis prüfen** – der Build bricht ab, wenn eine der sieben Seiten fehlt oder die
+2. **Ergebnis prüfen** – der Build bricht ab, wenn eine der acht Seiten fehlt oder die
    Navigation nicht enthalten ist.
 3. **Artefakt hochladen** – `actions/upload-pages-artifact`.
 4. **Veröffentlichen** – `actions/deploy-pages` schiebt das Artefakt auf GitHub Pages.

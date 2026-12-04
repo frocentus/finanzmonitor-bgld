@@ -1,13 +1,14 @@
 # Wirtschaftsbericht – Land Burgenland (Kernhaushalt)
 
-**Berichtsgegenstand:** Land Burgenland als Gebietskörperschaft (Kernhaushalt, VRV 2015)
-**Berichtsjahr:** 2024
-**Vergleichsjahr:** 2023 (vom Landes-Rechnungshof geprüft)
-**Ausblick:** Rechnungsabschluss 2025
-**Eigentümer/Besonderheit:** Gebietskörperschaft ohne Eigenkapital im UGB-Sinn; Beurteilung über
-Nettovermögen, Finanzierungssaldo und Substanzerhalt
+- **Berichtsgegenstand:** Land Burgenland als Gebietskörperschaft (Kernhaushalt, VRV 2015)
+- **Berichtsjahr:** 2024
+- **Vergleichsjahr:** 2023 (vom Landes-Rechnungshof geprüft)
+- **Ausblick:** Rechnungsabschluss 2025
+- **Eigentümer/Besonderheit:** Gebietskörperschaft ohne Eigenkapital im UGB-Sinn; Beurteilung
+  über Nettovermögen, Finanzierungssaldo und Substanzerhalt
 
 **Datenbasis (ausschließlich):**
+
 1. Rechnungsabschlüsse 2023, 2024 und 2025 des Landes (Ergebnis-, Finanzierungs- und
    Vermögensrechnung, Anlagen 6g Anlagenspiegel und 6j Beteiligungen, Positionsebene)
 2. Prüfungsbericht des Burgenländischen Landes-Rechnungshofs zum RA 2023 (LRH-320-42/10-2026),
@@ -19,6 +20,7 @@ Nettovermögen, Finanzierungssaldo und Substanzerhalt
 gekennzeichnet.
 
 **Methodische Hinweise:**
+
 * Das Land Burgenland hat kein Eigenkapital im UGB-Sinn. An seine Stelle tritt das
   **Nettovermögen** (Vermögen abzüglich Fremdmittel und Investitionszuschüssen).
 * Das Nettovermögen enthält **keine Pensionsrückstellungen** (Wahlrecht nach § 31 VRV 2015;

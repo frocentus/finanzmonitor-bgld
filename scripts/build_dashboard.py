@@ -20,6 +20,7 @@ def main():
     # Navigation (identisch zu build_site.py)
     seiten = [
         ("index.html", "Übersicht"), ("konzern.html", "Konzern"),
+        ("beteiligungen.html", "Beteiligungen"),
         ("analyse.html", "Analyse"),
         ("wirtschaftsbericht-land.html", "Bericht Land"),
         ("wirtschaftsbericht-landesholding.html", "Bericht Landesholding"),
@@ -29,7 +30,7 @@ def main():
     ]
     teile = []
     for i, (datei, titel) in enumerate(seiten):
-        if i == 5:
+        if i == 6:
             teile.append('<span class="sep"></span>')
         cls = ' class="on"' if datei == "index.html" else ""
         teile.append(f'<a href="{datei}"{cls}>{titel}</a>')

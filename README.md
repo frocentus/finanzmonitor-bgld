@@ -106,6 +106,7 @@ python scripts/parse_ergebnis_pdf.py   # 7b. Ergebnisrechnung aus den amtlichen 
 python scripts/build_dataset.py        # 8. konsolidierte Datensätze + Kontrollen
 python scripts/build_beteiligungen.py  # 9. Zuschüsse an Gesellschaften und Fonds
 python scripts/build_portfolio.py      #10. Beteiligungsportfolio (Anlage 6j, RA 2025)
+python scripts/parse_anlage6j.py       #10b. Anlage 6j 2020-2025 (Zeitreihe je Beteiligung)
 python scripts/build_lrh_referenz.py   #11. Referenzwerte aus dem LRH-Prüfungsbericht
 python scripts/build_abgleich_lrh.py   #12. automatischer Abgleich gegen den LRH-Bericht
 python scripts/build_konzernzuordnung.py #12b. Empfänger → Landesholding-Konzern/Fonds
@@ -164,6 +165,41 @@ Jede Extraktion wird gegen die veröffentlichten Summen geprüft:
 * Ergebnisrechnung 2020/2021 wird direkt aus den amtlichen RA-PDFs gelesen, weil die
   Voranschlagsvergleichsrechnungen (XLSX) hier abweichen.
 
+## Zahlenstand und Korrekturen
+
+**Datenstand:** 4. Dezember 2026. Berücksichtigt sind Rechnungsabschlüsse bis 2025 und
+Landesvoranschläge bis 2026 (LVA 2026 als aktueller Beschluss).
+
+### Quellen je Datensatz
+
+| Datensatz | Quelle | Stand |
+|---|---|---|
+| Kennzahlen, Gruppen, Untergliederungen 2016–2026 | burgenland.at, Abteilung 3 – Finanzen | RA 2025 / LVA 2026 |
+| Ergebnisrechnung 2020/2021 | amtliche RA-PDFs (nicht die VAVR-XLSX) | RA 2021 |
+| Vermögensrechnung 2020–2025 | Vermögensrechnungen (XLSX) | RA 2025 |
+| Haftungen, Personalstand | LRH-Prüfungsbericht zum RA 2023 | 2024 |
+| Beteiligungen 2020–2025 | Anlage 6j der Rechnungsabschlüsse | RA 2025 |
+| Konzern Landesholding | geprüfter Konzernabschluss 2024, Geschäftsbericht 2025 | 2025 |
+| Gesundheit Burgenland | Geschäftsberichte 2018–2025 | 2025 |
+| Burgenländischer Gesundheitsfonds | Tätigkeitsberichte 2023 und 2024 | 2024 |
+
+### Dokumentierte Korrekturen
+
+1. **Ergebnisrechnung 2020/2021:** Die Werte aus den Voranschlagsvergleichsrechnungen (XLSX)
+   wichen von den amtlichen Rechnungsabschlüssen ab (−10,56 bzw. −64,33 Mio. € statt −8,08 bzw.
+   −91,05 Mio. €; es fehlte ein Finanzaufwand von 25,81 Mio. €). Seit der Korrektur werden die
+   PDFs gelesen.
+2. **Kumuliertes Nettoergebnis 2022:** Die Vermögensrechnung wies das kumulierte Nettoergebnis
+   mit positivem Vorzeichen aus (+136,07 statt −136,07 Mio. €). Fehlerhafte Vorzeichen werden
+   automatisch über den Eröffnungsbestand des Folgejahres erkannt und korrigiert (vier Fälle).
+3. **Anlage 6j — Jahresversatz:** Der Rechnungsabschluss 2024 weist für die Landesholding noch
+   die Zahlen des Geschäftsjahres 2023 aus, der Rechnungsabschluss 2025 bereits (vorläufige)
+   2025er-Werte. Die Zeitreihe der Beteiligungen ist daher nicht durchgehend jahresscharf.
+4. **BURGEF — Abgrenzung:** Die Zahlungen des Landes an den Gesundheitsfonds im
+   Rechnungsabschluss (118,2 Mio. € in 2024) und die „Beiträge des Landes" im Tätigkeitsbericht
+   des Fonds (165,4 Mio. €) sind nicht identisch abgegrenzt. Beide Werte werden getrennt
+   ausgewiesen, die Differenz ist dokumentiert.
+
 ## Bekannte Einschränkungen
 
 * **Strukturbruch Gesundheit 2017:** Die Krankenanstalten (KRAGES) wurden aus dem
@@ -175,3 +211,9 @@ Jede Extraktion wird gegen die veröffentlichten Summen geprüft:
   nur die Landesdarlehen (rund 270–278 Mio. €), nicht die gesamten Finanzschulden.
 * Die kameralen Salden sind systematisch null (Haushaltsausgleich); Defizite zeigen sich nur
   in der laufenden Gebarung bzw. im Finanzierungssaldo.
+
+## Lizenz
+
+Texte und Auswertungen: **CC BY 4.0**, Quellcode: **MIT** – Details in [`LICENSE.md`](LICENSE.md).
+Die ausgewerteten amtlichen Dokumente unterliegen den Nutzungsbedingungen der jeweiligen
+Herausgeber und sind nicht Teil dieses Repositories.

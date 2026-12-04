@@ -1,12 +1,13 @@
 # Wirtschaftsbericht – Landesholding Burgenland GmbH (Konzern)
 
-**Berichtsgegenstand:** Konzern der Landesholding Burgenland GmbH (LHB), Eisenstadt
-**Berichtsjahr:** 2024 (geprüfter Konzernabschluss, Bestätigungsvermerk Grant Thornton vom 16.06.2025)
-**Vergleichsjahr:** 2023
-**Ausblick:** Geschäftsbericht 2025 (vorläufige Konzernzahlen)
-**Eigentümer:** Land Burgenland (100 %)
+- **Berichtsgegenstand:** Konzern der Landesholding Burgenland GmbH (LHB), Eisenstadt
+- **Berichtsjahr:** 2024 (geprüfter Konzernabschluss, Bestätigungsvermerk Grant Thornton vom 16.06.2025)
+- **Vergleichsjahr:** 2023
+- **Ausblick:** Geschäftsbericht 2025 (vorläufige Konzernzahlen)
+- **Eigentümer:** Land Burgenland (100 %)
 
 **Datenbasis (ausschließlich):**
+
 1. Konzernabschluss zum 31. Dezember 2024 der Landesholding Burgenland GmbH (Konzernbilanz,
    Konzern-Gewinn- und Verlustrechnung, Konzernanhang, Konzern-Anlagenspiegel)
 2. Geschäftsbericht 2025 der Landesholding Burgenland GmbH („Zahlen, Daten, Fakten")

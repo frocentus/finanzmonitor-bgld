@@ -168,6 +168,38 @@ Vergleich der Ausgaben ohne Finanzierungstätigkeit (Mio. €):
 * Der **Nachtrag ist der bessere Prognosemaßstab**: die Abweichung RA − NVA ist deutlich kleiner
   als RA − LVA (2023: −0,6 Mio. €, 2024: −25,1 Mio. €, 2025: −51,4 Mio. €).
 
+### 4.1 Prognosegüte je Aufgabenbereich (2020–2025)
+
+Wer systematisch unterschätzt, lässt sich nicht am Gesamthaushalt ablesen, sondern nur an den
+einzelnen Aufgabenbereichen. Summe der Ausgaben 2020–2025 (Mio. €) und Abweichung der Rechnung
+vom ursprünglichen Voranschlag:
+
+| Gruppe | Aufgabenbereich | LVA | RA | Abweichung | in % |
+|---|---|---:|---:|---:|---:|
+| 9 | Finanzwirtschaft | 1.099,1 | 1.386,0 | **+286,9** | **+26,1 %** |
+| 7 | Wirtschaftsförderung | 362,9 | 408,3 | +45,5 | +12,5 % |
+| 5 | Gesundheit | 1.286,9 | 1.375,9 | +89,0 | +6,9 % |
+| 1 | Öffentliche Ordnung und Sicherheit | 47,7 | 49,4 | +1,7 | +3,6 % |
+| 2 | Unterricht, Erziehung, Sport, Wissenschaft | 1.973,4 | 1.998,5 | +25,1 | +1,3 % |
+| 4 | Soziale Wohlfahrt und Wohnbauförderung | 2.456,1 | 2.468,2 | +12,1 | +0,5 % |
+| 0 | Vertretungskörper und allgemeine Verwaltung | 1.669,0 | 1.665,9 | −3,1 | −0,2 % |
+| 3 | Kunst, Kultur und Kultus | 117,2 | 116,8 | −0,3 | −0,3 % |
+| 6 | Straßen- und Wasserbau, Verkehr | 341,5 | 327,2 | −14,4 | −4,2 % |
+| 8 | Dienstleistungen | 22,6 | 21,5 | −1,0 | −4,6 % |
+| | **Gesamt** | **9.376,2** | **9.817,7** | **+441,5** | **+4,7 %** |
+
+* Die **Finanzwirtschaft** ist der Ausreißer: Ein Viertel mehr als veranschlagt, 286,9 Mio. €
+  über sechs Jahre. Dahinter stehen Zinsaufwand, Schuldendienst und die Bewertung von
+  Beteiligungen – Positionen, die der Voranschlag offensichtlich nicht zuverlässig abbildet.
+  Wer den Haushalt planen will, muss hier ansetzen.
+* Auch die **Wirtschaftsförderung** liegt mit +12,5 % deutlich über Plan, die **Gesundheit** mit
+  +6,9 % (davon ein großer Teil über den BURGEF, dessen Beiträge im Budget zu niedrig angesetzt
+  sind – vgl. [`ABGLEICH_LRH.md`](ABGLEICH_LRH.md)).
+* Die großen Blöcke **Soziales** und **Bildung** werden dagegen fast exakt getroffen (+0,5 % bzw.
+  +1,3 %) – dort, wo gesetzliche Ansprüche und Bundesmittel die Höhe bestimmen, ist der
+  Voranschlag verlässlich. Die Planungsfehler entstehen dort, wo das Land eigene Ermessensausgaben
+  und Finanztransaktionen steuert.
+
 ---
 
 ## 5. Vermögen und Schulden: Nettovermögen schrumpft um 551 Mio. €

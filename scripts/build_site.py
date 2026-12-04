@@ -16,6 +16,7 @@ import markdown
 
 from site_common import DASH, ROOT, SEITEN, lade_css, nav_html, shell, ziel_ordner
 from build_konzern import KONZERN_CSS, konzern_body
+from build_beteiligungen_page import BETEILIGUNGEN_CSS, body as beteiligungen_body
 
 # Interne Verweise von .md auf die generierten Seiten
 MAPPING = {
@@ -53,6 +54,19 @@ def markdown_zu_html(md_text: str) -> str:
     return body
 
 
+def verankere(body: str) -> str:
+    """Gibt jedem <h2> eine Sprungmarke, damit Kapitel direkt verlinkbar sind."""
+    umlaut = {"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"}
+
+    def ersetze(m):
+        titel = re.sub(r"<[^>]+>", "", m.group(1)).strip().lower()
+        for a, b in umlaut.items():
+            titel = titel.replace(a, b)
+        anker = re.sub(r"[^a-z0-9]+", "-", titel).strip("-")[:48]
+        return f'<h2 id="{anker}">{m.group(1)}</h2>'
+    return re.sub(r"<h2>(.*?)</h2>", ersetze, body, flags=re.S)
+
+
 def main():
     ziel, separat = ziel_ordner()
     css = lade_css()
@@ -71,7 +85,11 @@ def main():
             seite = seite.replace("<title>Finanzmonitor Land Burgenland 2016–2026</title>",
                                   f"<title>{html.escape(seiten_titel)} – Finanzmonitor</title>")
         elif quelle == "__KONZERN__":
-            seite = shell(css, datei, seiten_titel, untertitel, konzern_body(), KONZERN_CSS)
+            seite = shell(css, datei, seiten_titel, untertitel, verankere(konzern_body()),
+                          KONZERN_CSS)
+        elif quelle == "__BETEILIGUNGEN__":
+            seite = shell(css, datei, seiten_titel, untertitel,
+                          verankere(beteiligungen_body()), BETEILIGUNGEN_CSS)
         else:
             md_text = io.open(os.path.join(ROOT, quelle), encoding="utf-8").read()
             inhalt = f'<main class="wrap"><article class="doc">{markdown_zu_html(md_text)}</article></main>'

@@ -18,6 +18,10 @@ SEITEN = [
      "Konzern Burgenland – Land und Beteiligungen zusammen",
      "Was der öffentliche Sektor Burgenland tatsächlich kostet: Land und Landesholding-Konzern "
      "in einer Rechnung, ohne Doppelzählungen."),
+    ("beteiligungen.html", "Beteiligungen", "__BETEILIGUNGEN__",
+     "Beteiligungen des Landes im Zeitvergleich",
+     "Sechs Rechnungsabschlüsse, eine Zeitreihe: Eigenkapital, Bilanzsumme, Ergebnis und "
+     "Finanzschulden jeder Beteiligung – mit Frühwarnzeichen."),
     ("analyse.html", "Analyse", "ANALYSE.md",
      "Analyse der Landesfinanzen 2016–2026",
      "Gesamthaushalt, Aufgabenbereiche, Plan und Rechnung, Vermögen, Schulden, Haftungen "
@@ -87,7 +91,7 @@ FOOTER = """
 def nav_html(aktiv: str) -> str:
     teile = []
     for i, (datei, titel, _, _, _) in enumerate(SEITEN):
-        if i == 5:  # Trenner vor den Abgleichen
+        if i == 6:  # Trenner vor den Abgleichen
             teile.append('<span class="sep"></span>')
         cls = ' class="on"' if datei == aktiv else ""
         teile.append(f'<a href="{datei}"{cls}>{html.escape(titel)}</a>')

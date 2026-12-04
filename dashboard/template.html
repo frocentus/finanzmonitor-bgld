@@ -106,6 +106,36 @@
     .toc ul{columns:1}
   }
 
+  /* ---------- Druck / PDF ---------- */
+  @media print{
+    @page{size:A4;margin:14mm}
+    body{background:#fff;color:#000;font-size:10.5pt}
+    header.hero{background:#fff!important;color:#000;padding:0 0 10px}
+    header.hero::after{display:none}
+    header.hero h1{font-size:19pt;color:#8c1c21}
+    header.hero p.sub{color:#333;font-size:11pt}
+    .hero-meta{color:#333;font-size:9pt}
+    nav.topnav,.controls,.seg,footer,.legend,.report-card{display:none!important}
+    main{padding:0}
+    .wrap{max-width:none;padding:0}
+    .card{box-shadow:none;border:0;border-radius:0;padding:0;margin:0 0 12px;background:#fff}
+    .card h2{font-size:13pt;margin:14px 0 6px;break-after:avoid}
+    .doc{border:0;box-shadow:none;border-radius:0;padding:0}
+    .doc h2{font-size:13pt;break-after:avoid}
+    .doc h3{font-size:11.5pt;break-after:avoid}
+    .kpi-grid{break-inside:avoid;grid-template-columns:repeat(3,1fr)!important}
+    .kpi{border:1px solid #ccc;box-shadow:none;break-inside:avoid}
+    .chart,.bar-row{break-inside:avoid}
+    table{break-inside:auto}
+    tr{break-inside:avoid;page-break-inside:avoid}
+    thead{display:table-header-group}
+    .toc{break-inside:avoid;background:#fff;border:0;border-left:2px solid #ccc;border-radius:0}
+    a{color:#000;text-decoration:none;border:0}
+    .explain,.limits{break-inside:avoid}
+    .duo{grid-template-columns:1fr 1fr!important}
+    .table-wrap{overflow:visible}
+  }
+
   /* ---------- Karten ---------- */
   main{padding:26px 0 60px}
   .grid{display:grid;gap:18px}

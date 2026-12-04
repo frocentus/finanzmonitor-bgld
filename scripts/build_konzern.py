@@ -99,6 +99,29 @@ GESUND = [
 GESUND_2025 = dict(mitarbeiter=2792, betten=633, stationaer=35289, ambulant=183066,
                    operationen=20577, geburten=948, einwohner=None)
 
+# Burgenländischer Gesundheitsfonds – Tätigkeitsberichte 2023/2024, Mio EUR
+BURGEF_BILANZ = [
+    # Jahr, Bilanzsumme, Forderungen, Bankguthaben, Rücklagen, Rückstellungen, Verbindlichkeiten, davon KA
+    (2022, 76.9, 56.0, 19.9, 9.1, 8.9, 57.9, 45.1),
+    (2023, 78.3, 56.2, 22.1, 9.7, 6.3, 62.3, 50.7),
+    (2024, 73.9, 52.9, 21.0, 13.4, 4.1, 56.4, 53.8),
+]
+BURGEF_MITTEL = [
+    # (Position, 2024) – Summe 428,6
+    ("Beiträge der Sozialversicherung", 188.4),
+    ("Beiträge des Landes", 165.4),
+    ("Beiträge des Bundes", 36.7),
+    ("Beiträge der Gemeinden", 21.4),
+    ("Sonstige Mittel und Erträge", 16.7),
+]
+BURGEF_VERWENDUNG = [
+    # (Position, 2024) – Summe 428,6
+    ("Zahlungen an Fondskrankenanstalten", 402.5),
+    ("Strukturmittel (Planung, Gesundheitsförderung)", 19.4),
+    ("Verwaltungsaufwand", 1.7),
+    ("Betriebsergebnis (Zuführung zu Rücklagen)", 3.7),
+]
+
 
 def f(x, d=1):
     """Deutsche Zahlformatierung mit typografischem Minus."""
@@ -176,6 +199,21 @@ def konzern_body() -> str:
     gesund_bars = "".join(
         bar(str(jahr), umsatz / 1000, max_umsatz / 1000, "var(--rot)")
         for jahr, umsatz, *_ in GESUND[-6:])
+
+    # ---- Burgenländischer Gesundheitsfonds
+    burgef_bilanz_zeilen = "".join(
+        f'<tr><td>{jahr}</td><td class="num">{f(bilanz)}</td><td class="num">{f(ford)}</td>'
+        f'<td class="num">{f(bank)}</td><td class="num">{f(rueck)}</td>'
+        f'<td class="num">{f(rueckst)}</td><td class="num">{f(verb)}</td>'
+        f'<td class="num"><b>{f(ka)}</b></td></tr>'
+        for jahr, bilanz, ford, bank, rueck, rueckst, verb, ka in BURGEF_BILANZ)
+
+    max_mittel = max(w for _, w in BURGEF_MITTEL)
+    burgef_herkunft = "".join(
+        bar(name, w, max_mittel, "var(--blau)") for name, w in BURGEF_MITTEL)
+    max_verw = max(w for _, w in BURGEF_VERWENDUNG)
+    burgef_verwendung = "".join(
+        bar(name, w, max_verw, "var(--rot)") for name, w in BURGEF_VERWENDUNG)
 
     return f"""
 <main class="wrap">
@@ -393,6 +431,70 @@ def konzern_body() -> str:
   </section>
 
   <section class="card">
+    <h2>Der Burgenländische Gesundheitsfonds: die Zentrale dazwischen</h2>
+    <p class="hint">Der BURGEF ist kein Unternehmen, sondern ein Fonds des Landes. Er sammelt die
+      Beiträge von Bund, Sozialversicherung, Land und Gemeinden ein und bezahlt damit die
+      Fondskrankenanstalten. Deshalb ist er in der Konsolidierung oben nicht enthalten – ohne ihn
+      ist die Gesundheitsfinanzierung aber nicht zu verstehen. Werte in Mio. €, Quelle:
+      Tätigkeitsberichte 2023 und 2024.</p>
+
+    <div class="grid kpi-grid vier" style="margin-bottom:18px">
+      {kpi("Bilanzsumme 2024", f(73.9), " Mio €", "2023: 78,3 Mio €")}
+      {kpi("Mittel 2024", f(428.6), " Mio €", "davon Land 165,4 (38,6 %)")}
+      {kpi("An Krankenanstalten", f(402.5), " Mio €", "93,9 % der Mittelverwendung")}
+      {kpi("Verbindlichkeiten gg. Kliniken", f(53.8), " Mio €", "die Kliniken finanzieren vor")}
+    </div>
+
+    <h3>Bilanz des Fonds (Mio. €)</h3>
+    <div class="table-wrap">
+    <table class="k-table matrix">
+      <thead><tr><th>Jahr</th><th class="num">Bilanzsumme</th><th class="num">Forderungen</th>
+        <th class="num">Bankguthaben</th><th class="num">Rücklagen</th>
+        <th class="num">Rückstellungen</th><th class="num">Verbindlichkeiten</th>
+        <th class="num">davon gg. Kliniken</th></tr></thead>
+      <tbody>{burgef_bilanz_zeilen}</tbody>
+    </table>
+    </div>
+    <p class="hint" style="margin-top:8px">Der Fonds hat kein Eigenkapital, nur Rücklagen
+      (13,4 Mio. €). Die Bilanzsumme von 73,9 Mio. € entspricht etwa zwei Monatsumsätzen – der
+      Fonds ist eine Durchlaufstelle. Auffällig ist die Position „Verbindlichkeiten gegenüber
+      Krankenanstalten": Sie steigt von 45,1 (2022) über 50,7 (2023) auf 53,8 Mio. € (2024).
+      Das sind Zahlungen, die am Jahresende noch offen sind – die Kliniken finanzieren den Fonds
+      also vor.</p>
+
+    <div class="duo" style="margin-top:20px">
+      <div>
+        <h3>Mittelherkunft 2024 (Mio. €)</h3>
+        {burgef_herkunft}
+      </div>
+      <div>
+        <h3>Mittelverwendung 2024 (Mio. €)</h3>
+        {burgef_verwendung}
+      </div>
+    </div>
+    <p class="hint" style="margin-top:10px">Die Mittelverwendung summiert sich auf 427,3 Mio. €
+      und liegt damit um 1,3 Mio. € unter den Mitteln – der Gesundheitsförderungsfonds deckt einen
+      Teil seiner Ausgaben aus eigenen Rücklagen.</p>
+
+    <div class="explain" style="margin-top:20px">
+      <b>Der Fonds hat mehr Geld vom Land als der Landeshaushalt zeigt.</b> Der Rechnungsabschluss
+      2024 weist Zahlungen des Landes an den BURGEF von <b>118,2 Mio. €</b> aus. Der Fonds selbst
+      verbucht für 2024 „Beiträge des Landes" von <b>165,4 Mio. €</b> – eine Differenz von
+      47,2 Mio. €. Für 2023 gilt dasselbe Muster: 121,1 Mio. € im Rechnungsabschluss (Landeswert
+      laut Finanzposition) gegenüber 130,2 Mio. € laut Fonds. Der Landes-Rechnungshof hat die
+      Lücke 2023 mit 40,4 Mio. € beziffert (Rechnungsabschluss 121,14 / Buchhaltung 161,50). Die
+      Zahlen des Fonds stützen damit den Befund: Die tatsächliche Landesleistung für die
+      Krankenanstalten ist deutlich höher als jene Position, die im Budget dafür vorgesehen ist.
+    </div>
+
+    <p class="hint">Die Bilanz und die Gewinn- und Verlustrechnung werden in den Tätigkeitsberichten
+      nur als Grafik abgebildet; die Werte wurden daraus übernommen. Die Abgrenzung zwischen
+      „Beiträgen des Landes" (Fonds) und den Zahlungen im Rechnungsabschluss ist nicht identisch –
+      Perioden, Kassa- und Rechnungslegung können abweichen. Ein Tätigkeitsbericht für 2025 liegt
+      noch nicht vor.</p>
+  </section>
+
+  <section class="card">
     <h2>Grenzen dieser Konsolidierung</h2>
     <ul class="limits">
       <li><b>Bruttogröße:</b> Die Energie Burgenland AG ist zu 100 % ihrer Vermögens- und
@@ -402,8 +504,9 @@ def konzern_body() -> str:
         Energiegeschäft – wirtschaftliche Tätigkeit, keine Daseinsvorsorge. Ein Teil der
         konsolidierten Einnahmen ist daher kein öffentliches Geld.</li>
       <li><b>Perimeter:</b> Nicht konsolidiert sind der Burgenländische Gesundheitsfonds
-        ({f(118.2)} Mio. € Zuschuss 2024), die direkten Landesbeteiligungen außerhalb des Konzerns
-        (BUMOG, VOR, Wohnen im Burgenland, WindPV – zusammen {f(265.8)} Mio. €) und die Gemeinden.</li>
+        ({f(118.2)} Mio. € Zuschuss 2024; Bilanz und Mittelströme sind oben gesondert dargestellt),
+        die direkten Landesbeteiligungen außerhalb des Konzerns (BUMOG, VOR, Wohnen im Burgenland,
+        WindPV – zusammen {f(265.8)} Mio. €) und die Gemeinden.</li>
       <li><b>Keine Vollkonsolidierung:</b> Forderungen und Verbindlichkeiten zwischen Land und
         Konzern (2024: {f(202.5)} Mio. € Forderungen des Konzerns gegen das Land) sind nicht
         saldiert, Bewertungsmethoden nicht vereinheitlicht.</li>

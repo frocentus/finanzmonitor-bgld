@@ -13,6 +13,7 @@ data/*.txt
 # Generierte Website – wird von der CI aus den Quellen gebaut
 /dashboard/index.html
 /dashboard/konzern.html
+/dashboard/beteiligungen.html
 /dashboard/analyse.html
 /dashboard/wirtschaftsbericht-land.html
 /dashboard/wirtschaftsbericht-landesholding.html

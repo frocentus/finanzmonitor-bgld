@@ -69,9 +69,13 @@ Alle Dokumente stammen von burgenland.at (Verwaltung → Abteilung 3 – Finanze
 * **Rechnungsabschlüsse 2016–2025** – RA/PDF, Beilagen, Erläuterungen, Aufstellungen,
   Voranschlagsvergleichsrechnungen (XLSX), Vermögensrechnungen (XLSX)
 * **Querschnitte** – Voranschlags- und Rechnungsquerschnitte, Schuldennachweise
+* **Beteiligungen** – Konzernabschluss 2024 und Geschäftsbericht 2025 der Landesholding Burgenland
+  GmbH sowie Geschäftsberichte 2018–2025 der Gesundheit Burgenland (KRAGES)
 
 **89 Dokumente, rund 290 MB**, heruntergeladen und versioniert in `data/raw/<Typ>/<Jahr>/`.
 Die vollständige Liste inkl. URL und Dateigröße steht in `data/raw/manifest.json`.
+Dazu kommen die Abschlüsse der Beteiligungen (Landesholding, Gesundheit Burgenland) in
+`data/raw/extern/`.
 
 ## Aufbau des Projekts
 

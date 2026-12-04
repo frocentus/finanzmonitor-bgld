@@ -82,6 +82,23 @@ SCHULDEN_LAND = [(2020, 868.7), (2021, 866.2), (2022, 824.9), (2023, 831.1),
                  (2024, 796.6), (2025, 960.7)]
 SCHULDEN_KONZERN = [(2023, 1435.8), (2024, 1693.0), (2025, 1934.2)]
 
+# Gesundheit Burgenland (KRAGES) – Geschäftsberichte 2018–2025, Werte in TEUR
+GESUND = [
+    # Jahr, Umsatzerlöse, Bilanzsumme, Anlagevermögen, Eigenkapital, Abgang vor Deckung, Zahlung Land
+    (2016, 158647, 138358, 60957, 29664, None, 25.8),
+    (2017, 165573, 196066, 63701, 77077, None, 15.5),
+    (2018, 174819, 205026, 73364, 77077, None, 8.6),
+    (2019, 180901, 367176, 81380, 77077, None, 48.3),
+    (2020, 197736, 390825, 89935, 77077, 6.0, 4.4),
+    (2021, 210173, 423257, 131405, 77077, 31.4, 58.0),
+    (2022, 220353, 431073, 189520, 77077, 26.6, 60.3),
+    (2023, 252975, 453074, 235204, 77077, 90.5, 78.9),
+    (2024, 309357, 492714, 262343, 77077, 42.2, 42.2),
+    (2025, 337910, 523807, 265333, 58270, -18.8, 138.1),
+]
+GESUND_2025 = dict(mitarbeiter=2792, betten=633, stationaer=35289, ambulant=183066,
+                   operationen=20577, geburten=948, einwohner=None)
+
 
 def f(x, d=1):
     """Deutsche Zahlformatierung mit typografischem Minus."""
@@ -142,6 +159,23 @@ def konzern_body() -> str:
         ("Abschreibungen", KONS["afa"], "var(--gold)"),
         ("Finanzaufwand", KONS["finanz"], "var(--ink-soft)"),
     ]
+
+    # ---- Gesundheit Burgenland
+    max_umsatz = max(g[1] for g in GESUND)
+    gesund_zeilen = ""
+    for jahr, umsatz, bilanz, anlage, ek, abgang, land in GESUND:
+        ab_txt = "–" if abgang is None else f(abgang)
+        if jahr == 2025:
+            ab_txt = f'<span class="neg">{f(abgang)}*</span>'
+        gesund_zeilen += (
+            f'<tr><td>{jahr}</td><td class="num">{f(umsatz / 1000)}</td>'
+            f'<td class="num">{f(bilanz / 1000)}</td><td class="num">{f(anlage / 1000)}</td>'
+            f'<td class="num">{f(ek / 1000)}</td><td class="num">{ab_txt}</td>'
+            f'<td class="num">{f(land)}</td></tr>')
+
+    gesund_bars = "".join(
+        bar(str(jahr), umsatz / 1000, max_umsatz / 1000, "var(--rot)")
+        for jahr, umsatz, *_ in GESUND[-6:])
 
     return f"""
 <main class="wrap">
@@ -300,6 +334,65 @@ def konzern_body() -> str:
   </section>
 
   <section class="card">
+    <h2>Der größte Block: Gesundheit Burgenland</h2>
+    <p class="hint">Die Gesundheit Burgenland – Burgenländische Krankenanstalten-Gesellschaft m.b.H.
+      (KRAGES) betreibt die vier Kliniken Kittsee, Oberpullendorf, Oberwart und Güssing. Sie ist
+      mit Abstand die größte Einheit im Konzern. Werte in Mio. €, Quelle: Geschäftsberichte
+      2018–2025 der Gesellschaft.</p>
+
+    <div class="grid kpi-grid vier" style="margin-bottom:18px">
+      {kpi("Umsatzerlöse 2025", f(337.9), " Mio €", "2016: 158,6 Mio € – mehr als verdoppelt")}
+      {kpi("Beschäftigte", f(GESUND_2025['mitarbeiter'], 0), "",
+           f"{f(GESUND_2025['betten'], 0)} Betten an vier Standorten")}
+      {kpi("Bilanzsumme 2025", f(523.8), " Mio €", "Anlagevermögen 265,3 Mio €")}
+      {kpi("Eigenkapital 2025", f(58.3), " Mio €", "2024: 77,1 Mio € – Rücklage aufgelöst")}
+    </div>
+
+    <div class="duo">
+      <div>
+        <h3>Umsatzerlöse (Mio. €)</h3>
+        {gesund_bars}
+      </div>
+      <div>
+        <h3>Leistung 2025</h3>
+        {bar("Stationäre Aufenthalte", GESUND_2025['stationaer'], 183066, "var(--blau)", "", 0)}
+        {bar("Ambulante Patient*innen", GESUND_2025['ambulant'], 183066, "var(--blau)", "", 0)}
+        {bar("Operationen", GESUND_2025['operationen'], 183066, "var(--rot)", "", 0)}
+        {bar("Geburten", GESUND_2025['geburten'], 183066, "var(--rot)", "", 0)}
+        <p class="hint" style="margin-top:10px">Belagstage 164.281, durchschnittliche Verweildauer
+          4,6 Tage. Die Zahl der ambulanten Patient*innen ist 2025 um 8,2 % gestiegen, die
+          LKF-Punkte im ambulanten Bereich haben sich mehr als verdoppelt.</p>
+      </div>
+    </div>
+
+    <div class="table-wrap" style="margin-top:22px">
+    <table class="k-table matrix">
+      <thead><tr><th>Jahr</th><th class="num">Umsatzerlöse</th><th class="num">Bilanzsumme</th>
+        <th class="num">Anlagevermögen</th><th class="num">Eigenkapital</th>
+        <th class="num">Abgang vor Deckung</th><th class="num">Zahlung Land</th></tr></thead>
+      <tbody>{gesund_zeilen}</tbody>
+    </table>
+    </div>
+
+    <div class="explain">
+      <b>Ein Ergebnis von null ist keine Leistung.</b> Die Gesellschaft hat mit dem Eigentümer
+      Land 1993 eine Finanzierungsgarantie („Abgangsdeckung") vereinbart: Das Land deckt den
+      Abgang, das Jahresergebnis ist dadurch ausgeglichen. Die Zeile „Abgang vor Deckung" zeigt,
+      was die Kliniken tatsächlich erwirtschaften – 2023 waren es 90,5 Mio. €, 2024 noch 42,2 Mio. €.
+      2025 hat das Land auf Wunsch der Eigentümer die Abgangsdeckung um 18,8 Mio. € gekürzt; die
+      Gesellschaft hat den Fehlbetrag durch Auflösung einer Gewinnrücklage ausgeglichen. Das
+      Eigenkapital sank dadurch von 77,1 auf 58,3 Mio. € – der Landeshaushalt wurde um denselben
+      Betrag entlastet.
+    </div>
+
+    <p class="hint">Die Spalte „Zahlung Land" zeigt die Zuschüsse des Landes an die Gesellschaft
+      laut Rechnungsabschluss (Betriebs-, Investitions- und Eigenkapitalzuschüsse). Sie entspricht
+      nicht eins zu eins der Abgangsdeckung, weil ein Teil der Krankenanstaltenfinanzierung über den
+      Burgenländischen Gesundheitsfonds läuft. 2026 sind 400 Mio. € Betriebszuschuss veranschlagt.
+      Werte 2016/2017 aus dem Bericht 2018, ab 2018 aus dem jeweils jüngsten Bericht.</p>
+  </section>
+
+  <section class="card">
     <h2>Grenzen dieser Konsolidierung</h2>
     <ul class="limits">
       <li><b>Bruttogröße:</b> Die Energie Burgenland AG ist zu 100 % ihrer Vermögens- und
@@ -330,6 +423,7 @@ def konzern_body() -> str:
 KONZERN_CSS = """
   .intro-card p{max-width:96ch}
   .kpi-grid{grid-template-columns:repeat(3,1fr)}
+  .kpi-grid.vier{grid-template-columns:repeat(4,1fr)}
   @media (max-width:1000px){ .kpi-grid{grid-template-columns:repeat(2,1fr)} }
   @media (max-width:640px){ .kpi-grid{grid-template-columns:1fr} }
   .k-table{width:100%;border-collapse:collapse;font-size:13.5px;margin:6px 0 4px}

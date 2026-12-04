@@ -75,6 +75,7 @@ FOOTER = """
         <li>burgenland.at › Verwaltung › Abteilung 3 – Finanzen › Rechnungsabschlüsse</li>
         <li>blrh.at › Prüfungsbericht „Rechnungsabschluss 2023"</li>
         <li>landesholding-burgenland.at › Geschäftsbericht 2025</li>
+        <li>gesundheit-burgenland.at › Geschäftsberichte 2018–2025</li>
       </ul>
     </div>
   </div>
